@@ -1,6 +1,74 @@
 {
-  "generated_at": "2026-12-04T08:55:44.934Z",
+  "generated_at": "2026-12-04T14:41:04+05:30",
   "stories": [
+    {
+      "title": "Big Tech urges a faster move to quantum-resistant encryption",
+      "url": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/",
+      "rss_summary": "Reuters reports that OpenAI, Anthropic, Google, Microsoft, Apple, Cloudflare and others are urging organisations to accelerate migration to post-quantum cryptography. US agencies said the reported AI advances do not create an immediate, widespread threat.",
+      "source": "Reuters",
+      "category": "Industry",
+      "date": "2026-12-03T00:00:00+00:00",
+      "editorial_status": "published",
+      "editorial": {
+        "headline": "Big Tech urges a faster move to quantum-resistant encryption",
+        "dek": "Major technology companies are calling for quicker adoption of post-quantum security standards. Officials say the warnings do not mean everyday encryption is facing an immediate, widespread break.",
+        "what_happened": "A group of major technology companies has urged organisations to speed up the move to post-quantum cryptography, a set of encryption standards designed to withstand future quantum-computing attacks. The call follows warnings about recent discoveries involving AI and cryptographic systems.",
+        "key_details": [
+          "Companies named in the call include OpenAI, Anthropic, Google, Microsoft, Apple and Cloudflare.",
+          "The US National Security Agency described certain discoveries by leading AI companies as a significant concern for systems protecting sensitive information.",
+          "A separate US government assessment said recent advances do not present an immediate and widespread threat."
+        ],
+        "why_it_matters": "Encryption protects sensitive information across digital services and critical systems. Moving to newer standards is a long-term security task, and the latest call adds urgency to work that organisations already need to plan.",
+        "what_next": "The details of the discoveries have not been publicly explained. Organisations will need to follow guidance from cybersecurity authorities and plan migrations without assuming that current everyday encryption has already been broken.",
+        "takeaway": "The message is to prepare and upgrade carefully, not to panic: the reported concern is serious, but officials have not described an immediate, widespread failure of encryption."
+      }
+    },
+    {
+      "title": "Google releases MedGemma 2 for healthcare developers",
+      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "rss_summary": "Google released MedGemma 2, an open model for health AI developers. It can support tools for querying authorised medical records, evaluating clinical scores and citing institutional guidelines, with clinician oversight and validation.",
+      "source": "Google",
+      "category": "Research",
+      "date": "2026-12-01T00:00:00+00:00",
+      "editorial_status": "published",
+      "editorial": {
+        "headline": "Google releases MedGemma 2 for healthcare developers",
+        "dek": "The open model is designed to help developers build clinical tools that can work with patient records and medical guidelines, including in offline settings.",
+        "what_happened": "Google has released MedGemma 2, an open model intended for developers building healthcare applications. Google says tools built with it can help clinicians review authorised patient records, calculate clinical scores and find answers grounded in medical guidelines.",
+        "key_details": [
+          "MedGemma 2 is built on Google's Gemma 4 model family.",
+          "Google describes two versions: a 26-billion-parameter mixture-of-experts model and a smaller E4B version designed for on-device use.",
+          "Applications can be adapted to run locally, including workflows that operate offline.",
+          "Google says clinical oversight and validation remain necessary."
+        ],
+        "why_it_matters": "Healthcare software must work with different hospital systems, privacy rules and local needs. An adaptable model that can run close to where patient data is stored may give developers more options when building clinical support tools.",
+        "what_next": "The model is a development foundation, not a standalone medical professional. Any clinical application still needs testing, privacy safeguards and oversight before it is used in care.",
+        "takeaway": "MedGemma 2 expands the tools available to healthcare developers, but clinical decisions must remain properly validated and supervised."
+      }
+    },
+    {
+      "title": "Mistral introduces Crashtral for faster vehicle crash simulation",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "rss_summary": "Mistral announced Crashtral, a physics foundation model that predicts vehicle structure deformation in frontal impacts in seconds. It is available as an early preview, with open weights planned for January 2027.",
+      "source": "Mistral",
+      "category": "Research",
+      "date": "2026-12-03T00:00:00+00:00",
+      "editorial_status": "published",
+      "editorial": {
+        "headline": "Mistral introduces Crashtral for faster vehicle crash simulation",
+        "dek": "The physics model is designed to predict how vehicles deform in frontal impacts, giving engineers a faster way to explore designs before detailed validation.",
+        "what_happened": "Mistral has introduced Crashtral, a physics foundation model focused on vehicle crash simulation. The company says it can predict a vehicle's structural response in a frontal impact in seconds and transfer what it learns across different vehicles.",
+        "key_details": [
+          "Crashtral is part of Mistral's specialised Forged model family.",
+          "Mistral reports millimetre-scale accuracy in its evaluations.",
+          "The model is available as an early preview.",
+          "Mistral plans to release its weights publicly in January 2027."
+        ],
+        "why_it_matters": "Vehicle crash simulations can be computationally demanding. Faster early predictions could let engineering teams explore more design options before moving to high-fidelity simulations and physical testing.",
+        "what_next": "Mistral says customers and partners are beginning to evaluate the model on their own crash data. Physical testing and detailed validation remain important parts of vehicle development.",
+        "takeaway": "Crashtral applies foundation-model techniques to engineering physics, with the goal of making early design exploration faster."
+      }
+    },
     {
       "title": "Google adds live instruction and tool changes to the Gemini API",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
