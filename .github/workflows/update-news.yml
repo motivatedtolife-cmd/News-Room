@@ -1,4 +1,5 @@
 name: Update NeuralBrief news
+
 on:
   schedule:
     - cron: "17 */6 * * *"
@@ -8,13 +9,21 @@ on:
     paths:
       - "scripts/update_feed.py"
       - ".github/workflows/update-news.yml"
+
 permissions:
   contents: write
+
+concurrency:
+  group: neuralbrief-news-publisher
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -29,5 +38,6 @@ jobs:
             echo "No feed changes."
           else
             git commit -m "Update automated news edition"
-            git push
+            git pull --rebase origin main
+            git push origin HEAD:main
           fi
