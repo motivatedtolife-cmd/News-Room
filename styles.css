@@ -34,3 +34,9 @@ footer{padding:38px 6%;display:grid;grid-template-columns:1fr 1fr 1fr;align-item
 .source-note a{color:inherit;text-decoration:none;opacity:.78}
 .source-note a:hover{opacity:1;text-decoration:underline}
 .story-card .source-note{border-color:#e5ebf0;color:#8a97a6}
+
+
+/* Story cards act as the report toggle surface. */
+.feature-card,.story-card{cursor:pointer}
+.feature-card:focus-visible,.story-card:focus-visible{outline:3px solid #5bcac4;outline-offset:3px}
+.article-expand:not([open]){display:none}
