@@ -1,6 +1,74 @@
 {
-  "generated_at": "2026-12-04T08:55:34.615Z",
+  "generated_at": "2026-12-04T08:55:44.934Z",
   "stories": [
+    {
+      "title": "Google adds live instruction and tool changes to the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "rss_summary": "Google says developers can update system instructions and function tools during a conversation through the Interactions API while keeping earlier turns cached. The feature is in public preview.",
+      "source": "Google",
+      "category": "Products",
+      "date": "2026-12-03T00:00:00+00:00",
+      "editorial_status": "published",
+      "editorial": {
+        "headline": "Gemini API lets developers change an agent’s rules mid-conversation",
+        "dek": "A new preview feature gives developers a way to update instructions and available function tools without resetting the conversation’s prompt cache.",
+        "what_happened": "Google has introduced mid-conversation instruction and tool changes in preview through the Gemini Interactions API. Developers can add a system-level instruction at a later turn, allowing an agent to adapt as its task or permissions change.",
+        "key_details": [
+          "The feature uses a new system_input step in the conversation.",
+          "Developers can add or remove supported function tools while keeping the top-level tool list stable.",
+          "Google says earlier conversation turns remain eligible for prompt-cache reuse."
+        ],
+        "why_it_matters": "Long-running AI agents may need new rules or permissions after a task has started. Updating those controls without reprocessing the entire conversation could reduce extra latency and token use.",
+        "what_next": "The feature is in public preview for Gemini 4 models through the v1beta Interactions API. Google says the tool updates currently cover function tools, not MCP server tools.",
+        "takeaway": "The update gives developers more control over how an AI agent’s instructions and capabilities change during a session."
+      }
+    },
+    {
+      "title": "Google Labs introduces Pillowfort for AI-assisted game creation",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+      "rss_summary": "Pillowfort is an experimental browser-based canvas for building, editing, remixing and exporting playable 2D and 3D games with AI assistance.",
+      "source": "Google",
+      "category": "Products",
+      "date": "2026-12-03T00:00:00+00:00",
+      "editorial_status": "published",
+      "editorial": {
+        "headline": "Google’s Pillowfort turns game ideas into editable 2D and 3D projects",
+        "dek": "The experimental Google Labs tool uses AI to help creators build and revise browser-based games while keeping creative decisions in their hands.",
+        "what_happened": "Google Labs has introduced Pillowfort, an experimental web-based canvas for creating, editing and sharing playable 2D and 3D games. Users can begin with a written idea, an uploaded sketch or an existing game they want to remix.",
+        "key_details": [
+          "Pillowfort is built with the Gemini 4 model family.",
+          "Creators can mark up a live game canvas and describe changes in a conversation.",
+          "Projects can be shared through browser links or exported as ZIP files.",
+          "Google says the experiment is rolling out first in the US, India, Japan, Mexico, Nigeria, Pakistan and the Philippines for adults."
+        ],
+        "why_it_matters": "The tool puts AI assistance inside a visual game-making workflow rather than limiting it to a chat window. That could make it easier for creators to test ideas and refine a project without handing over creative control.",
+        "what_next": "Pillowfort is an early experiment. Google says direct publishing to its Playground platform is planned for a later release.",
+        "takeaway": "Pillowfort is Google’s attempt to make AI a hands-on collaborator in game creation, not just a code generator."
+      }
+    },
+    {
+      "title": "Google DeepMind introduces CellGemma for biological research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "rss_summary": "CellGemma is an open model designed to predict how human cells respond to candidate treatments. Google says its predictions helped identify drugs that sensitized resistant tumor cells to CAR T immunotherapy in laboratory tests.",
+      "source": "Google DeepMind",
+      "category": "Research",
+      "date": "2026-12-01T00:00:00+00:00",
+      "editorial_status": "published",
+      "editorial": {
+        "headline": "DeepMind’s open CellGemma model aims to speed up early cancer research",
+        "dek": "The model predicts how cells may respond to treatments, helping researchers narrow down which drug and gene-target ideas to test in the lab.",
+        "what_happened": "Google DeepMind has released CellGemma, an open biological model designed to predict how human cells respond to medicines and other interventions. The company says researchers used its predictions to identify candidate drugs that made previously resistant tumour cells more responsive to CAR T immunotherapy in laboratory experiments.",
+        "key_details": [
+          "CellGemma is built on the Gemma 4 E4B architecture and is released under the Apache 2.0 licence.",
+          "Google says it was trained on more than 564 million cell states.",
+          "It can model chemical medicines, immune signalling proteins, CRISPR changes and real-world treatment data.",
+          "The reported CAR T result was tested in laboratory cell lines, not in patients."
+        ],
+        "why_it_matters": "Testing every possible drug or gene target in a physical lab is slow and expensive. A model that helps researchers prioritise promising experiments could make early-stage biological research more efficient.",
+        "what_next": "The reported cancer-related result is a laboratory proof of concept. It does not establish that the approach is an effective treatment for people; further independent and clinical research would be needed.",
+        "takeaway": "CellGemma may help scientists choose which experiments to run, but its predictions are a research aid rather than a proven cancer therapy."
+      }
+    },
     {
       "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
       "url": "https://openai.com/business/customer-stories/intuit",
@@ -112,51 +180,6 @@
       }
     },
     {
-      "title": "Google adds live instruction and tool changes to the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "rss_summary": "Google says developers can update system instructions and function tools during a conversation through the Interactions API while keeping earlier turns cached. The feature is in public preview.",
-      "source": "Google",
-      "category": "Products",
-      "date": "2026-12-03T00:00:00+00:00",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "Gemini API lets developers change an agent’s rules mid-conversation",
-        "dek": "A new preview feature gives developers a way to update instructions and available function tools without resetting the conversation’s prompt cache.",
-        "what_happened": "Google has introduced mid-conversation instruction and tool changes in preview through the Gemini Interactions API. Developers can add a system-level instruction at a later turn, allowing an agent to adapt as its task or permissions change.",
-        "key_details": [
-          "The feature uses a new system_input step in the conversation.",
-          "Developers can add or remove supported function tools while keeping the top-level tool list stable.",
-          "Google says earlier conversation turns remain eligible for prompt-cache reuse."
-        ],
-        "why_it_matters": "Long-running AI agents may need new rules or permissions after a task has started. Updating those controls without reprocessing the entire conversation could reduce extra latency and token use.",
-        "what_next": "The feature is in public preview for Gemini 4 models through the v1beta Interactions API. Google says the tool updates currently cover function tools, not MCP server tools.",
-        "takeaway": "The update gives developers more control over how an AI agent’s instructions and capabilities change during a session."
-      }
-    },
-    {
-      "title": "Google Labs introduces Pillowfort for AI-assisted game creation",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
-      "rss_summary": "Pillowfort is an experimental browser-based canvas for building, editing, remixing and exporting playable 2D and 3D games with AI assistance.",
-      "source": "Google",
-      "category": "Products",
-      "date": "2026-12-03T00:00:00+00:00",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "Google’s Pillowfort turns game ideas into editable 2D and 3D projects",
-        "dek": "The experimental Google Labs tool uses AI to help creators build and revise browser-based games while keeping creative decisions in their hands.",
-        "what_happened": "Google Labs has introduced Pillowfort, an experimental web-based canvas for creating, editing and sharing playable 2D and 3D games. Users can begin with a written idea, an uploaded sketch or an existing game they want to remix.",
-        "key_details": [
-          "Pillowfort is built with the Gemini 4 model family.",
-          "Creators can mark up a live game canvas and describe changes in a conversation.",
-          "Projects can be shared through browser links or exported as ZIP files.",
-          "Google says the experiment is rolling out first in the US, India, Japan, Mexico, Nigeria, Pakistan and the Philippines for adults."
-        ],
-        "why_it_matters": "The tool puts AI assistance inside a visual game-making workflow rather than limiting it to a chat window. That could make it easier for creators to test ideas and refine a project without handing over creative control.",
-        "what_next": "Pillowfort is an early experiment. Google says direct publishing to its Playground platform is planned for a later release.",
-        "takeaway": "Pillowfort is Google’s attempt to make AI a hands-on collaborator in game creation, not just a code generator."
-      }
-    },
-    {
       "title": "The demand for frontier intelligence",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "rss_summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
@@ -176,29 +199,6 @@
         "why_it_matters": "A single adoption figure can hide how differently teams use AI. Looking at usage by role and capability can provide a more detailed picture of where these systems are being applied.",
         "what_next": "The RSS summary does not include the study’s underlying data, sample size or specific findings, so no numerical conclusions can be drawn from it here.",
         "takeaway": "Understanding business AI adoption requires looking beyond overall usage to the tasks and roles involved."
-      }
-    },
-    {
-      "title": "Google DeepMind introduces CellGemma for biological research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-      "rss_summary": "CellGemma is an open model designed to predict how human cells respond to candidate treatments. Google says its predictions helped identify drugs that sensitized resistant tumor cells to CAR T immunotherapy in laboratory tests.",
-      "source": "Google DeepMind",
-      "category": "Research",
-      "date": "2026-12-01T00:00:00+00:00",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "DeepMind’s open CellGemma model aims to speed up early cancer research",
-        "dek": "The model predicts how cells may respond to treatments, helping researchers narrow down which drug and gene-target ideas to test in the lab.",
-        "what_happened": "Google DeepMind has released CellGemma, an open biological model designed to predict how human cells respond to medicines and other interventions. The company says researchers used its predictions to identify candidate drugs that made previously resistant tumour cells more responsive to CAR T immunotherapy in laboratory experiments.",
-        "key_details": [
-          "CellGemma is built on the Gemma 4 E4B architecture and is released under the Apache 2.0 licence.",
-          "Google says it was trained on more than 564 million cell states.",
-          "It can model chemical medicines, immune signalling proteins, CRISPR changes and real-world treatment data.",
-          "The reported CAR T result was tested in laboratory cell lines, not in patients."
-        ],
-        "why_it_matters": "Testing every possible drug or gene target in a physical lab is slow and expensive. A model that helps researchers prioritise promising experiments could make early-stage biological research more efficient.",
-        "what_next": "The reported cancer-related result is a laboratory proof of concept. It does not establish that the approach is an effective treatment for people; further independent and clinical research would be needed.",
-        "takeaway": "CellGemma may help scientists choose which experiments to run, but its predictions are a research aid rather than a proven cancer therapy."
       }
     }
   ],
