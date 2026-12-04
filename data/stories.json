@@ -4,247 +4,140 @@
     {
       "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
       "url": "https://openai.com/business/customer-stories/intuit",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "rss_summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
       "source": "OpenAI",
       "category": "Products",
-      "date": "2026-12-03T14:00:00+00:00"
+      "date": "2026-12-03T14:00:00+00:00",
+      "editorial_status": "published",
+      "editorial": {
+        "headline": "Intuit and OpenAI introduce an AI system for security investigations",
+        "dek": "NightFalcon brings Intuit’s business context together with OpenAI’s cybersecurity capabilities. The stated goal is to help automate investigations and guide remediation.",
+        "what_happened": "Intuit and OpenAI have built NightFalcon, a system designed to support complex security workflows. The companies say it combines Intuit’s business context with OpenAI’s cyber capabilities.",
+        "key_details": [
+          "The system is called NightFalcon.",
+          "Its stated role is to automate investigations.",
+          "It is also designed to guide remediation, or the steps taken to address identified issues."
+        ],
+        "why_it_matters": "Security investigations can involve multiple connected steps. Automating parts of that work may help teams organise investigations and decide how to respond, although the source summary does not quantify any results.",
+        "what_next": "The available announcement summary does not specify deployment details, performance figures or which organisations can use NightFalcon.",
+        "takeaway": "NightFalcon is presented as an effort to apply AI to security investigations and response workflows."
+      }
     },
     {
       "title": "Rethinking governance for AI at scale",
       "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That",
+      "rss_summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That",
       "source": "MIT Technology Review",
       "category": "Research",
-      "date": "2026-12-03T14:00:00+00:00"
+      "date": "2026-12-03T14:00:00+00:00",
+      "editorial_status": "published",
+      "editorial": {
+        "headline": "Good AI governance should be built into the way systems work",
+        "dek": "A recent MIT Technology Review article uses everyday design examples to make a point about governance: the best safeguards can be clear and intuitive without getting in the user’s way.",
+        "what_happened": "The article argues that sophisticated design does not have to feel complicated. It compares effective governance with familiar systems, such as transit signage and machine controls, that guide people without demanding extra effort.",
+        "key_details": [
+          "The article focuses on governance as AI systems scale.",
+          "It uses transit systems as an example of design that helps people navigate complex environments.",
+          "It also points to machine controls placed where users naturally expect them."
+        ],
+        "why_it_matters": "As AI tools become part of more products and workflows, governance affects how people understand and control those systems. The excerpt suggests that usability should be part of how safeguards are designed.",
+        "what_next": "The supplied excerpt does not include the article’s full recommendations, so the specific governance practices it discusses cannot be confirmed from this summary alone.",
+        "takeaway": "AI safeguards are more useful when they are understandable and integrated into the experience."
+      }
     },
     {
       "title": "Building for two complementary modes of AI work",
       "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy.",
+      "rss_summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy.",
       "source": "MIT Technology Review",
       "category": "Research",
-      "date": "2026-12-03T14:00:00+00:00"
+      "date": "2026-12-03T14:00:00+00:00",
+      "editorial_status": "published",
+      "editorial": {
+        "headline": "The key question for AI agents: when should a person step in?",
+        "dek": "A new discussion about AI work argues that autonomy should depend on the task. The central test is whether human involvement would improve the result.",
+        "what_happened": "The article examines how organisations should decide how much authority to give AI systems. It frames the decision around whether a human in the loop would meaningfully improve the outcome.",
+        "key_details": [
+          "The discussion distinguishes AI assistance from AI autonomy.",
+          "It cites a Gartner prediction that AI could resolve 80% of common customer service issues by 2029.",
+          "The article says companies are weighing where to draw the line between those two modes of work."
+        ],
+        "why_it_matters": "Giving an AI system more authority can change how work is handled. The article’s framing highlights that oversight should be chosen according to the task, rather than treated as a one-size-fits-all rule.",
+        "what_next": "The 80% figure is presented as a prediction, not a measured current result. How organisations apply human oversight will be important to watch.",
+        "takeaway": "The right level of AI autonomy depends on whether human judgement materially improves the task."
+      }
     },
     {
       "title": "How we measure alignment",
       "url": "https://openai.com/index/how-we-measure-alignment",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "rss_summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
       "source": "OpenAI",
-      "category": "Products",
-      "date": "2026-12-03T12:00:00+00:00"
+      "category": "Research",
+      "date": "2026-12-03T12:00:00+00:00",
+      "editorial_status": "published",
+      "editorial": {
+        "headline": "OpenAI outlines three ways it evaluates AI alignment",
+        "dek": "OpenAI describes a measurement approach that combines fixed evaluations, monitoring during development and deployment, and adversarial audits.",
+        "what_happened": "OpenAI has outlined how it measures alignment in its AI systems. The approach uses several methods rather than relying on a single test.",
+        "key_details": [
+          "The process includes static evaluations, often called evals.",
+          "It includes monitoring during training and after deployment.",
+          "It also uses adversarial auditing to probe potential weaknesses."
+        ],
+        "why_it_matters": "AI behaviour can vary across tests and real-world use. Combining different evaluation methods can reveal different kinds of problems, while the company acknowledges that each approach has limitations.",
+        "what_next": "The announcement says the methods have different strengths and shortcomings. The supplied summary does not provide specific evaluation results or performance figures.",
+        "takeaway": "Alignment measurement relies on multiple checks because no single evaluation method tells the whole story."
+      }
     },
     {
       "title": "Pillsbury is rethinking access to its collective legal knowledge",
       "url": "https://openai.com/business/customer-stories/pillsbury",
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "rss_summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
       "source": "OpenAI",
-      "category": "Products",
-      "date": "2026-12-03T08:00:00+00:00"
+      "category": "Industry",
+      "date": "2026-12-03T08:00:00+00:00",
+      "editorial_status": "published",
+      "editorial": {
+        "headline": "A law firm explores using AI to make its past work easier to access",
+        "dek": "Pillsbury’s Chief AI Officer says AI could help lawyers find and use the firm’s previous work, while leaving legal judgement with human professionals.",
+        "what_happened": "Pillsbury is exploring how AI can help its lawyers draw on the firm’s collective legal knowledge. The firm’s Chief AI Officer, Oz Benamram, describes a model in which AI supports access to prior work without taking over legal judgement.",
+        "key_details": [
+          "The initiative concerns the firm’s existing legal knowledge and prior work.",
+          "AI is being considered as a way to help lawyers draw on that material.",
+          "The stated approach keeps legal judgement in the hands of lawyers."
+        ],
+        "why_it_matters": "Professional services firms hold substantial knowledge in past matters and documents. Making that knowledge easier to find could support legal work, but the source summary emphasises that professional judgement remains human-led.",
+        "what_next": "The supplied announcement summary does not detail the tools, rollout schedule or measured impact of the initiative.",
+        "takeaway": "In this example, AI is positioned as a knowledge assistant for lawyers, not a replacement for legal judgement."
+      }
     },
     {
       "title": "The demand for frontier intelligence",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "rss_summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
       "source": "OpenAI",
-      "category": "Products",
-      "date": "2026-12-02T20:00:00+00:00"
-    },
-    {
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "source": "OpenAI",
-      "category": "Products",
-      "date": "2026-12-02T20:00:00+00:00"
-    },
-    {
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "source": "OpenAI",
-      "category": "Products",
-      "date": "2026-12-02T08:00:00+00:00"
-    },
-    {
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "source": "OpenAI",
-      "category": "Products",
-      "date": "2026-12-02T01:05:00+00:00"
-    },
-    {
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "url": "https://openai.com/business/customer-stories/godaddy",
-      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-      "source": "OpenAI",
-      "category": "Products",
-      "date": "2026-12-02T00:00:00+00:00"
-    },
-    {
-      "title": "Momentic builds software tests that adapt as products change",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "source": "OpenAI",
-      "category": "Products",
-      "date": "2026-12-02T00:00:00+00:00"
-    },
-    {
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "source": "OpenAI",
-      "category": "Products",
-      "date": "2026-12-02T00:00:00+00:00"
-    },
-    {
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "summary": "",
-      "source": "Google DeepMind",
-      "category": "Research",
-      "date": "2026-12-01T17:01:46+00:00"
-    },
-    {
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "source": "Google DeepMind",
-      "category": "Research",
-      "date": "2026-12-01T16:58:29+00:00"
-    },
-    {
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "source": "OpenAI",
-      "category": "Products",
-      "date": "2026-12-01T16:30:00+00:00"
-    },
-    {
-      "title": "Building the next cognitive network",
-      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature.",
-      "source": "MIT Technology Review",
-      "category": "Research",
-      "date": "2026-12-01T15:00:00+00:00"
-    },
-    {
-      "title": "Securing the enterprise with AI detection and response",
-      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or",
-      "source": "MIT Technology Review",
-      "category": "Research",
-      "date": "2026-12-01T13:00:00+00:00"
-    },
-    {
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done",
-      "source": "MIT Technology Review",
-      "category": "Research",
-      "date": "2026-12-01T12:00:00+00:00"
-    },
-    {
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will",
-      "source": "MIT Technology Review",
-      "category": "Research",
-      "date": "2026-12-01T10:25:16+00:00"
-    },
-    {
-      "title": "AI has helped crack the No. 1 problem in math. What now?",
-      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in",
-      "source": "MIT Technology Review",
-      "category": "Research",
-      "date": "2026-11-30T18:19:07+00:00"
-    },
-    {
-      "title": "Here’s what you need to know about AI’s potential threat to encryption",
-      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than",
-      "source": "MIT Technology Review",
-      "category": "Research",
-      "date": "2026-11-30T16:40:30+00:00"
-    },
-    {
-      "title": "Greater Zurich: A frontier lab for physical AI",
-      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it",
-      "source": "MIT Technology Review",
-      "category": "Research",
-      "date": "2026-11-30T13:00:00+00:00"
-    },
-    {
-      "title": "AI learns from us. How can we learn from AI?",
-      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt,",
-      "source": "MIT Technology Review",
-      "category": "Research",
-      "date": "2026-11-30T10:00:00+00:00"
-    },
-    {
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "source": "OpenAI",
-      "category": "Products",
-      "date": "2026-11-30T08:00:00+00:00"
-    },
-    {
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "source": "OpenAI",
-      "category": "Products",
-      "date": "2026-11-30T00:00:00+00:00"
-    },
-    {
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-      "source": "OpenAI",
-      "category": "Products",
-      "date": "2026-11-30T00:00:00+00:00"
-    },
-    {
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "source": "Google DeepMind",
-      "category": "Research",
-      "date": "2026-11-24T13:07:53+00:00"
-    },
-    {
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "source": "OpenAI",
-      "category": "Products",
-      "date": "2026-11-24T13:00:00+00:00"
-    },
-    {
-      "title": "Searching for distant planets with Astra",
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "source": "OpenAI",
-      "category": "Products",
-      "date": "2026-11-24T11:00:00+00:00"
-    },
-    {
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "source": "OpenAI",
-      "category": "Products",
-      "date": "2026-11-24T00:00:00+00:00"
+      "category": "Industry",
+      "date": "2026-12-02T20:00:00+00:00",
+      "editorial_status": "published",
+      "editorial": {
+        "headline": "OpenAI research examines how businesses are using advanced reasoning models",
+        "dek": "OpenAI Economic Research has published an analysis of business use of frontier reasoning models, including differences across job roles and capabilities.",
+        "what_happened": "The research examines the growing use of advanced reasoning models in business settings. It looks at how usage differs depending on the role and the capabilities being used.",
+        "key_details": [
+          "The analysis comes from OpenAI Economic Research.",
+          "It focuses on business use of frontier reasoning models.",
+          "It examines variation across roles and model capabilities."
+        ],
+        "why_it_matters": "A single adoption figure can hide how differently teams use AI. Looking at usage by role and capability can provide a more detailed picture of where these systems are being applied.",
+        "what_next": "The RSS summary does not include the study’s underlying data, sample size or specific findings, so no numerical conclusions can be drawn from it here.",
+        "takeaway": "Understanding business AI adoption requires looking beyond overall usage to the tasks and roles involved."
+      }
     }
   ],
   "feed_errors": [
     "Anthropic: HTTPError",
     "Microsoft AI: HTTPError"
   ],
-  "max_age_days": 60
+  "max_age_days": 60,
+  "editorial_model": "Manually edited by NeuralBrief"
 }
