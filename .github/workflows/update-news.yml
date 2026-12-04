@@ -1,0 +1,33 @@
+name: Update NeuralBrief news
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/update_feed.py"
+      - ".github/workflows/update-news.yml"
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collect and quality-check RSS items
+        run: python scripts/update_feed.py
+      - name: Commit updated edition
+        run: |
+          git config user.name "NeuralBrief Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/stories.json
+          if git diff --cached --quiet; then
+            echo "No feed changes."
+          else
+            git commit -m "Update automated news edition"
+            git push
+          fi
