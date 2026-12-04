@@ -5,7 +5,7 @@ function safe(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&l
 function editorialBody(x){
  const e=x.editorial||{};
  const details=Array.isArray(e.key_details)?e.key_details.map(v=>'<li>'+safe(v)+'</li>').join(''):'';
- return '<div class="editorial-body"><section><h4>What happened?</h4><p>'+safe(e.what_happened)+'</p></section><section><h4>Key details</h4><ul>'+details+'</ul></section><section><h4>Why it matters</h4><p>'+safe(e.why_it_matters)+'</p></section><section><h4>What to watch</h4><p>'+safe(e.what_next)+'</p></section><section class="takeaway"><h4>NeuralBrief takeaway</h4><p>'+safe(e.takeaway)+'</p></section></div>';
+ return '<div class="editorial-body"><section><h4>What happened?</h4><p>'+safe(e.what_happened)+'</p></section><section><h4>Key details</h4><ul>'+details+'</ul></section><section><h4>Why it matters</h4><p>'+safe(e.why_it_matters)+'</p></section><section><h4>What to watch</h4><p>'+safe(e.what_next)+'</p></section><section class="takeaway"><h4>NeuralBrief takeaway</h4><p>'+safe(e.takeaway)+'</p></section><p class="source-note"><a href="'+safe(x.url)+'" target="_blank" rel="noopener">Source: ↗</a></p></div>';
 }
 function storyCard(x,featured=false){
  const e=x.editorial||{};
@@ -13,11 +13,11 @@ function storyCard(x,featured=false){
  const dek=safe(e.dek||'');
  const body=editorialBody(x);
  const tag=safe(x.category||'AI & TECHNOLOGY');
- const meta=safe(x.source)+' · '+dateFmt(x.date);
+ const meta=dateFmt(x.date);
  if(featured){
-  return '<article class="feature-card"><div class="feature-art" aria-hidden="true"><div class="orb"></div></div><div class="feature-copy"><span class="tag">'+tag+'</span><h2>'+title+'</h2><p>'+dek+'</p><div class="story-meta">'+meta+' · <a href="'+safe(x.url)+'" target="_blank" rel="noopener">ORIGINAL SOURCE ↗</a></div><details class="article-expand"><summary>Read the full NeuralBrief report</summary>'+body+'</details></div></article>';
+  return '<article class="feature-card"><div class="feature-art" aria-hidden="true"><div class="orb"></div></div><div class="feature-copy"><span class="tag">'+tag+'</span><h2>'+title+'</h2><p>'+dek+'</p><div class="story-meta">'+meta+'</div><details class="article-expand"><summary>Read the full NeuralBrief report</summary>'+body+'</details></div></article>';
  }
- return '<article class="story-card"><span class="tag">'+tag+'</span><h3>'+title+'</h3><p>'+dek+'</p><div class="story-meta">'+meta+' · <a href="'+safe(x.url)+'" target="_blank" rel="noopener">SOURCE ↗</a></div><details class="article-expand"><summary>Read the report</summary>'+body+'</details></article>';
+ return '<article class="story-card"><span class="tag">'+tag+'</span><h3>'+title+'</h3><p>'+dek+'</p><div class="story-meta">'+meta+'</div><details class="article-expand"><summary>Read the report</summary>'+body+'</details></article>';
 }
 function render(items){
  const featured=items[0];
