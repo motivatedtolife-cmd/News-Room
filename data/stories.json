@@ -1,6 +1,75 @@
 {
-  "generated_at": "2026-12-04T13:37:26.277017+00:00",
+  "generated_at": "2026-12-04T22:20:00+05:30",
   "stories": [
+    {
+      "title": "Ai2 releases Molmo 3 with stronger 3D visual understanding",
+      "url": "https://allenai.org/blog/molmo3",
+      "rss_summary": "Ai2 released Molmo 3, an open vision-language family with 4B and 8B models, training data and code. It combines spatial reasoning, 3D grounding, depth estimation, surface orientation and segmentation with general image and video understanding.",
+      "source": "Ai2",
+      "category": "Research",
+      "date": "2026-12-03T00:00:00+00:00",
+      "editorial_status": "published",
+      "editorial": {
+        "headline": "Ai2 opens Molmo 3, a model designed to understand images in 3D",
+        "dek": "The new vision-language models can estimate depth, locate objects across camera views and identify shapes in images. Ai2 is releasing the weights, training data and code for researchers and developers.",
+        "what_happened": "The Allen Institute for AI has released Molmo 3, a family of open vision-language models built to understand spatial details in images and video. Alongside general visual understanding, the models are designed to estimate distances, recognise surface orientation and connect the same object across different camera views.",
+        "key_details": [
+          "Molmo 3 is available in 4-billion and 8-billion parameter versions.",
+          "Ai2 says the models can return points, segmentation masks and 3D bounding boxes to identify objects and regions.",
+          "The release includes model weights, training data and code.",
+          "The work is aimed at areas such as robotics, augmented reality and 3D reconstruction."
+        ],
+        "why_it_matters": "Many visual AI systems can describe what appears in an image but struggle to reason about where objects are and how they relate in space. More precise spatial understanding could support systems that need to interact with the physical world.",
+        "what_next": "Researchers can inspect and adapt the released models and datasets. Ai2 says it wants to improve the pointing and segmentation methods and explore how to combine these abilities with stronger reasoning.",
+        "takeaway": "Molmo 3 is an open research release focused on helping AI move from describing images to understanding their spatial structure."
+      }
+    },
+    {
+      "title": "Microsoft releases MAI Transcribe 2.5 speech recognition model",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "rss_summary": "Microsoft AI released MAI Transcribe 2.5, a speech-to-text model covering 65 languages, supporting up to 10,000 keyword hints and improved speaker diarization. Microsoft says it can transcribe an hour of audio in under six seconds and costs $0.10 per hour of audio.",
+      "source": "Microsoft AI",
+      "category": "Products",
+      "date": "2026-12-03T00:00:00+00:00",
+      "editorial_status": "published",
+      "editorial": {
+        "headline": "Microsoft upgrades its speech model for 65 languages and faster transcripts",
+        "dek": "MAI Transcribe 2.5 adds broader language coverage, keyword hints and improved speaker identification. Microsoft says it can process an hour of audio in less than six seconds.",
+        "what_happened": "Microsoft has released MAI Transcribe 2.5, an updated speech-recognition model for turning audio into text. The company says the model is designed for multilingual recordings, noisy conversations and tasks where it is important to identify which person said each line.",
+        "key_details": [
+          "The model supports 65 languages and automatic language detection.",
+          "Developers can provide up to 10,000 keywords to help recognise specialised terms, names and product vocabulary.",
+          "Microsoft says it reduces word error rate by 23% compared with the previous model across the 60 languages that version supported.",
+          "The company reports that an hour of audio can be transcribed in under six seconds, with pricing set at $0.10 per audio hour."
+        ],
+        "why_it_matters": "Speech recognition is used in meetings, customer support, accessibility and media production. Better handling of accents, specialist vocabulary and speaker changes can make transcripts more useful for the systems that rely on them.",
+        "what_next": "Microsoft says the model is available through Microsoft Foundry and selected partners. Its benchmark and speed figures are company-reported, so real-world results will depend on audio quality and use case.",
+        "takeaway": "MAI Transcribe 2.5 focuses on making speech-to-text faster and more practical for multilingual, multi-speaker audio."
+      }
+    },
+    {
+      "title": "MiniMax introduces M4, a large multimodal open-weight model",
+      "url": "https://ir.minimax.io/news-events/new-releases",
+      "rss_summary": "MiniMax announced M4 on December 4, 2026. The company describes it as a natively multimodal model with 2.74 trillion total parameters, 66 billion active parameters per token and a one-million-token context window. MiniMax says it is its most capable model to date.",
+      "source": "MiniMax",
+      "category": "Industry",
+      "date": "2026-12-04T00:00:00+00:00",
+      "editorial_status": "published",
+      "editorial": {
+        "headline": "MiniMax unveils M4, a multimodal model built for long-context AI work",
+        "dek": "The company says M4 combines text and other media in one model, with 2.74 trillion total parameters and a one-million-token context window.",
+        "what_happened": "AI company MiniMax has introduced M4, a new model that it describes as natively multimodal. The company says the model has 2.74 trillion parameters in total, with 66 billion active for each token, and can handle a context window of up to one million tokens.",
+        "key_details": [
+          "MiniMax describes M4 as its most capable model so far.",
+          "The model is natively multimodal, according to the company.",
+          "It has 2.74 trillion total parameters and 66 billion active parameters per token.",
+          "The announced context window is one million tokens."
+        ],
+        "why_it_matters": "Long context windows can help AI systems work with larger collections of text and other information in one session. A multimodal design also aims to handle different types of input within the same model, although practical performance depends on the tasks and evaluations used.",
+        "what_next": "MiniMax has published the announcement through its investor-relations news feed. Independent testing and real-world use will help clarify how M4 compares with other open-weight models.",
+        "takeaway": "M4 is MiniMax's latest attempt to push multimodal and long-context capabilities in the open-weight model space."
+      }
+    },
     {
       "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
       "url": "https://openai.com/business/customer-stories/intuit",
