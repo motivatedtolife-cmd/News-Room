@@ -238,9 +238,13 @@ def main():
             generated += 1
             time.sleep(1.5)
         except urllib.error.HTTPError as exc:
-            print(f"Gemini API returned HTTP {exc.code}; stopping this edition's rewrite batch.")
-            if exc.code in (401, 403, 429):
-                break
+            try:
+                error_data = json.loads(exc.read().decode("utf-8"))
+                message = error_data.get("error", {}).get("message", "No error message returned")
+            except Exception:
+                message = "No readable error message returned"
+            print(f"Gemini API returned HTTP {exc.code}: {message[:350]}. Stopping this edition's rewrite batch.")
+            break
         except Exception as exc:
             print(f"Editorial generation skipped ({type(exc).__name__}).")
             generated += 1
