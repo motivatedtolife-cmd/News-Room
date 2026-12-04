@@ -1,52 +1,6 @@
 {
-  "generated_at": "2026-12-04T22:20:00+05:30",
+  "generated_at": "2026-12-05T00:11:00+05:30",
   "stories": [
-    {
-      "title": "Ai2 releases Molmo 3 with stronger 3D visual understanding",
-      "url": "https://allenai.org/blog/molmo3",
-      "rss_summary": "Ai2 released Molmo 3, an open vision-language family with 4B and 8B models, training data and code. It combines spatial reasoning, 3D grounding, depth estimation, surface orientation and segmentation with general image and video understanding.",
-      "source": "Ai2",
-      "category": "Research",
-      "date": "2026-12-03T00:00:00+00:00",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "Ai2 opens Molmo 3, a model designed to understand images in 3D",
-        "dek": "The new vision-language models can estimate depth, locate objects across camera views and identify shapes in images. Ai2 is releasing the weights, training data and code for researchers and developers.",
-        "what_happened": "The Allen Institute for AI has released Molmo 3, a family of open vision-language models built to understand spatial details in images and video. Alongside general visual understanding, the models are designed to estimate distances, recognise surface orientation and connect the same object across different camera views.",
-        "key_details": [
-          "Molmo 3 is available in 4-billion and 8-billion parameter versions.",
-          "Ai2 says the models can return points, segmentation masks and 3D bounding boxes to identify objects and regions.",
-          "The release includes model weights, training data and code.",
-          "The work is aimed at areas such as robotics, augmented reality and 3D reconstruction."
-        ],
-        "why_it_matters": "Many visual AI systems can describe what appears in an image but struggle to reason about where objects are and how they relate in space. More precise spatial understanding could support systems that need to interact with the physical world.",
-        "what_next": "Researchers can inspect and adapt the released models and datasets. Ai2 says it wants to improve the pointing and segmentation methods and explore how to combine these abilities with stronger reasoning.",
-        "takeaway": "Molmo 3 is an open research release focused on helping AI move from describing images to understanding their spatial structure."
-      }
-    },
-    {
-      "title": "Microsoft releases MAI Transcribe 2.5 speech recognition model",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "rss_summary": "Microsoft AI released MAI Transcribe 2.5, a speech-to-text model covering 65 languages, supporting up to 10,000 keyword hints and improved speaker diarization. Microsoft says it can transcribe an hour of audio in under six seconds and costs $0.10 per hour of audio.",
-      "source": "Microsoft AI",
-      "category": "Products",
-      "date": "2026-12-03T00:00:00+00:00",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "Microsoft upgrades its speech model for 65 languages and faster transcripts",
-        "dek": "MAI Transcribe 2.5 adds broader language coverage, keyword hints and improved speaker identification. Microsoft says it can process an hour of audio in less than six seconds.",
-        "what_happened": "Microsoft has released MAI Transcribe 2.5, an updated speech-recognition model for turning audio into text. The company says the model is designed for multilingual recordings, noisy conversations and tasks where it is important to identify which person said each line.",
-        "key_details": [
-          "The model supports 65 languages and automatic language detection.",
-          "Developers can provide up to 10,000 keywords to help recognise specialised terms, names and product vocabulary.",
-          "Microsoft says it reduces word error rate by 23% compared with the previous model across the 60 languages that version supported.",
-          "The company reports that an hour of audio can be transcribed in under six seconds, with pricing set at $0.10 per audio hour."
-        ],
-        "why_it_matters": "Speech recognition is used in meetings, customer support, accessibility and media production. Better handling of accents, specialist vocabulary and speaker changes can make transcripts more useful for the systems that rely on them.",
-        "what_next": "Microsoft says the model is available through Microsoft Foundry and selected partners. Its benchmark and speed figures are company-reported, so real-world results will depend on audio quality and use case.",
-        "takeaway": "MAI Transcribe 2.5 focuses on making speech-to-text faster and more practical for multilingual, multi-speaker audio."
-      }
-    },
     {
       "title": "MiniMax introduces M4, a large multimodal open-weight model",
       "url": "https://ir.minimax.io/news-events/new-releases",
@@ -68,6 +22,52 @@
         "why_it_matters": "Long context windows can help AI systems work with larger collections of text and other information in one session. A multimodal design also aims to handle different types of input within the same model, although practical performance depends on the tasks and evaluations used.",
         "what_next": "MiniMax has published the announcement through its investor-relations news feed. Independent testing and real-world use will help clarify how M4 compares with other open-weight models.",
         "takeaway": "M4 is MiniMax's latest attempt to push multimodal and long-context capabilities in the open-weight model space."
+      }
+    },
+    {
+      "title": "Alibaba's Qwen team releases Qwen4-35B-A3B as an open model",
+      "url": "https://github.com/QwenLM/Qwen4",
+      "rss_summary": "The Qwen team announced Qwen4-35B-A3B on December 4, 2026. The open-weight multimodal model supports text, images and video, a one-million-token context window, and an Apache 2.0 license. Its architecture uses about 3.8 billion active parameters per token.",
+      "source": "Qwen Team",
+      "category": "Products",
+      "date": "2026-12-04T00:00:00+00:00",
+      "editorial_status": "published",
+      "editorial": {
+        "headline": "Alibaba releases Qwen4, an open multimodal model with a million-token context",
+        "dek": "The Qwen team has published Qwen4-35B-A3B, a model that accepts text, images and video. Its open weights are available under the Apache 2.0 licence.",
+        "what_happened": "Alibaba's Qwen team has released Qwen4-35B-A3B, the first downloadable model in its Qwen4 family. The model is built to work with text, images and video, and supports a context window of up to one million tokens.",
+        "key_details": [
+          "The model has around 35 billion main parameters, with about 3.8 billion active per token.",
+          "It supports native text, image and video inputs.",
+          "The model supports a one-million-token context window.",
+          "The Qwen team lists the model under the Apache 2.0 licence and publishes its weights through Hugging Face and ModelScope."
+        ],
+        "why_it_matters": "A long context window can help a model process larger collections of information in one session. Open weights also let developers run and adapt the model on infrastructure they control.",
+        "what_next": "Developers can test the release through supported model frameworks and deployment tools. Independent evaluations will help establish how it performs across different tasks and hardware.",
+        "takeaway": "Qwen4 brings multimodal input and long-context support to a new open-weight model release."
+      }
+    },
+    {
+      "title": "Fujitsu announces PHOTON architecture and sovereign AI tools",
+      "url": "https://global.fujitsu/en-global/pr/news/2026/12/04-02",
+      "rss_summary": "Fujitsu announced Kozuchi PHOTON, an architecture intended to convert transformer-based open-weight models for more efficient inference, and a 35-billion-parameter model trained using the architecture. Fujitsu reports up to roughly 10x throughput in selected long-context tests and has begun customer proof-of-concept trials.",
+      "source": "Fujitsu",
+      "category": "Industry",
+      "date": "2026-12-04T00:00:00+00:00",
+      "editorial_status": "published",
+      "editorial": {
+        "headline": "Fujitsu says its new AI architecture can speed up some LLM workloads",
+        "dek": "Kozuchi PHOTON is designed to reduce the computing and memory needed for inference. Fujitsu says selected long-context tests showed throughput gains of around ten times.",
+        "what_happened": "Fujitsu has announced Kozuchi PHOTON, an architecture and model-conversion technology for transformer-based open-weight language models. The company says the approach reorganises how text is processed to reduce computation and memory use while maintaining evaluation accuracy.",
+        "key_details": [
+          "Fujitsu reports roughly 10x inference-throughput improvement in selected tests involving long inputs of about one million tokens.",
+          "The company also introduced a 35-billion-parameter model trained using the PHOTON architecture.",
+          "Fujitsu says its model exceeded Gemma 4 26B A4B on 21 of 26 benchmarks in its own evaluation.",
+          "Customer proof-of-concept trials began on December 4, 2026."
+        ],
+        "why_it_matters": "Running large language models can require substantial computing resources. If the reported efficiency gains hold in independent and varied deployments, model conversion could reduce the hardware needed for some enterprise workloads.",
+        "what_next": "Fujitsu says it will evaluate the technology with customers. The reported speed and benchmark results are company measurements, so performance outside the tested setup remains to be established.",
+        "takeaway": "Fujitsu is targeting the cost and infrastructure demands of enterprise AI, but its headline performance claims still need broader validation."
       }
     },
     {
@@ -181,6 +181,52 @@
       }
     },
     {
+      "title": "Ai2 releases Molmo 3 with stronger 3D visual understanding",
+      "url": "https://allenai.org/blog/molmo3",
+      "rss_summary": "Ai2 released Molmo 3, an open vision-language family with 4B and 8B models, training data and code. It combines spatial reasoning, 3D grounding, depth estimation, surface orientation and segmentation with general image and video understanding.",
+      "source": "Ai2",
+      "category": "Research",
+      "date": "2026-12-03T00:00:00+00:00",
+      "editorial_status": "published",
+      "editorial": {
+        "headline": "Ai2 opens Molmo 3, a model designed to understand images in 3D",
+        "dek": "The new vision-language models can estimate depth, locate objects across camera views and identify shapes in images. Ai2 is releasing the weights, training data and code for researchers and developers.",
+        "what_happened": "The Allen Institute for AI has released Molmo 3, a family of open vision-language models built to understand spatial details in images and video. Alongside general visual understanding, the models are designed to estimate distances, recognise surface orientation and connect the same object across different camera views.",
+        "key_details": [
+          "Molmo 3 is available in 4-billion and 8-billion parameter versions.",
+          "Ai2 says the models can return points, segmentation masks and 3D bounding boxes to identify objects and regions.",
+          "The release includes model weights, training data and code.",
+          "The work is aimed at areas such as robotics, augmented reality and 3D reconstruction."
+        ],
+        "why_it_matters": "Many visual AI systems can describe what appears in an image but struggle to reason about where objects are and how they relate in space. More precise spatial understanding could support systems that need to interact with the physical world.",
+        "what_next": "Researchers can inspect and adapt the released models and datasets. Ai2 says it wants to improve the pointing and segmentation methods and explore how to combine these abilities with stronger reasoning.",
+        "takeaway": "Molmo 3 is an open research release focused on helping AI move from describing images to understanding their spatial structure."
+      }
+    },
+    {
+      "title": "Microsoft releases MAI Transcribe 2.5 speech recognition model",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "rss_summary": "Microsoft AI released MAI Transcribe 2.5, a speech-to-text model covering 65 languages, supporting up to 10,000 keyword hints and improved speaker diarization. Microsoft says it can transcribe an hour of audio in under six seconds and costs $0.10 per hour of audio.",
+      "source": "Microsoft AI",
+      "category": "Products",
+      "date": "2026-12-03T00:00:00+00:00",
+      "editorial_status": "published",
+      "editorial": {
+        "headline": "Microsoft upgrades its speech model for 65 languages and faster transcripts",
+        "dek": "MAI Transcribe 2.5 adds broader language coverage, keyword hints and improved speaker identification. Microsoft says it can process an hour of audio in less than six seconds.",
+        "what_happened": "Microsoft has released MAI Transcribe 2.5, an updated speech-recognition model for turning audio into text. The company says the model is designed for multilingual recordings, noisy conversations and tasks where it is important to identify which person said each line.",
+        "key_details": [
+          "The model supports 65 languages and automatic language detection.",
+          "Developers can provide up to 10,000 keywords to help recognise specialised terms, names and product vocabulary.",
+          "Microsoft says it reduces word error rate by 23% compared with the previous model across the 60 languages that version supported.",
+          "The company reports that an hour of audio can be transcribed in under six seconds, with pricing set at $0.10 per audio hour."
+        ],
+        "why_it_matters": "Speech recognition is used in meetings, customer support, accessibility and media production. Better handling of accents, specialist vocabulary and speaker changes can make transcripts more useful for the systems that rely on them.",
+        "what_next": "Microsoft says the model is available through Microsoft Foundry and selected partners. Its benchmark and speed figures are company-reported, so real-world results will depend on audio quality and use case.",
+        "takeaway": "MAI Transcribe 2.5 focuses on making speech-to-text faster and more practical for multilingual, multi-speaker audio."
+      }
+    },
+    {
       "title": "Big Tech urges a faster move to quantum-resistant encryption",
       "url": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/",
       "rss_summary": "Reuters reports that OpenAI, Anthropic, Google, Microsoft, Apple, Cloudflare and others are urging organisations to accelerate migration to post-quantum cryptography. US agencies said the reported AI advances do not create an immediate, widespread threat.",
@@ -268,6 +314,29 @@
         "why_it_matters": "The tool puts AI assistance inside a visual game-making workflow rather than limiting it to a chat window. That could make it easier for creators to test ideas and refine a project without handing over creative control.",
         "what_next": "Pillowfort is an early experiment. Google says direct publishing to its Playground platform is planned for a later release.",
         "takeaway": "Pillowfort is Google’s attempt to make AI a hands-on collaborator in game creation, not just a code generator."
+      }
+    },
+    {
+      "title": "Salesforce releases open-weight SOV-Omni-1-Mini voice model",
+      "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+      "rss_summary": "Salesforce's Missionforce Sovereign AI team released SOV-Omni-1-Mini, an Apache 2.0 open-weight model for speech understanding, reasoning and tool use. It pairs a speech encoder with a Gemma 4 31B backbone and can turn spoken requests into tool calls.",
+      "source": "Salesforce Missionforce Sovereign AI",
+      "category": "Products",
+      "date": "2026-12-03T00:00:00+00:00",
+      "editorial_status": "published",
+      "editorial": {
+        "headline": "Salesforce releases an open voice model that can trigger business actions",
+        "dek": "SOV-Omni-1-Mini is designed to understand spoken requests, reason over them and call tools. Its weights are released under the Apache 2.0 licence.",
+        "what_happened": "Salesforce's Missionforce Sovereign AI team has released SOV-Omni-1-Mini, an open-weight model built for speech understanding and reasoning. It is designed to take spoken input and produce either a text response or a structured tool call, such as an instruction to update a customer record.",
+        "key_details": [
+          "The model combines a speech encoder with a Gemma 4 31B language-model backbone.",
+          "It supports speech-to-action workflows and multi-turn voice interactions.",
+          "Salesforce says the model is released under the Apache 2.0 licence.",
+          "The release includes an initial harness for assembling a voice-agent workflow; developers must add a text-to-speech component for spoken replies."
+        ],
+        "why_it_matters": "Voice interfaces often separate speech recognition, language reasoning and actions into different components. Combining speech understanding and reasoning in one model could simplify some voice-agent designs, although production systems still need careful tool permissions and safeguards.",
+        "what_next": "Developers can inspect the released weights and harness. The benchmark rankings in the announcement are reported by the model's authors and should be treated as vendor-reported results until independently reproduced.",
+        "takeaway": "SOV-Omni-1-Mini aims to move voice AI beyond transcription toward spoken requests that can drive tools and workflows."
       }
     },
     {
