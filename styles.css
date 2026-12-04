@@ -40,3 +40,5 @@ footer{padding:38px 6%;display:grid;grid-template-columns:1fr 1fr 1fr;align-item
 .feature-card,.story-card{cursor:pointer}
 .feature-card:focus-visible,.story-card:focus-visible{outline:3px solid #5bcac4;outline-offset:3px}
 .article-expand:not([open]){display:none}
+
+.edition-date{display:flex;flex-direction:column;align-items:flex-end;gap:2px;text-align:right}.edition-date small{font-size:8px;font-weight:600;letter-spacing:.08em;color:#8091a5}@media(max-width:760px){.topline{min-height:42px;height:auto;padding-top:6px;padding-bottom:6px}.edition-date small{font-size:7px;letter-spacing:.04em}}
