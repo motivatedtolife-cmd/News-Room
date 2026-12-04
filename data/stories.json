@@ -1,249 +1,251 @@
 {
-  "generated_at": "2026-12-04T08:18:22.541794+00:00",
+  "generated_at": "2026-12-04T08:29:36.267379+00:00",
   "stories": [
     {
-      "title": "Reinforcement learning with prediction-based rewards",
-      "url": "https://openai.com/index/reinforcement-learning-with-prediction-based-rewards",
-      "summary": "We’ve developed Random Network Distillation (RND), a prediction-based method for encouraging reinforcement learning agents to explore their environments through curiosity, which for the first time exceeds average human performance on Montezuma’s Revenge.",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
       "source": "OpenAI",
       "category": "Products",
-      "date": "Wed, 31 Oct 2018 07:00:00 GMT"
+      "date": "2026-12-03T14:00:00+00:00"
     },
     {
-      "title": "Improving mathematical reasoning with process supervision",
-      "url": "https://openai.com/index/improving-mathematical-reasoning-with-process-supervision",
-      "summary": "We’ve trained a model to achieve a new state-of-the-art in mathematical problem solving by rewarding each correct step of reasoning (“process supervision”) instead of simply rewarding the correct final answer (“outcome supervision”). In addition to boosting performance relative to outcome supervision, process",
-      "source": "OpenAI",
-      "category": "Products",
-      "date": "Wed, 31 May 2023 07:00:00 GMT"
-    },
-    {
-      "title": "Building an early warning system for LLM-aided biological threat creation",
-      "url": "https://openai.com/index/building-an-early-warning-system-for-llm-aided-biological-threat-creation",
-      "summary": "We’re developing a blueprint for evaluating the risk that a large language model (LLM) could aid someone in creating a biological threat. In an evaluation involving both biology experts and students, we found that GPT-4 provides at most a mild uplift in biological threat creation accuracy. While this uplift is not",
-      "source": "OpenAI",
-      "category": "Products",
-      "date": "Wed, 31 Jan 2024 08:00:00 GMT"
-    },
-    {
-      "title": "Requests for Research 2.0",
-      "url": "https://openai.com/index/requests-for-research-2",
-      "summary": "We’re releasing a new batch of seven unsolved problems which have come up in the course of our research at OpenAI.",
-      "source": "OpenAI",
-      "category": "Products",
-      "date": "Wed, 31 Jan 2018 08:00:00 GMT"
-    },
-    {
-      "title": "DALL·E: Introducing outpainting",
-      "url": "https://openai.com/index/dall-e-introducing-outpainting",
-      "summary": "Extend creativity and tell a bigger story with DALL·E images of any size.",
-      "source": "OpenAI",
-      "category": "Products",
-      "date": "Wed, 31 Aug 2022 07:00:00 GMT"
-    },
-    {
-      "title": "Gemini 4 Argon: our next era of frontier intelligence",
-      "url": "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/",
-      "summary": "",
-      "source": "Google DeepMind",
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That",
+      "source": "MIT Technology Review",
       "category": "Research",
-      "date": "Wed, 30 Sep 2026 20:01:45 +0000"
+      "date": "2026-12-03T14:00:00+00:00"
     },
     {
-      "title": "Introducing SynthID Bio",
-      "url": "https://deepmind.google/blog/introducing-synthid-bio/",
-      "summary": "Proof of concept for watermarking AI-generated proteins while preserving biological function.",
-      "source": "Google DeepMind",
+      "title": "Building for two complementary modes of AI work",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy.",
+      "source": "MIT Technology Review",
       "category": "Research",
-      "date": "Wed, 30 Sep 2026 15:03:07 +0000"
+      "date": "2026-12-03T14:00:00+00:00"
     },
     {
-      "title": "Disrupting a coordinated model-distillation campaign",
-      "url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign",
-      "summary": "Learn how OpenAI disrupted a campaign to extract protected model reasoning and is strengthening defenses against adversarial distillation.",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
       "source": "OpenAI",
       "category": "Products",
-      "date": "Wed, 30 Sep 2026 10:30:00 GMT"
+      "date": "2026-12-03T12:00:00+00:00"
     },
     {
-      "title": "Helping small businesses put AI to work",
-      "url": "https://openai.com/index/helping-small-businesses-put-ai-to-work",
-      "summary": "OpenAI is partnering with America’s SBDC to expand hands-on AI training and local support for small businesses, alongside a new report on how small teams are using AI.",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
       "source": "OpenAI",
       "category": "Products",
-      "date": "Wed, 30 Sep 2026 10:00:00 GMT"
+      "date": "2026-12-03T08:00:00+00:00"
     },
     {
-      "title": "Introducing SimpleQA",
-      "url": "https://openai.com/index/introducing-simpleqa",
-      "summary": "A factuality benchmark called SimpleQA that measures the ability for language models to answer short, fact-seeking questions.",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
       "source": "OpenAI",
       "category": "Products",
-      "date": "Wed, 30 Oct 2024 10:00:00 GMT"
+      "date": "2026-12-02T20:00:00+00:00"
     },
     {
-      "title": "Introducing ChatGPT",
-      "url": "https://openai.com/index/chatgpt",
-      "summary": "We’ve trained a model called ChatGPT which interacts in a conversational way. The dialogue format makes it possible for ChatGPT to answer followup questions, admit its mistakes, challenge incorrect premises, and reject inappropriate requests.",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
       "source": "OpenAI",
       "category": "Products",
-      "date": "Wed, 30 Nov 2022 08:00:00 GMT"
+      "date": "2026-12-02T20:00:00+00:00"
     },
     {
-      "title": "OpenAI Fellows Fall 2018",
-      "url": "https://openai.com/index/openai-fellows",
-      "summary": "We’re now accepting applications for the next cohort of OpenAI Fellows, a program which offers a compensated 6-month apprenticeship in AI research at OpenAI.",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "source": "OpenAI",
       "category": "Products",
-      "date": "Wed, 30 May 2018 07:00:00 GMT"
+      "date": "2026-12-02T08:00:00+00:00"
     },
     {
-      "title": "Three lessons for creating a sustainable AI advantage",
-      "url": "https://openai.com/index/intercom",
-      "summary": "Discover how Intercom built a scalable AI platform with 3 key lessons—from evaluations to architecture—to lead the future of customer support.",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
       "source": "OpenAI",
       "category": "Products",
-      "date": "Wed, 30 Jul 2025 00:00:00 GMT"
+      "date": "2026-12-02T01:05:00+00:00"
     },
     {
-      "title": "Introducing gpt-oss-safeguard",
-      "url": "https://openai.com/index/introducing-gpt-oss-safeguard",
-      "summary": "OpenAI introduces gpt-oss-safeguard—open-weight reasoning models for safety classification that let developers apply and iterate on custom policies.",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
       "source": "OpenAI",
       "category": "Products",
-      "date": "Wed, 29 Oct 2025 00:00:00 GMT"
+      "date": "2026-12-02T00:00:00+00:00"
     },
     {
-      "title": "gpt-oss-safeguard technical report",
-      "url": "https://openai.com/index/gpt-oss-safeguard-technical-report",
-      "summary": "gpt-oss-safeguard-120b and gpt-oss-safeguard-20b are two open-weight reasoning models post-trained from the gpt-oss models and trained to reason from a provided policy in order to label content under that policy. In this report, we describe gpt-oss-safeguard’s capabilities and provide our baseline safety evaluations",
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
       "source": "OpenAI",
       "category": "Products",
-      "date": "Wed, 29 Oct 2025 00:00:00 GMT"
+      "date": "2026-12-02T00:00:00+00:00"
     },
     {
-      "title": "Sam Altman returns as CEO, OpenAI has a new initial board",
-      "url": "https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board",
-      "summary": "Mira Murati as CTO, Greg Brockman returns as President. Read messages from CEO Sam Altman and board chair Bret Taylor.",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
       "source": "OpenAI",
       "category": "Products",
-      "date": "Wed, 29 Nov 2023 08:00:00 GMT"
+      "date": "2026-12-02T00:00:00+00:00"
     },
     {
-      "title": "Automating customer support agents",
-      "url": "https://openai.com/index/mavenagi",
-      "summary": "MavenAGI is a new software company for the AI era. They recently launched an AI customer service agent, built on the flexibility of GPT-4, which a number of companies like Tripadvisor, Clickup and Rho are already using to save time and better serve their customers.",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
       "source": "OpenAI",
       "category": "Products",
-      "date": "Wed, 29 May 2024 09:00:00 GMT"
+      "date": "2026-12-01T16:30:00+00:00"
     },
     {
-      "title": "The Newsroom AI Catalyst: a global program with WAN-IFRA",
-      "url": "https://openai.com/index/newsroom-ai-catalyst-global-program-with-wan-ifra",
+      "title": "Building the next cognitive network",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature.",
+      "source": "MIT Technology Review",
+      "category": "Research",
+      "date": "2026-12-01T15:00:00+00:00"
+    },
+    {
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or",
+      "source": "MIT Technology Review",
+      "category": "Research",
+      "date": "2026-12-01T13:00:00+00:00"
+    },
+    {
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done",
+      "source": "MIT Technology Review",
+      "category": "Research",
+      "date": "2026-12-01T12:00:00+00:00"
+    },
+    {
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.  The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will",
+      "source": "MIT Technology Review",
+      "category": "Research",
+      "date": "2026-12-01T10:25:16+00:00"
+    },
+    {
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in",
+      "source": "MIT Technology Review",
+      "category": "Research",
+      "date": "2026-11-30T18:19:07+00:00"
+    },
+    {
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than",
+      "source": "MIT Technology Review",
+      "category": "Research",
+      "date": "2026-11-30T16:40:30+00:00"
+    },
+    {
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it",
+      "source": "MIT Technology Review",
+      "category": "Research",
+      "date": "2026-11-30T13:00:00+00:00"
+    },
+    {
+      "title": "AI learns from us. How can we learn from AI?",
+      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt,",
+      "source": "MIT Technology Review",
+      "category": "Research",
+      "date": "2026-11-30T10:00:00+00:00"
+    },
+    {
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "2026-11-30T08:00:00+00:00"
+    },
+    {
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "2026-11-30T00:00:00+00:00"
+    },
+    {
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "2026-11-30T00:00:00+00:00"
+    },
+    {
+      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "2026-11-24T13:00:00+00:00"
+    },
+    {
+      "title": "Searching for distant planets with Astra",
+      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "2026-11-24T11:00:00+00:00"
+    },
+    {
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "2026-11-24T00:00:00+00:00"
+    },
+    {
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "url": "https://openai.com/business/customer-stories/ifood",
       "summary": "",
       "source": "OpenAI",
       "category": "Products",
-      "date": "Wed, 29 May 2024 08:00:00 GMT"
+      "date": "2026-11-24T00:00:00+00:00"
     },
     {
-      "title": "Enhancing news in ChatGPT with The Atlantic",
-      "url": "https://openai.com/index/enhancing-news-in-chatgpt-with-the-atlantic",
-      "summary": "The Atlantic is announcing a strategic content and product partnership with OpenAI, which positions The Atlantic as a premium news source within OpenAI. The Atlantic’s articles will be discoverable within OpenAI’s products, including ChatGPT, and as a partner, The Atlantic will help to shape how news is surfaced and",
+      "title": "How Intentful uses dots to make more time for growth",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
       "source": "OpenAI",
       "category": "Products",
-      "date": "Wed, 29 May 2024 07:30:00 GMT"
+      "date": "2026-11-24T00:00:00+00:00"
     },
     {
-      "title": "A Content and Product Partnership with Vox Media",
-      "url": "https://openai.com/index/a-content-and-product-partnership-with-vox-media",
-      "summary": "In a multi-faceted agreement, Vox Media’s content will enhance the output of OpenAI’s ChatGPT, and the company will build on OpenAI’s technology to develop products to better serve its audiences and advertisers.",
+      "title": "OpenAI and Cisco introduce Shirudo",
+      "url": "https://openai.com/index/introducing-shirudo",
+      "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
       "source": "OpenAI",
       "category": "Products",
-      "date": "Wed, 29 May 2024 07:00:00 GMT"
-    },
-    {
-      "title": "We’re launching Lyria 3.5 in Google Flow Music, with advances across musicality, lyrics, vocals, and creative control",
-      "url": "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control/",
-      "summary": "",
-      "source": "Google DeepMind",
-      "category": "Research",
-      "date": "Wed, 29 Jul 2026 16:02:10 +0000"
-    },
-    {
-      "title": "How enabling two settings tripled our scores on the ARC-AGI-3 benchmark",
-      "url": "https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores",
-      "summary": "How two API settings improved GPT-5.6 performance on ARC-AGI-3, boosting scores and efficiency by retaining reasoning and enabling compaction.",
-      "source": "OpenAI",
-      "category": "Products",
-      "date": "Wed, 29 Jul 2026 15:00:00 GMT"
-    },
-    {
-      "title": "Accelerating scientific discovery with ChatGPT for Academic Researchers",
-      "url": "https://openai.com/index/chatgpt-for-academic-researchers",
-      "summary": "OpenAI is giving 100,000 academic researchers free access to ChatGPT's most advanced AI models to accelerate scientific research, collaboration, and discovery.",
-      "source": "OpenAI",
-      "category": "Products",
-      "date": "Wed, 29 Jul 2026 10:00:00 GMT"
-    },
-    {
-      "title": "How GPT-5.6 fuses frontier intelligence with frontier efficiency",
-      "url": "https://openai.com/index/gpt-5-6-frontier-intelligence-efficiency",
-      "summary": "GPT-5.6 improves AI efficiency across models, inference, and agentic workflows, helping deliver more useful intelligence per dollar.",
-      "source": "OpenAI",
-      "category": "Products",
-      "date": "Wed, 29 Jul 2026 00:00:00 GMT"
-    },
-    {
-      "title": "Where the goblins came from",
-      "url": "https://openai.com/index/where-the-goblins-came-from",
-      "summary": "How goblin outputs spread in AI models: timeline, root cause, and fixes behind personality-driven quirks in GPT-5 behavior.",
-      "source": "OpenAI",
-      "category": "Products",
-      "date": "Wed, 29 Apr 2026 20:00:00 GMT"
-    },
-    {
-      "title": "Building the compute infrastructure for the Intelligence Age",
-      "url": "https://openai.com/index/building-the-compute-infrastructure-for-the-intelligence-age",
-      "summary": "OpenAI scales Stargate to build the compute infrastructure powering AGI, adding new data center capacity to meet growing AI demand.",
-      "source": "OpenAI",
-      "category": "Products",
-      "date": "Wed, 29 Apr 2026 15:00:00 GMT"
-    },
-    {
-      "title": "Cybersecurity in the Intelligence Age",
-      "url": "https://openai.com/index/cybersecurity-in-the-intelligence-age",
-      "summary": "OpenAI outlines a five-part action plan for strengthening cybersecurity in the Intelligence Age, focused on democratizing AI-powered cyber defense and protecting critical systems.",
-      "source": "OpenAI",
-      "category": "Products",
-      "date": "Wed, 29 Apr 2026 04:00:00 GMT"
-    },
-    {
-      "title": "DALL·E now available without waitlist",
-      "url": "https://openai.com/index/dall-e-now-available-without-waitlist",
-      "summary": "New users can start creating straight away. Lessons learned from deployment and improvements to our safety systems make wider availability possible.",
-      "source": "OpenAI",
-      "category": "Products",
-      "date": "Wed, 28 Sep 2022 07:00:00 GMT"
-    },
-    {
-      "title": "Evernote turns AI-driven discovery into paid subscriptions",
-      "url": "https://openai.com/ads/customers/evernote",
-      "summary": "Evernote used ChatGPT Ads to introduce its note-taking app to people working with AI. The team tracked how often free trials led to paid subscriptions.",
-      "source": "OpenAI",
-      "category": "Products",
-      "date": "Wed, 28 Oct 2026 19:40:49 GMT"
-    },
-    {
-      "title": "Gemini 4 Carbon: Our next frontier model",
-      "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
-      "summary": "",
-      "source": "Google DeepMind",
-      "category": "Research",
-      "date": "Wed, 28 Oct 2026 17:00:58 +0000"
+      "date": "2026-11-23T21:20:00+00:00"
     }
   ],
   "feed_errors": [
+    "Google DeepMind: ParseError",
     "Anthropic: HTTPError",
     "Microsoft AI: HTTPError"
-  ]
+  ],
+  "max_age_days": 60
 }
