@@ -1,1 +1,249 @@
-{"generated_at":null,"stories":[],"feed_errors":[]}
+{
+  "generated_at": "2026-12-04T08:18:22.541794+00:00",
+  "stories": [
+    {
+      "title": "Reinforcement learning with prediction-based rewards",
+      "url": "https://openai.com/index/reinforcement-learning-with-prediction-based-rewards",
+      "summary": "We’ve developed Random Network Distillation (RND), a prediction-based method for encouraging reinforcement learning agents to explore their environments through curiosity, which for the first time exceeds average human performance on Montezuma’s Revenge.",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "Wed, 31 Oct 2018 07:00:00 GMT"
+    },
+    {
+      "title": "Improving mathematical reasoning with process supervision",
+      "url": "https://openai.com/index/improving-mathematical-reasoning-with-process-supervision",
+      "summary": "We’ve trained a model to achieve a new state-of-the-art in mathematical problem solving by rewarding each correct step of reasoning (“process supervision”) instead of simply rewarding the correct final answer (“outcome supervision”). In addition to boosting performance relative to outcome supervision, process",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "Wed, 31 May 2023 07:00:00 GMT"
+    },
+    {
+      "title": "Building an early warning system for LLM-aided biological threat creation",
+      "url": "https://openai.com/index/building-an-early-warning-system-for-llm-aided-biological-threat-creation",
+      "summary": "We’re developing a blueprint for evaluating the risk that a large language model (LLM) could aid someone in creating a biological threat. In an evaluation involving both biology experts and students, we found that GPT-4 provides at most a mild uplift in biological threat creation accuracy. While this uplift is not",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "Wed, 31 Jan 2024 08:00:00 GMT"
+    },
+    {
+      "title": "Requests for Research 2.0",
+      "url": "https://openai.com/index/requests-for-research-2",
+      "summary": "We’re releasing a new batch of seven unsolved problems which have come up in the course of our research at OpenAI.",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "Wed, 31 Jan 2018 08:00:00 GMT"
+    },
+    {
+      "title": "DALL·E: Introducing outpainting",
+      "url": "https://openai.com/index/dall-e-introducing-outpainting",
+      "summary": "Extend creativity and tell a bigger story with DALL·E images of any size.",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "Wed, 31 Aug 2022 07:00:00 GMT"
+    },
+    {
+      "title": "Gemini 4 Argon: our next era of frontier intelligence",
+      "url": "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/",
+      "summary": "",
+      "source": "Google DeepMind",
+      "category": "Research",
+      "date": "Wed, 30 Sep 2026 20:01:45 +0000"
+    },
+    {
+      "title": "Introducing SynthID Bio",
+      "url": "https://deepmind.google/blog/introducing-synthid-bio/",
+      "summary": "Proof of concept for watermarking AI-generated proteins while preserving biological function.",
+      "source": "Google DeepMind",
+      "category": "Research",
+      "date": "Wed, 30 Sep 2026 15:03:07 +0000"
+    },
+    {
+      "title": "Disrupting a coordinated model-distillation campaign",
+      "url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign",
+      "summary": "Learn how OpenAI disrupted a campaign to extract protected model reasoning and is strengthening defenses against adversarial distillation.",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "Wed, 30 Sep 2026 10:30:00 GMT"
+    },
+    {
+      "title": "Helping small businesses put AI to work",
+      "url": "https://openai.com/index/helping-small-businesses-put-ai-to-work",
+      "summary": "OpenAI is partnering with America’s SBDC to expand hands-on AI training and local support for small businesses, alongside a new report on how small teams are using AI.",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "Wed, 30 Sep 2026 10:00:00 GMT"
+    },
+    {
+      "title": "Introducing SimpleQA",
+      "url": "https://openai.com/index/introducing-simpleqa",
+      "summary": "A factuality benchmark called SimpleQA that measures the ability for language models to answer short, fact-seeking questions.",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "Wed, 30 Oct 2024 10:00:00 GMT"
+    },
+    {
+      "title": "Introducing ChatGPT",
+      "url": "https://openai.com/index/chatgpt",
+      "summary": "We’ve trained a model called ChatGPT which interacts in a conversational way. The dialogue format makes it possible for ChatGPT to answer followup questions, admit its mistakes, challenge incorrect premises, and reject inappropriate requests.",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "Wed, 30 Nov 2022 08:00:00 GMT"
+    },
+    {
+      "title": "OpenAI Fellows Fall 2018",
+      "url": "https://openai.com/index/openai-fellows",
+      "summary": "We’re now accepting applications for the next cohort of OpenAI Fellows, a program which offers a compensated 6-month apprenticeship in AI research at OpenAI.",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "Wed, 30 May 2018 07:00:00 GMT"
+    },
+    {
+      "title": "Three lessons for creating a sustainable AI advantage",
+      "url": "https://openai.com/index/intercom",
+      "summary": "Discover how Intercom built a scalable AI platform with 3 key lessons—from evaluations to architecture—to lead the future of customer support.",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "Wed, 30 Jul 2025 00:00:00 GMT"
+    },
+    {
+      "title": "Introducing gpt-oss-safeguard",
+      "url": "https://openai.com/index/introducing-gpt-oss-safeguard",
+      "summary": "OpenAI introduces gpt-oss-safeguard—open-weight reasoning models for safety classification that let developers apply and iterate on custom policies.",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "Wed, 29 Oct 2025 00:00:00 GMT"
+    },
+    {
+      "title": "gpt-oss-safeguard technical report",
+      "url": "https://openai.com/index/gpt-oss-safeguard-technical-report",
+      "summary": "gpt-oss-safeguard-120b and gpt-oss-safeguard-20b are two open-weight reasoning models post-trained from the gpt-oss models and trained to reason from a provided policy in order to label content under that policy. In this report, we describe gpt-oss-safeguard’s capabilities and provide our baseline safety evaluations",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "Wed, 29 Oct 2025 00:00:00 GMT"
+    },
+    {
+      "title": "Sam Altman returns as CEO, OpenAI has a new initial board",
+      "url": "https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board",
+      "summary": "Mira Murati as CTO, Greg Brockman returns as President. Read messages from CEO Sam Altman and board chair Bret Taylor.",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "Wed, 29 Nov 2023 08:00:00 GMT"
+    },
+    {
+      "title": "Automating customer support agents",
+      "url": "https://openai.com/index/mavenagi",
+      "summary": "MavenAGI is a new software company for the AI era. They recently launched an AI customer service agent, built on the flexibility of GPT-4, which a number of companies like Tripadvisor, Clickup and Rho are already using to save time and better serve their customers.",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "Wed, 29 May 2024 09:00:00 GMT"
+    },
+    {
+      "title": "The Newsroom AI Catalyst: a global program with WAN-IFRA",
+      "url": "https://openai.com/index/newsroom-ai-catalyst-global-program-with-wan-ifra",
+      "summary": "",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "Wed, 29 May 2024 08:00:00 GMT"
+    },
+    {
+      "title": "Enhancing news in ChatGPT with The Atlantic",
+      "url": "https://openai.com/index/enhancing-news-in-chatgpt-with-the-atlantic",
+      "summary": "The Atlantic is announcing a strategic content and product partnership with OpenAI, which positions The Atlantic as a premium news source within OpenAI. The Atlantic’s articles will be discoverable within OpenAI’s products, including ChatGPT, and as a partner, The Atlantic will help to shape how news is surfaced and",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "Wed, 29 May 2024 07:30:00 GMT"
+    },
+    {
+      "title": "A Content and Product Partnership with Vox Media",
+      "url": "https://openai.com/index/a-content-and-product-partnership-with-vox-media",
+      "summary": "In a multi-faceted agreement, Vox Media’s content will enhance the output of OpenAI’s ChatGPT, and the company will build on OpenAI’s technology to develop products to better serve its audiences and advertisers.",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "Wed, 29 May 2024 07:00:00 GMT"
+    },
+    {
+      "title": "We’re launching Lyria 3.5 in Google Flow Music, with advances across musicality, lyrics, vocals, and creative control",
+      "url": "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control/",
+      "summary": "",
+      "source": "Google DeepMind",
+      "category": "Research",
+      "date": "Wed, 29 Jul 2026 16:02:10 +0000"
+    },
+    {
+      "title": "How enabling two settings tripled our scores on the ARC-AGI-3 benchmark",
+      "url": "https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores",
+      "summary": "How two API settings improved GPT-5.6 performance on ARC-AGI-3, boosting scores and efficiency by retaining reasoning and enabling compaction.",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "Wed, 29 Jul 2026 15:00:00 GMT"
+    },
+    {
+      "title": "Accelerating scientific discovery with ChatGPT for Academic Researchers",
+      "url": "https://openai.com/index/chatgpt-for-academic-researchers",
+      "summary": "OpenAI is giving 100,000 academic researchers free access to ChatGPT's most advanced AI models to accelerate scientific research, collaboration, and discovery.",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "Wed, 29 Jul 2026 10:00:00 GMT"
+    },
+    {
+      "title": "How GPT-5.6 fuses frontier intelligence with frontier efficiency",
+      "url": "https://openai.com/index/gpt-5-6-frontier-intelligence-efficiency",
+      "summary": "GPT-5.6 improves AI efficiency across models, inference, and agentic workflows, helping deliver more useful intelligence per dollar.",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "Wed, 29 Jul 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Where the goblins came from",
+      "url": "https://openai.com/index/where-the-goblins-came-from",
+      "summary": "How goblin outputs spread in AI models: timeline, root cause, and fixes behind personality-driven quirks in GPT-5 behavior.",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "Wed, 29 Apr 2026 20:00:00 GMT"
+    },
+    {
+      "title": "Building the compute infrastructure for the Intelligence Age",
+      "url": "https://openai.com/index/building-the-compute-infrastructure-for-the-intelligence-age",
+      "summary": "OpenAI scales Stargate to build the compute infrastructure powering AGI, adding new data center capacity to meet growing AI demand.",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "Wed, 29 Apr 2026 15:00:00 GMT"
+    },
+    {
+      "title": "Cybersecurity in the Intelligence Age",
+      "url": "https://openai.com/index/cybersecurity-in-the-intelligence-age",
+      "summary": "OpenAI outlines a five-part action plan for strengthening cybersecurity in the Intelligence Age, focused on democratizing AI-powered cyber defense and protecting critical systems.",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "Wed, 29 Apr 2026 04:00:00 GMT"
+    },
+    {
+      "title": "DALL·E now available without waitlist",
+      "url": "https://openai.com/index/dall-e-now-available-without-waitlist",
+      "summary": "New users can start creating straight away. Lessons learned from deployment and improvements to our safety systems make wider availability possible.",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "Wed, 28 Sep 2022 07:00:00 GMT"
+    },
+    {
+      "title": "Evernote turns AI-driven discovery into paid subscriptions",
+      "url": "https://openai.com/ads/customers/evernote",
+      "summary": "Evernote used ChatGPT Ads to introduce its note-taking app to people working with AI. The team tracked how often free trials led to paid subscriptions.",
+      "source": "OpenAI",
+      "category": "Products",
+      "date": "Wed, 28 Oct 2026 19:40:49 GMT"
+    },
+    {
+      "title": "Gemini 4 Carbon: Our next frontier model",
+      "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
+      "summary": "",
+      "source": "Google DeepMind",
+      "category": "Research",
+      "date": "Wed, 28 Oct 2026 17:00:58 +0000"
+    }
+  ],
+  "feed_errors": [
+    "Anthropic: HTTPError",
+    "Microsoft AI: HTTPError"
+  ]
+}
