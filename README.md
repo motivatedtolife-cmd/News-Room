@@ -24,3 +24,5 @@ GitHub Actions and Render have usage limits and policies that can change. This p
 
 ## Before monetisation
 Add a real contact address, verify all policy pages, provide original editorial value and review current AdSense eligibility requirements. Approval and earnings are not guaranteed. A free hosting subdomain may not be suitable for every advertising programme.
+
+<!-- Render auto-deploy connectivity test: 2026-12-05 00:38 IST -->
