@@ -15,10 +15,36 @@ function storyCard(x,featured=false){
  const tag=safe(x.category||'AI & TECHNOLOGY');
  const meta=dateFmt(x.date);
  if(featured){
-  return '<article class="feature-card"><div class="feature-art" aria-hidden="true"><div class="orb"></div></div><div class="feature-copy"><span class="tag">'+tag+'</span><h2>'+title+'</h2><p>'+dek+'</p><div class="story-meta">'+meta+'</div><details class="article-expand"><summary>Read the full NeuralBrief report</summary>'+body+'</details></div></article>';
+  return '<article class="feature-card" tabindex="0" aria-expanded="false" aria-label="Open report: '+title+'"><div class="feature-art" aria-hidden="true"><div class="orb"></div></div><div class="feature-copy"><span class="tag">'+tag+'</span><h2>'+title+'</h2><p>'+dek+'</p><div class="story-meta">'+meta+'</div><details class="article-expand">'+body+'</details></div></article>';
  }
- return '<article class="story-card"><span class="tag">'+tag+'</span><h3>'+title+'</h3><p>'+dek+'</p><div class="story-meta">'+meta+'</div><details class="article-expand"><summary>Read the report</summary>'+body+'</details></article>';
+ return '<article class="story-card" tabindex="0" aria-expanded="false" aria-label="Open report: '+title+'"><span class="tag">'+tag+'</span><h3>'+title+'</h3><p>'+dek+'</p><div class="story-meta">'+meta+'</div><details class="article-expand">'+body+'</details></article>';
 }
+function toggleStory(card){
+ const details=card.querySelector('.article-expand');
+ if(!details)return;
+ const shouldOpen=!details.open;
+ document.querySelectorAll('.feature-card .article-expand[open],.story-card .article-expand[open]').forEach(d=>{
+  d.open=false;
+  const parent=d.closest('.feature-card,.story-card');
+  if(parent)parent.setAttribute('aria-expanded','false');
+ });
+ if(shouldOpen){
+  details.open=true;
+  card.setAttribute('aria-expanded','true');
+ }
+}
+document.addEventListener('click',event=>{
+ const card=event.target.closest('.feature-card,.story-card');
+ if(!card||event.target.closest('a'))return;
+ toggleStory(card);
+});
+document.addEventListener('keydown',event=>{
+ if(event.key!=='Enter'&&event.key!==' ')return;
+ const card=event.target.closest('.feature-card,.story-card');
+ if(!card||event.target!==card)return;
+ event.preventDefault();
+ toggleStory(card);
+});
 function render(items){
  const featured=items[0];
  if(featured){$('#featured').innerHTML=storyCard(featured,true)}
