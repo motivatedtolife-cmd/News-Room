@@ -1,6 +1,7 @@
 const $=(s)=>document.querySelector(s);
 const dateFmt=(v)=>{try{return new Intl.DateTimeFormat('en',{day:'2-digit',month:'short',year:'numeric'}).format(new Date(v))}catch{return 'Recent'}};
 let all=[];
+let allEditionUpdatedAt=null;
 function safe(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function editorialBody(x){
  const e=x.editorial||{};
@@ -46,6 +47,10 @@ document.addEventListener('keydown',event=>{
  toggleStory(card);
 });
 function render(items){
+ const stamp=allEditionUpdatedAt;
+ const updatedEl=$('#last-updated');
+ if(updatedEl){updatedEl.textContent='LAST UPDATED: '+new Intl.DateTimeFormat('en-IN',{day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:true,timeZone:'Asia/Kolkata'}).format(new Date(stamp)).toUpperCase()+' IST';}
+
  const featured=items[0];
  if(featured){$('#featured').innerHTML=storyCard(featured,true)}
  else{$('#featured').innerHTML='<div class="empty-state">The next edition is being prepared. Check back soon.</div>'}
@@ -56,4 +61,4 @@ function render(items){
 document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));b.classList.add('active');const f=b.dataset.filter;const filtered=f==='all'?all:all.filter(x=>x.category===f);render(filtered);$('#empty').classList.toggle('hidden',filtered.length>0)}));
 $('#today').textContent=new Intl.DateTimeFormat('en',{weekday:'long',day:'numeric',month:'long'}).format(new Date()).toUpperCase();
 $('#year').textContent=new Date().getFullYear();
-fetch('/data/stories.json').then(r=>{if(!r.ok)throw Error('Edition not published');return r.json()}).then(d=>{all=Array.isArray(d.stories)?d.stories.filter(x=>x.editorial_status==='published'&&x.editorial):[];render(all)}).catch(()=>{$('#featured').innerHTML='<div class="empty-state">The first editorial edition is being prepared. Check back soon.</div>';$('#story-grid').innerHTML='<div class="empty-state">No rewritten stories are available yet.</div>'});
+fetch('/data/stories.json').then(r=>{if(!r.ok)throw Error('Edition not published');return r.json()}).then(d=>{allEditionUpdatedAt=d.generated_at||new Date().toISOString();all=Array.isArray(d.stories)?d.stories.filter(x=>x.editorial_status==='published'&&x.editorial):[];render(all)}).catch(()=>{$('#featured').innerHTML='<div class="empty-state">The first editorial edition is being prepared. Check back soon.</div>';$('#story-grid').innerHTML='<div class="empty-state">No rewritten stories are available yet.</div>'});
