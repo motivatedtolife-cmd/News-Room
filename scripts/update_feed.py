@@ -183,6 +183,7 @@ def main():
         old = json.loads(OUT.read_text(encoding="utf-8"))
         for story in old.get("stories", []):
             if story.get("editorial_status") == "published" and story.get("editorial"):
+                story.setdefault("edition_published_at", old.get("generated_at") or datetime.now(timezone.utc).isoformat())
                 previous[story.get("url", "")] = story
     except (OSError, json.JSONDecodeError, AttributeError):
         old = {}
@@ -234,6 +235,7 @@ def main():
                 continue
             item["editorial"] = editorial
             item["editorial_status"] = "published"
+            item["edition_published_at"] = now.isoformat()
             result.append(item)
             generated += 1
             time.sleep(1.5)
