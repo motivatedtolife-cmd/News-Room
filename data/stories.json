@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T10:36:33.816464+00:00",
+  "generated_at": "2026-12-05T10:36:52.174604+00:00",
   "stories": [
     {
       "title": "OpenAI and California agree to expand AI access for public servants",
@@ -645,7 +645,6 @@
     }
   ],
   "feed_errors": [
-    "Google DeepMind: ParseError",
     "Anthropic: HTTPError",
     "Microsoft AI: HTTPError"
   ],
