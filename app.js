@@ -1,5 +1,5 @@
 const $=(s)=>document.querySelector(s);
-const dateFmt=(v)=>{try{return new Intl.DateTimeFormat('en',{day:'2-digit',month:'short',year:'numeric'}).format(new Date(v))}catch{return 'Recent'}};
+const dateFmt=(v)=>{try{return new Intl.DateTimeFormat('en-IN',{day:'2-digit',month:'short',year:'numeric',timeZone:'Asia/Kolkata'}).format(new Date(v))}catch{return 'Recent'}};
 let all=[];
 let allEditionUpdatedAt=null;
 function safe(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
@@ -10,15 +10,15 @@ function editorialBody(x){
 }
 function storyCard(x,featured=false){
  const e=x.editorial||{};
- const title=safe(e.headline||x.title);
+ const title=safe(e.headline||x.title);\n const articleUrl=x.slug?'/articles/'+encodeURIComponent(x.slug)+'/':'#';
  const dek=safe(e.dek||'');
  const body=editorialBody(x);
  const tag=safe(x.category||'AI & TECHNOLOGY');
  const meta=dateFmt(x.date);
  if(featured){
-  return '<article class="feature-card" tabindex="0" aria-expanded="false" aria-label="Open report: '+title+'"><div class="feature-art" aria-hidden="true"><div class="orb"></div></div><div class="feature-copy"><span class="tag">'+tag+'</span><h2>'+title+'</h2><p>'+dek+'</p><div class="story-meta">'+meta+'</div><details class="article-expand">'+body+'</details></div></article>';
+  return '<article class="feature-card" tabindex="0" aria-expanded="false" aria-label="Open report: '+title+'"><div class="feature-art" aria-hidden="true"><div class="orb"></div></div><div class="feature-copy"><span class="tag">'+tag+'</span><h2><a href="'+articleUrl+'">'+title+'</a></h2><p>'+dek+'</p><div class="story-meta">'+meta+'</div><details class="article-expand">'+body+'</details></div></article>';
  }
- return '<article class="story-card" tabindex="0" aria-expanded="false" aria-label="Open report: '+title+'"><span class="tag">'+tag+'</span><h3>'+title+'</h3><p>'+dek+'</p><div class="story-meta">'+meta+'</div><details class="article-expand">'+body+'</details></article>';
+ return '<article class="story-card" tabindex="0" aria-expanded="false" aria-label="Open report: '+title+'"><span class="tag">'+tag+'</span><h3><a href="'+articleUrl+'">'+title+'</a></h3><p>'+dek+'</p><div class="story-meta">'+meta+'</div><details class="article-expand">'+body+'</details></article>';
 }
 function toggleStory(card){
  const details=card.querySelector('.article-expand');
@@ -55,10 +55,10 @@ function render(items){
  if(featured){$('#featured').innerHTML=storyCard(featured,true)}
  else{$('#featured').innerHTML='<div class="empty-state">The next edition is being prepared. Check back soon.</div>'}
  $('#story-count').textContent=items.length;
- $('#updated').textContent='EDITORIAL EDITION · '+new Date().toLocaleDateString('en',{day:'2-digit',month:'short'});
+ $('#updated').textContent='EDITORIAL EDITION · '+new Intl.DateTimeFormat('en-IN',{day:'2-digit',month:'short',timeZone:'Asia/Kolkata'}).format(new Date());
  $('#story-grid').innerHTML=items.slice(1).map(x=>storyCard(x)).join('')||'<div class="empty-state">No additional rewritten stories in this edition.</div>';
 }
 document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));b.classList.add('active');const f=b.dataset.filter;const filtered=f==='all'?all:all.filter(x=>x.category===f);render(filtered);$('#empty').classList.toggle('hidden',filtered.length>0)}));
-$('#today').textContent=new Intl.DateTimeFormat('en',{weekday:'long',day:'numeric',month:'long'}).format(new Date()).toUpperCase();
+$('#today').textContent=new Intl.DateTimeFormat('en-IN',{weekday:'long',day:'numeric',month:'long',timeZone:'Asia/Kolkata'}).format(new Date()).toUpperCase();
 $('#year').textContent=new Date().getFullYear();
 fetch('/data/stories.json').then(r=>{if(!r.ok)throw Error('Edition not published');return r.json()}).then(d=>{allEditionUpdatedAt=d.generated_at||new Date().toISOString();all=Array.isArray(d.stories)?d.stories.filter(x=>x.editorial_status==='published'&&x.editorial).sort((a,b)=>new Date(b.date||0)-new Date(a.date||0)):[];render(all)}).catch(()=>{$('#featured').innerHTML='<div class="empty-state">The first editorial edition is being prepared. Check back soon.</div>';$('#story-grid').innerHTML='<div class="empty-state">No rewritten stories are available yet.</div>'});
