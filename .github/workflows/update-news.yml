@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - "scripts/update_feed.py"
+      - "scripts/build_articles.py"
       - ".github/workflows/update-news.yml"
 
 permissions:
