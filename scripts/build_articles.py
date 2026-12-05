@@ -66,7 +66,8 @@ def main():
   s["slug"]=slug_for(s)
   seed=int(hashlib.sha256((s.get("url") or s["slug"]).encode()).hexdigest()[:8],16)
   art_dir=ROOT/"assets"/"story-art"; art_dir.mkdir(parents=True,exist_ok=True)
-  (art_dir/(s["slug"]+".svg")).write_text(art_svg(seed,s.get("category","")),encoding="utf-8")
+  art_file=art_dir/(s["slug"]+".svg")
+  if not art_file.exists(): art_file.write_text(art_svg(seed,s.get("category","")),encoding="utf-8")
   target=ROOT/"articles"/s["slug"]/"index.html"; target.parent.mkdir(parents=True,exist_ok=True); target.write_text(render(s),encoding="utf-8")
  DATA.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
  urls=[f"{BASE}/",f"{BASE}/privacy.html",f"{BASE}/disclaimer.html"]+[f"{BASE}/articles/{s['slug']}/" for s in stories]
@@ -74,7 +75,7 @@ def main():
  (ROOT/"sitemap.xml").write_text(xml,encoding="utf-8")
  now=datetime.now(timezone.utc); recent=[]
  for s in stories:
-  d=datetime.fromisoformat(s["date"].replace("Z","+00:00"))
+  d=datetime.fromisoformat((s.get("edition_published_at") or s["date"]).replace("Z","+00:00"))
   if timedelta(0)<=now-d<=timedelta(days=2): recent.append(s)
  news='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n'
  for s in recent:
