@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Collect recent RSS items and publish only source-grounded NeuralBrief editorial rewrites."""
+"""Collect recent RSS items and publish only source-grounded NeuralBrief editorial rewrites.
+
+Preserve each story's original NeuralBrief edition publication timestamp across feed refreshes.
+"""
 import hashlib
 import html
 import json
