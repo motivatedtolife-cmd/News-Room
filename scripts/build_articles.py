@@ -44,7 +44,7 @@ def render(s):
   if e.get(k): sections.append(f'<section><h2>{esc(h)}</h2><p>{esc(e[k])}</p></section>')
  if e.get("key_details"): sections.insert(1,'<section><h2>Key details</h2><ul>'+''.join(f'<li>{esc(x)}</li>' for x in e["key_details"])+'</ul></section>')
  category_slug=slugify(s.get("category","industry"))
- art=f"/assets/story-art/{category_slug}.svg"
+ art=f"/assets/story-art/{slug}.svg"
  schema={"@context":"https://schema.org","@type":"NewsArticle","mainEntityOfPage":{"@type":"WebPage","@id":f"{BASE}/articles/{slug}/"},"headline":title,"description":desc,"datePublished":pub,"dateModified":pub,"author":{"@type":"Organization","name":"NeuralBrief Editorial Desk"},"publisher":{"@type":"Organization","name":"NeuralBrief"},"articleSection":s.get("category","Technology"),"inLanguage":"en","isAccessibleForFree":True}
  ld=json.dumps(schema,ensure_ascii=False).replace("<","\\u003c")
  label=datetime.fromisoformat(s["date"].replace("Z","+00:00")).astimezone(IST).strftime("%d %b %Y")
@@ -62,9 +62,9 @@ def main():
  stories=[s for s in data.get("stories",[]) if s.get("editorial_status")=="published" and s.get("editorial") and s.get("date") and s.get("url")]
  for s in stories:
   s["slug"]=slug_for(s)
-  seed=int(hashlib.sha256(s.get("category","industry").encode()).hexdigest()[:8],16)
+  seed=int(hashlib.sha256((s.get("url") or s["slug"]).encode()).hexdigest()[:8],16)
   art_dir=ROOT/"assets"/"story-art"; art_dir.mkdir(parents=True,exist_ok=True)
-  (art_dir/(slugify(s.get("category","industry"))+".svg")).write_text(art_svg(seed,s.get("category","")),encoding="utf-8")
+  (art_dir/(s["slug"]+".svg")).write_text(art_svg(seed,s.get("category","")),encoding="utf-8")
   target=ROOT/"articles"/s["slug"]/"index.html"; target.parent.mkdir(parents=True,exist_ok=True); target.write_text(render(s),encoding="utf-8")
  DATA.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
  urls=[f"{BASE}/",f"{BASE}/privacy.html",f"{BASE}/disclaimer.html"]+[f"{BASE}/articles/{s['slug']}/" for s in stories]
