@@ -15,7 +15,7 @@ function storyCard(x,featured=false){
  const dek=safe(e.dek||'');
  const body=editorialBody(x);
  const tag=safe(x.category||'AI & TECHNOLOGY');
- const meta=dateFmt(x.date);
+ const meta='NEURALBRIEF EDITION · '+dateFmt(x.edition_published_at||allEditionUpdatedAt);
  const image='/assets/story-art/'+encodeURIComponent(x.slug||'default')+'.svg';
  const alt='Abstract editorial illustration for '+(e.headline||x.title||'AI technology news');
  if(featured){
