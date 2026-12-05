@@ -32,11 +32,13 @@ jobs:
           GEMINI_API_KEY: \${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: gemini-3.5-flash-lite
         run: python scripts/update_feed.py
-      - name: Commit updated edition
+      - name: Generate crawlable article pages and sitemaps
+        run: python scripts/build_articles.py
+      - name: Commit updated edition and SEO pages
         run: |
           git config user.name "NeuralBrief Bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/stories.json
+          git add data/stories.json articles sitemap.xml news-sitemap.xml
           if git diff --cached --quiet; then
             echo "No editorial edition changes."
           else

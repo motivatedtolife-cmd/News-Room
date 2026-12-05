@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://neuralbrief.onrender.com/sitemap.xml
+Sitemap: https://neuralbrief.onrender.com/news-sitemap.xml
