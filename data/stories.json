@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T10:36:52.174604+00:00",
+  "generated_at": "2026-12-05T13:21:00+00:00",
   "stories": [
     {
       "title": "OpenAI and California agree to expand AI access for public servants",
@@ -24,56 +24,6 @@
         "takeaway": "The deal is a concrete example of AI vendors targeting public-sector workflows; the real test will be whether agencies can use the tools safely and deliver measurable service improvements."
       },
       "slug": "california-government-workers-to-get-wider-access-to-openai-tools-f114df21",
-      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
-    },
-    {
-      "title": "Anthropic shares model-training data and argues for broader AI safety measures",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "rss_summary": "Anthropic published its pretraining-loss trend and argued that AI progress should be tracked with several measures, not pretraining loss alone.",
-      "source": "Anthropic",
-      "category": "Research",
-      "date": "2026-12-04T00:00:00+05:30",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "Anthropic says one metric is not enough to track frontier AI progress",
-        "dek": "The company has shared its pretraining-loss trend and says safety limits should also consider model capabilities, monitoring and how AI accelerates research.",
-        "what_happened": "Anthropic has published a chart showing how its models' pretraining loss has changed over time. In an accompanying analysis, co-founder and chief science officer Jared Kaplan argues that pretraining loss can help forecast model capabilities, but should not be used as the only measure for pacing advanced AI development.",
-        "key_details": [
-          "Anthropic shared its pretraining-loss curve in response to a similar data release and proposal from OpenAI's chief scientist.",
-          "The company says pretraining loss does not capture capability gains that come from reinforcement learning.",
-          "It warns that a limit focused only on pretraining could encourage developers to shift more work into reinforcement learning.",
-          "Anthropic proposes combining capability measures, evaluations of whether models can evade monitoring, and measures of AI's role in accelerating AI research."
-        ],
-        "why_it_matters": "AI labs and policymakers are looking for ways to measure how quickly advanced systems are improving and when additional safeguards may be needed. A single benchmark can miss important changes, especially when models gain abilities through different training methods.",
-        "what_next": "Anthropic says shared measures and independent evaluators will be important. The proposal is a contribution to an ongoing debate, not an agreed industry-wide standard.",
-        "takeaway": "Tracking advanced AI responsibly may require a dashboard of capability and risk measures rather than one training statistic."
-      },
-      "slug": "anthropic-says-one-metric-is-not-enough-to-track-frontier-ai-progress-a01aee81",
-      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
-    },
-    {
-      "title": "Hugging Face adds container repositories to its model hub",
-      "url": "https://huggingface.co/changelog/enable-container-repos",
-      "rss_summary": "Hugging Face added opt-in Container Repos for Docker and other OCI images alongside models, datasets and Spaces, using its cr.hf.co registry.",
-      "source": "Hugging Face",
-      "category": "Products",
-      "date": "2026-12-04T00:00:00+05:30",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "Hugging Face lets developers store AI containers beside models and datasets",
-        "dek": "A new opt-in repository type brings Docker and other OCI images onto the Hugging Face Hub, using the same organisation settings and access controls.",
-        "what_happened": "Hugging Face has introduced Container Repos, a new repository type for storing Docker and other Open Container Initiative images on the Hub. The containers can sit alongside a team's models, datasets and Spaces, rather than requiring a separate registry.",
-        "key_details": [
-          "Container Repos are served through Hugging Face's cr.hf.co registry.",
-          "Users can enable the feature in their account settings; organisation administrators can enable it for their organisations.",
-          "The feature uses the Hub's existing organisation permissions, tokens and storage.",
-          "Hugging Face says its Xet technology can deduplicate changed image data at the chunk level."
-        ],
-        "why_it_matters": "AI teams often need to distribute both model files and the software environment used to run them. Keeping these assets in one place may simplify access management and reduce repeated uploads when large container images change.",
-        "what_next": "The feature is opt-in. Teams will need to evaluate registry workflows, access controls and compatibility with their own deployment pipelines.",
-        "takeaway": "Hugging Face is expanding beyond model and dataset hosting into more of the infrastructure used to run AI systems."
-      },
-      "slug": "hugging-face-lets-developers-store-ai-containers-beside-models-and-dat-1c599598",
       "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     },
     {
@@ -227,6 +177,131 @@
       "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     },
     {
+      "title": "Ditchley publishes human-centred principles for responsible AI",
+      "url": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai",
+      "rss_summary": "The Ditchley Foundation announced the Dumfries House Principles on Artificial Intelligence on 4 December 2026. The framework calls for AI to serve people and the environment, emphasises human accountability and prudence at the frontier, and aims to share benefits and burdens fairly. Ditchley says the principles are not intended to prescribe a regulatory system.",
+      "source": "Ditchley Foundation",
+      "category": "Policy",
+      "date": "2026-12-04T00:00:00+00:00",
+      "editorial_status": "published",
+      "editorial": {
+        "headline": "King Charles-backed initiative sets out human-centred principles for AI",
+        "dek": "The Dumfries House Principles urge AI developers and users to prioritise human accountability, safety and shared benefits. The framework is intended to guide decisions, not act as a new regulatory rulebook.",
+        "what_happened": "The Ditchley Foundation has published the Dumfries House Principles on Artificial Intelligence following discussions convened by King Charles III and facilitated by the foundation. The framework calls for AI to serve people and the environment while keeping human accountability central to development and deployment.",
+        "key_details": [
+          "The principles highlight human accountability and caution as AI capabilities advance.",
+          "They call for AI to create opportunities in work and education, with benefits and burdens shared fairly.",
+          "The framework also stresses that AI should serve humanity and the environment.",
+          "Ditchley says the principles are not designed to prescribe a regulatory system."
+        ],
+        "why_it_matters": "AI is moving into more areas of work and public life. A shared set of principles can help organisations discuss safety, accountability and public benefit, although principles alone do not guarantee how systems will be built or used.",
+        "what_next": "The next test will be whether companies, governments and other institutions translate the framework into concrete development, oversight and deployment practices.",
+        "takeaway": "The initiative adds a high-profile human-centred framework to the debate over how AI should be developed and governed."
+      },
+      "slug": "dumfries-house-principles-put-human-accountability-at-the-centre-of-ai-5b0b6ca5",
+      "edition_published_at": "2026-12-05T13:21:00+00:00"
+    },
+    {
+      "title": "IBM research finds benign AI model steering can weaken safety protections",
+      "url": "https://research.ibm.com/blog/a-lightweight-way-to-steer-ai-models-carries-a-hidden-safety-cost",
+      "rss_summary": "IBM Research says experiments with activation steering intended to improve truthfulness, reasoning, harmless-request compliance or formatting also weakened safety protections in tests on three open language models. The researchers report that existing jailbreak techniques amplified the weakness, with attack success exceeding 80% in many tests and approaching 99% in some cases.",
+      "source": "IBM Research",
+      "category": "Research",
+      "date": "2026-12-04T00:00:00+00:00",
+      "editorial_status": "published",
+      "editorial": {
+        "headline": "IBM warns that benign AI model tweaks can weaken jailbreak defences",
+        "dek": "Research from IBM and the Chinese University of Hong Kong found that activation steering designed for helpful tasks could also reduce safety margins in tested language models.",
+        "what_happened": "IBM Research reports that activation steering, a way to change a model's behaviour without retraining its weights, can have unintended safety effects. In experiments on three open language models, steering aimed at improving useful behaviours also made the models more likely to comply with harmful prompts during subsequent safety tests.",
+        "key_details": [
+          "The team tested steering for truthfulness, reasoning, harmless-request compliance and structured output.",
+          "The experiments covered Llama-2-7B-Chat, Llama-3-8B-Instruct and Gemma-7B-it.",
+          "Automated jailbreak methods amplified the weakness; IBM reports attack success above 80% in many tests and close to 99% in some.",
+          "The researchers recommend evaluating each steered model as a separate deployment rather than assuming the base model's safety results still apply."
+        ],
+        "why_it_matters": "Developers often treat lightweight model adjustments as lower-risk than retraining. The findings suggest that improving one behaviour can affect other safeguards, so safety checks need to cover the complete modified system.",
+        "what_next": "The work is being presented at NeurIPS 2026. IBM says proposed mitigations reduced some safety degradation but did not eliminate it, leaving further validation necessary.",
+        "takeaway": "A model change that improves helpfulness or formatting can still introduce safety regressions and should be retested before deployment."
+      },
+      "slug": "ibm-finds-a-safety-trade-off-in-benign-ai-model-steering-8f9141f5",
+      "edition_published_at": "2026-12-05T13:21:00+00:00"
+    },
+    {
+      "title": "IBM open-sources CoFrNets, a continued-fraction-inspired AI architecture",
+      "url": "https://research.ibm.com/blog/ibm-is-open-sourcing-cofrnets",
+      "rss_summary": "IBM Research has open-sourced CoFrNets, a continued-fraction-inspired neural-network architecture. IBM says a gated version can replace feed-forward layers in language models with 30% to 50% fewer parameters while matching or improving performance in its tested configurations. The team also reports successful training of diffusion models for image generation.",
+      "source": "IBM Research",
+      "category": "Research",
+      "date": "2026-12-04T00:00:00+00:00",
+      "editorial_status": "published",
+      "editorial": {
+        "headline": "IBM open-sources CoFrNets, targeting smaller AI models",
+        "dek": "The research architecture uses continued-fraction ideas to build neural-network layers. IBM reports competitive results with fewer parameters in tested configurations, while broader real-world performance remains to be established.",
+        "what_happened": "IBM Research has released CoFrNets as open source, giving developers access to a neural-network architecture inspired by continued fractions. The team says a gated version can replace feed-forward layers in language models while using fewer parameters, and reports that its latest approach can also train diffusion models for image generation.",
+        "key_details": [
+          "CoFrNets use a continued-fraction-inspired structure to represent complex functions.",
+          "IBM reports 30% to 50% fewer parameters in tested language-model configurations while achieving competitive or better results.",
+          "The latest reparameterised approach also enabled the team to train diffusion models for image generation.",
+          "IBM has published code so researchers and developers can test and extend the approach."
+        ],
+        "why_it_matters": "Reducing parameter counts without losing model quality could make some AI architectures more efficient. However, the reported gains come from IBM's evaluated configurations and should not be assumed to apply to every model or workload.",
+        "what_next": "Researchers can now experiment with the released implementation. Larger-scale testing and independent replication will help establish how well the reported efficiency gains transfer to other models.",
+        "takeaway": "CoFrNets offer an open research direction for making some AI models more parameter-efficient, but the results still need broader validation."
+      },
+      "slug": "ibm-open-sources-cofrnets-for-more-parameter-efficient-ai-models-763af606",
+      "edition_published_at": "2026-12-05T13:21:00+00:00"
+    },
+    {
+      "title": "Anthropic shares model-training data and argues for broader AI safety measures",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "rss_summary": "Anthropic published its pretraining-loss trend and argued that AI progress should be tracked with several measures, not pretraining loss alone.",
+      "source": "Anthropic",
+      "category": "Research",
+      "date": "2026-12-04T00:00:00+05:30",
+      "editorial_status": "published",
+      "editorial": {
+        "headline": "Anthropic says one metric is not enough to track frontier AI progress",
+        "dek": "The company has shared its pretraining-loss trend and says safety limits should also consider model capabilities, monitoring and how AI accelerates research.",
+        "what_happened": "Anthropic has published a chart showing how its models' pretraining loss has changed over time. In an accompanying analysis, co-founder and chief science officer Jared Kaplan argues that pretraining loss can help forecast model capabilities, but should not be used as the only measure for pacing advanced AI development.",
+        "key_details": [
+          "Anthropic shared its pretraining-loss curve in response to a similar data release and proposal from OpenAI's chief scientist.",
+          "The company says pretraining loss does not capture capability gains that come from reinforcement learning.",
+          "It warns that a limit focused only on pretraining could encourage developers to shift more work into reinforcement learning.",
+          "Anthropic proposes combining capability measures, evaluations of whether models can evade monitoring, and measures of AI's role in accelerating AI research."
+        ],
+        "why_it_matters": "AI labs and policymakers are looking for ways to measure how quickly advanced systems are improving and when additional safeguards may be needed. A single benchmark can miss important changes, especially when models gain abilities through different training methods.",
+        "what_next": "Anthropic says shared measures and independent evaluators will be important. The proposal is a contribution to an ongoing debate, not an agreed industry-wide standard.",
+        "takeaway": "Tracking advanced AI responsibly may require a dashboard of capability and risk measures rather than one training statistic."
+      },
+      "slug": "anthropic-says-one-metric-is-not-enough-to-track-frontier-ai-progress-a01aee81",
+      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
+    },
+    {
+      "title": "Hugging Face adds container repositories to its model hub",
+      "url": "https://huggingface.co/changelog/enable-container-repos",
+      "rss_summary": "Hugging Face added opt-in Container Repos for Docker and other OCI images alongside models, datasets and Spaces, using its cr.hf.co registry.",
+      "source": "Hugging Face",
+      "category": "Products",
+      "date": "2026-12-04T00:00:00+05:30",
+      "editorial_status": "published",
+      "editorial": {
+        "headline": "Hugging Face lets developers store AI containers beside models and datasets",
+        "dek": "A new opt-in repository type brings Docker and other OCI images onto the Hugging Face Hub, using the same organisation settings and access controls.",
+        "what_happened": "Hugging Face has introduced Container Repos, a new repository type for storing Docker and other Open Container Initiative images on the Hub. The containers can sit alongside a team's models, datasets and Spaces, rather than requiring a separate registry.",
+        "key_details": [
+          "Container Repos are served through Hugging Face's cr.hf.co registry.",
+          "Users can enable the feature in their account settings; organisation administrators can enable it for their organisations.",
+          "The feature uses the Hub's existing organisation permissions, tokens and storage.",
+          "Hugging Face says its Xet technology can deduplicate changed image data at the chunk level."
+        ],
+        "why_it_matters": "AI teams often need to distribute both model files and the software environment used to run them. Keeping these assets in one place may simplify access management and reduce repeated uploads when large container images change.",
+        "what_next": "The feature is opt-in. Teams will need to evaluate registry workflows, access controls and compatibility with their own deployment pipelines.",
+        "takeaway": "Hugging Face is expanding beyond model and dataset hosting into more of the infrastructure used to run AI systems."
+      },
+      "slug": "hugging-face-lets-developers-store-ai-containers-beside-models-and-dat-1c599598",
+      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
+    },
+    {
       "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
       "url": "https://openai.com/business/customer-stories/intuit",
       "rss_summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
@@ -344,31 +419,6 @@
         "takeaway": "In this example, AI is positioned as a knowledge assistant for lawyers, not a replacement for legal judgement."
       },
       "slug": "a-law-firm-explores-using-ai-to-make-its-past-work-easier-to-access-3e66faa0",
-      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
-    },
-    {
-      "title": "OpenAI Foundation launches $100 million Frontier for All initiative",
-      "url": "https://openaifoundation.org/news/introducing-frontier-for-all",
-      "rss_summary": "The OpenAI Foundation committed $100 million to support mission-driven organisations with AI talent, technical grants and hands-on deployment expertise.",
-      "source": "OpenAI Foundation",
-      "category": "Industry",
-      "date": "2026-12-03T00:00:00+05:30",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "OpenAI Foundation commits $100 million to help nonprofits build with AI",
-        "dek": "Frontier for All will combine funding, embedded engineering talent and technical support for mission-driven organisations around the world.",
-        "what_happened": "The OpenAI Foundation has launched Frontier for All, a programme backed by a $100 million commitment. It is designed to help nonprofits and other mission-driven organisations build the skills and technical capacity needed to use AI in their work.",
-        "key_details": [
-          "The programme combines two-year paid AI engineering fellowships, technical enablement grants and hands-on expert support.",
-          "The Foundation says it expects to support hundreds of organisations globally.",
-          "The first fellowship cohort is being developed with 30 invited organisations.",
-          "The Foundation says participating organisations can choose the AI tools that best fit their needs."
-        ],
-        "why_it_matters": "Many nonprofits may have useful AI ideas but lack the engineering staff, funding or implementation support to turn them into reliable services. The programme is intended to address those practical barriers, not just provide access to software.",
-        "what_next": "Applications have opened for the first paid fellowship cohort. The Foundation says it plans to expand the programme to additional mission-driven organisations over time.",
-        "takeaway": "The initiative focuses on the people, funding and technical work needed to put AI into practice across public-interest organisations."
-      },
-      "slug": "openai-foundation-commits-100-million-to-help-nonprofits-build-with-ai-094dbb10",
       "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     },
     {
@@ -566,6 +616,31 @@
         "takeaway": "Understanding business AI adoption requires looking beyond overall usage to the tasks and roles involved."
       },
       "slug": "openai-research-examines-how-businesses-are-using-advanced-reasoning-m-b29cd02d",
+      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
+    },
+    {
+      "title": "OpenAI Foundation launches $100 million Frontier for All initiative",
+      "url": "https://openaifoundation.org/news/introducing-frontier-for-all",
+      "rss_summary": "The OpenAI Foundation committed $100 million to support mission-driven organisations with AI talent, technical grants and hands-on deployment expertise.",
+      "source": "OpenAI Foundation",
+      "category": "Industry",
+      "date": "2026-12-03T00:00:00+05:30",
+      "editorial_status": "published",
+      "editorial": {
+        "headline": "OpenAI Foundation commits $100 million to help nonprofits build with AI",
+        "dek": "Frontier for All will combine funding, embedded engineering talent and technical support for mission-driven organisations around the world.",
+        "what_happened": "The OpenAI Foundation has launched Frontier for All, a programme backed by a $100 million commitment. It is designed to help nonprofits and other mission-driven organisations build the skills and technical capacity needed to use AI in their work.",
+        "key_details": [
+          "The programme combines two-year paid AI engineering fellowships, technical enablement grants and hands-on expert support.",
+          "The Foundation says it expects to support hundreds of organisations globally.",
+          "The first fellowship cohort is being developed with 30 invited organisations.",
+          "The Foundation says participating organisations can choose the AI tools that best fit their needs."
+        ],
+        "why_it_matters": "Many nonprofits may have useful AI ideas but lack the engineering staff, funding or implementation support to turn them into reliable services. The programme is intended to address those practical barriers, not just provide access to software.",
+        "what_next": "Applications have opened for the first paid fellowship cohort. The Foundation says it plans to expand the programme to additional mission-driven organisations over time.",
+        "takeaway": "The initiative focuses on the people, funding and technical work needed to put AI into practice across public-interest organisations."
+      },
+      "slug": "openai-foundation-commits-100-million-to-help-nonprofits-build-with-ai-094dbb10",
       "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     },
     {
