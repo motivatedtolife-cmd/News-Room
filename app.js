@@ -16,10 +16,12 @@ function storyCard(x,featured=false){
  const body=editorialBody(x);
  const tag=safe(x.category||'AI & TECHNOLOGY');
  const meta=dateFmt(x.date);
+ const image=x.slug?'/assets/story-art/'+encodeURIComponent(x.slug)+'.svg':'/assets/story-art/default.svg';
+ const alt='Abstract editorial illustration for '+(e.headline||x.title||'AI technology news');
  if(featured){
-  return '<article class="feature-card" tabindex="0" aria-expanded="false" aria-label="Open report: '+title+'"><div class="feature-art" aria-hidden="true"><div class="orb"></div></div><div class="feature-copy"><span class="tag">'+tag+'</span><h2><a href="'+articleUrl+'">'+title+'</a></h2><p>'+dek+'</p><div class="story-meta">'+meta+'</div><details class="article-expand">'+body+'</details></div></article>';
+  return '<article class="feature-card" tabindex="0" aria-expanded="false" aria-label="Open report: '+title+'"><div class="feature-art"><img src="'+image+'" alt="'+safe(alt)+'" fetchpriority="high" decoding="async"></div><div class="feature-copy"><span class="tag">'+tag+'</span><h2><a href="'+articleUrl+'">'+title+'</a></h2><p>'+dek+'</p><div class="story-meta">'+meta+'</div><details class="article-expand">'+body+'</details></div></article>';
  }
- return '<article class="story-card" tabindex="0" aria-expanded="false" aria-label="Open report: '+title+'"><span class="tag">'+tag+'</span><h3><a href="'+articleUrl+'">'+title+'</a></h3><p>'+dek+'</p><div class="story-meta">'+meta+'</div><details class="article-expand">'+body+'</details></article>';
+ return '<article class="story-card" tabindex="0" aria-expanded="false" aria-label="Open report: '+title+'"><img class="story-art" src="'+image+'" alt="'+safe(alt)+'" loading="lazy" decoding="async"><div class="story-card-copy"><span class="tag">'+tag+'</span><h3><a href="'+articleUrl+'">'+title+'</a></h3><p>'+dek+'</p><div class="story-meta">'+meta+'</div><details class="article-expand">'+body+'</details></div></article>';
 }
 function toggleStory(card){
  const details=card.querySelector('.article-expand');
