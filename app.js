@@ -10,7 +10,8 @@ function editorialBody(x){
 }
 function storyCard(x,featured=false){
  const e=x.editorial||{};
- const title=safe(e.headline||x.title);\n const articleUrl=x.slug?'/articles/'+encodeURIComponent(x.slug)+'/':'#';
+ const title=safe(e.headline||x.title);
+ const articleUrl=x.slug?'/articles/'+encodeURIComponent(x.slug)+'/':'#';
  const dek=safe(e.dek||'');
  const body=editorialBody(x);
  const tag=safe(x.category||'AI & TECHNOLOGY');
