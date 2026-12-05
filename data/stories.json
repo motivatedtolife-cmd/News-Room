@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:29:37.563299+00:00",
+  "generated_at": "2026-12-05T10:36:33.816464+00:00",
   "stories": [
     {
       "title": "OpenAI and California agree to expand AI access for public servants",
@@ -23,7 +23,8 @@
         "what_next": "The agreement enables eligible agencies to get started, but adoption and results will depend on each agency's needs, procurement choices and oversight. OpenAI has also listed purchasing instructions and an informational webinar for interested agencies.",
         "takeaway": "The deal is a concrete example of AI vendors targeting public-sector workflows; the real test will be whether agencies can use the tools safely and deliver measurable service improvements."
       },
-      "slug": "california-government-workers-to-get-wider-access-to-openai-tools-f114df21"
+      "slug": "california-government-workers-to-get-wider-access-to-openai-tools-f114df21",
+      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     },
     {
       "title": "Anthropic shares model-training data and argues for broader AI safety measures",
@@ -47,7 +48,8 @@
         "what_next": "Anthropic says shared measures and independent evaluators will be important. The proposal is a contribution to an ongoing debate, not an agreed industry-wide standard.",
         "takeaway": "Tracking advanced AI responsibly may require a dashboard of capability and risk measures rather than one training statistic."
       },
-      "slug": "anthropic-says-one-metric-is-not-enough-to-track-frontier-ai-progress-a01aee81"
+      "slug": "anthropic-says-one-metric-is-not-enough-to-track-frontier-ai-progress-a01aee81",
+      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     },
     {
       "title": "Hugging Face adds container repositories to its model hub",
@@ -71,7 +73,8 @@
         "what_next": "The feature is opt-in. Teams will need to evaluate registry workflows, access controls and compatibility with their own deployment pipelines.",
         "takeaway": "Hugging Face is expanding beyond model and dataset hosting into more of the infrastructure used to run AI systems."
       },
-      "slug": "hugging-face-lets-developers-store-ai-containers-beside-models-and-dat-1c599598"
+      "slug": "hugging-face-lets-developers-store-ai-containers-beside-models-and-dat-1c599598",
+      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     },
     {
       "title": "Google Research introduces commitment tuning for reasoning models",
@@ -95,7 +98,8 @@
         "what_next": "The published experiments are research results, not proof that the method works equally well across all models or real-world tasks. Further testing in robotics, science and other domains will show how broadly it can be applied.",
         "takeaway": "Google is exploring a way to reduce the need for human-written reasoning examples when training AI, but the results remain an early research direction."
       },
-      "slug": "google-explores-training-reasoning-ai-without-human-written-thought-ex-e7551dee"
+      "slug": "google-explores-training-reasoning-ai-without-human-written-thought-ex-e7551dee",
+      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     },
     {
       "title": "AWS previews unique identities for AI agents and workloads",
@@ -119,7 +123,8 @@
         "what_next": "The capability is currently a preview and supports a defined set of AWS services. Teams will need to review compatibility and access policies before using it in production.",
         "takeaway": "As AI agents gain access to more systems, identity and permission controls are becoming an important part of enterprise AI security."
       },
-      "slug": "aws-gives-ai-agents-their-own-identities-to-tighten-access-controls-94f881dd"
+      "slug": "aws-gives-ai-agents-their-own-identities-to-tighten-access-controls-94f881dd",
+      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     },
     {
       "title": "Anthropic adds pre-storage file checks to Claude Enterprise",
@@ -143,7 +148,8 @@
         "what_next": "Because the feature is in beta and off by default, Enterprise administrators need to review Anthropic's documentation and configure their own endpoint before relying on it.",
         "takeaway": "Anthropic is adding more enterprise controls around what information can enter Claude, with file checks currently limited to an opt-in beta."
       },
-      "slug": "claude-enterprise-can-now-check-files-before-storing-them-0c0cc3fb"
+      "slug": "claude-enterprise-can-now-check-files-before-storing-them-0c0cc3fb",
+      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     },
     {
       "title": "MiniMax introduces M4, a large multimodal open-weight model",
@@ -167,7 +173,8 @@
         "what_next": "MiniMax has published the announcement through its investor-relations news feed. Independent testing and real-world use will help clarify how M4 compares with other open-weight models.",
         "takeaway": "M4 is MiniMax's latest attempt to push multimodal and long-context capabilities in the open-weight model space."
       },
-      "slug": "minimax-unveils-m4-a-multimodal-model-built-for-long-context-ai-work-41c7e507"
+      "slug": "minimax-unveils-m4-a-multimodal-model-built-for-long-context-ai-work-41c7e507",
+      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     },
     {
       "title": "Alibaba's Qwen team releases Qwen4-35B-A3B as an open model",
@@ -191,7 +198,8 @@
         "what_next": "Developers can test the release through supported model frameworks and deployment tools. Independent evaluations will help establish how it performs across different tasks and hardware.",
         "takeaway": "Qwen4 brings multimodal input and long-context support to a new open-weight model release."
       },
-      "slug": "alibaba-releases-qwen4-an-open-multimodal-model-with-a-million-token-c-30073375"
+      "slug": "alibaba-releases-qwen4-an-open-multimodal-model-with-a-million-token-c-30073375",
+      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     },
     {
       "title": "Fujitsu announces PHOTON architecture and sovereign AI tools",
@@ -215,7 +223,8 @@
         "what_next": "Fujitsu says it will evaluate the technology with customers. The reported speed and benchmark results are company measurements, so performance outside the tested setup remains to be established.",
         "takeaway": "Fujitsu is targeting the cost and infrastructure demands of enterprise AI, but its headline performance claims still need broader validation."
       },
-      "slug": "fujitsu-says-its-new-ai-architecture-can-speed-up-some-llm-workloads-a2bdbcfb"
+      "slug": "fujitsu-says-its-new-ai-architecture-can-speed-up-some-llm-workloads-a2bdbcfb",
+      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     },
     {
       "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
@@ -238,7 +247,8 @@
         "what_next": "The available announcement summary does not specify deployment details, performance figures or which organisations can use NightFalcon.",
         "takeaway": "NightFalcon is presented as an effort to apply AI to security investigations and response workflows."
       },
-      "slug": "intuit-and-openai-introduce-an-ai-system-for-security-investigations-4cb875fa"
+      "slug": "intuit-and-openai-introduce-an-ai-system-for-security-investigations-4cb875fa",
+      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     },
     {
       "title": "Rethinking governance for AI at scale",
@@ -261,7 +271,8 @@
         "what_next": "The supplied excerpt does not include the article’s full recommendations, so the specific governance practices it discusses cannot be confirmed from this summary alone.",
         "takeaway": "AI safeguards are more useful when they are understandable and integrated into the experience."
       },
-      "slug": "good-ai-governance-should-be-built-into-the-way-systems-work-30c810b4"
+      "slug": "good-ai-governance-should-be-built-into-the-way-systems-work-30c810b4",
+      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     },
     {
       "title": "Building for two complementary modes of AI work",
@@ -284,7 +295,8 @@
         "what_next": "The 80% figure is presented as a prediction, not a measured current result. How organisations apply human oversight will be important to watch.",
         "takeaway": "The right level of AI autonomy depends on whether human judgement materially improves the task."
       },
-      "slug": "the-key-question-for-ai-agents-when-should-a-person-step-in-75746718"
+      "slug": "the-key-question-for-ai-agents-when-should-a-person-step-in-75746718",
+      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     },
     {
       "title": "How we measure alignment",
@@ -307,7 +319,8 @@
         "what_next": "The announcement says the methods have different strengths and shortcomings. The supplied summary does not provide specific evaluation results or performance figures.",
         "takeaway": "Alignment measurement relies on multiple checks because no single evaluation method tells the whole story."
       },
-      "slug": "openai-outlines-three-ways-it-evaluates-ai-alignment-945434b7"
+      "slug": "openai-outlines-three-ways-it-evaluates-ai-alignment-945434b7",
+      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     },
     {
       "title": "Pillsbury is rethinking access to its collective legal knowledge",
@@ -330,7 +343,8 @@
         "what_next": "The supplied announcement summary does not detail the tools, rollout schedule or measured impact of the initiative.",
         "takeaway": "In this example, AI is positioned as a knowledge assistant for lawyers, not a replacement for legal judgement."
       },
-      "slug": "a-law-firm-explores-using-ai-to-make-its-past-work-easier-to-access-3e66faa0"
+      "slug": "a-law-firm-explores-using-ai-to-make-its-past-work-easier-to-access-3e66faa0",
+      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     },
     {
       "title": "OpenAI Foundation launches $100 million Frontier for All initiative",
@@ -354,7 +368,8 @@
         "what_next": "Applications have opened for the first paid fellowship cohort. The Foundation says it plans to expand the programme to additional mission-driven organisations over time.",
         "takeaway": "The initiative focuses on the people, funding and technical work needed to put AI into practice across public-interest organisations."
       },
-      "slug": "openai-foundation-commits-100-million-to-help-nonprofits-build-with-ai-094dbb10"
+      "slug": "openai-foundation-commits-100-million-to-help-nonprofits-build-with-ai-094dbb10",
+      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     },
     {
       "title": "Ai2 releases Molmo 3 with stronger 3D visual understanding",
@@ -378,7 +393,8 @@
         "what_next": "Researchers can inspect and adapt the released models and datasets. Ai2 says it wants to improve the pointing and segmentation methods and explore how to combine these abilities with stronger reasoning.",
         "takeaway": "Molmo 3 is an open research release focused on helping AI move from describing images to understanding their spatial structure."
       },
-      "slug": "ai2-opens-molmo-3-a-model-designed-to-understand-images-in-3d-8b62c407"
+      "slug": "ai2-opens-molmo-3-a-model-designed-to-understand-images-in-3d-8b62c407",
+      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     },
     {
       "title": "Microsoft releases MAI Transcribe 2.5 speech recognition model",
@@ -402,7 +418,8 @@
         "what_next": "Microsoft says the model is available through Microsoft Foundry and selected partners. Its benchmark and speed figures are company-reported, so real-world results will depend on audio quality and use case.",
         "takeaway": "MAI Transcribe 2.5 focuses on making speech-to-text faster and more practical for multilingual, multi-speaker audio."
       },
-      "slug": "microsoft-upgrades-its-speech-model-for-65-languages-and-faster-transc-6f962f26"
+      "slug": "microsoft-upgrades-its-speech-model-for-65-languages-and-faster-transc-6f962f26",
+      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     },
     {
       "title": "Big Tech urges a faster move to quantum-resistant encryption",
@@ -425,7 +442,8 @@
         "what_next": "The details of the discoveries have not been publicly explained. Organisations will need to follow guidance from cybersecurity authorities and plan migrations without assuming that current everyday encryption has already been broken.",
         "takeaway": "The message is to prepare and upgrade carefully, not to panic: the reported concern is serious, but officials have not described an immediate, widespread failure of encryption."
       },
-      "slug": "big-tech-urges-a-faster-move-to-quantum-resistant-encryption-c5f08b7a"
+      "slug": "big-tech-urges-a-faster-move-to-quantum-resistant-encryption-c5f08b7a",
+      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     },
     {
       "title": "Mistral introduces Crashtral for faster vehicle crash simulation",
@@ -449,7 +467,8 @@
         "what_next": "Mistral says customers and partners are beginning to evaluate the model on their own crash data. Physical testing and detailed validation remain important parts of vehicle development.",
         "takeaway": "Crashtral applies foundation-model techniques to engineering physics, with the goal of making early design exploration faster."
       },
-      "slug": "mistral-introduces-crashtral-for-faster-vehicle-crash-simulation-5594ecef"
+      "slug": "mistral-introduces-crashtral-for-faster-vehicle-crash-simulation-5594ecef",
+      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     },
     {
       "title": "Google adds live instruction and tool changes to the Gemini API",
@@ -472,7 +491,8 @@
         "what_next": "The feature is in public preview for Gemini 4 models through the v1beta Interactions API. Google says the tool updates currently cover function tools, not MCP server tools.",
         "takeaway": "The update gives developers more control over how an AI agent’s instructions and capabilities change during a session."
       },
-      "slug": "gemini-api-lets-developers-change-an-agent-s-rules-mid-conversation-75e5dd0c"
+      "slug": "gemini-api-lets-developers-change-an-agent-s-rules-mid-conversation-75e5dd0c",
+      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     },
     {
       "title": "Google Labs introduces Pillowfort for AI-assisted game creation",
@@ -496,7 +516,8 @@
         "what_next": "Pillowfort is an early experiment. Google says direct publishing to its Playground platform is planned for a later release.",
         "takeaway": "Pillowfort is Google’s attempt to make AI a hands-on collaborator in game creation, not just a code generator."
       },
-      "slug": "google-s-pillowfort-turns-game-ideas-into-editable-2d-and-3d-projects-b6f5b4ce"
+      "slug": "google-s-pillowfort-turns-game-ideas-into-editable-2d-and-3d-projects-b6f5b4ce",
+      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     },
     {
       "title": "Salesforce releases open-weight SOV-Omni-1-Mini voice model",
@@ -520,7 +541,8 @@
         "what_next": "Developers can inspect the released weights and harness. The benchmark rankings in the announcement are reported by the model's authors and should be treated as vendor-reported results until independently reproduced.",
         "takeaway": "SOV-Omni-1-Mini aims to move voice AI beyond transcription toward spoken requests that can drive tools and workflows."
       },
-      "slug": "salesforce-releases-an-open-voice-model-that-can-trigger-business-acti-3c0df8ac"
+      "slug": "salesforce-releases-an-open-voice-model-that-can-trigger-business-acti-3c0df8ac",
+      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     },
     {
       "title": "The demand for frontier intelligence",
@@ -543,7 +565,8 @@
         "what_next": "The RSS summary does not include the study’s underlying data, sample size or specific findings, so no numerical conclusions can be drawn from it here.",
         "takeaway": "Understanding business AI adoption requires looking beyond overall usage to the tasks and roles involved."
       },
-      "slug": "openai-research-examines-how-businesses-are-using-advanced-reasoning-m-b29cd02d"
+      "slug": "openai-research-examines-how-businesses-are-using-advanced-reasoning-m-b29cd02d",
+      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     },
     {
       "title": "AWS renames DevOps Agent and expands its agent-led operations tools",
@@ -567,7 +590,8 @@
         "what_next": "AWS is continuing to add specialist capabilities and integrations. Availability varies by feature and region, so organisations need to check the service documentation before planning deployments.",
         "takeaway": "AWS is positioning AI agents as operational assistants that can help prevent and resolve problems, while keeping teams responsible for decisions."
       },
-      "slug": "aws-turns-its-devops-assistant-into-a-broader-operations-agent-2ffc5e69"
+      "slug": "aws-turns-its-devops-assistant-into-a-broader-operations-agent-2ffc5e69",
+      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     },
     {
       "title": "Google releases MedGemma 2 for healthcare developers",
@@ -591,7 +615,8 @@
         "what_next": "The model is a development foundation, not a standalone medical professional. Any clinical application still needs testing, privacy safeguards and oversight before it is used in care.",
         "takeaway": "MedGemma 2 expands the tools available to healthcare developers, but clinical decisions must remain properly validated and supervised."
       },
-      "slug": "google-releases-medgemma-2-for-healthcare-developers-386eb658"
+      "slug": "google-releases-medgemma-2-for-healthcare-developers-386eb658",
+      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     },
     {
       "title": "Google DeepMind introduces CellGemma for biological research",
@@ -615,10 +640,12 @@
         "what_next": "The reported cancer-related result is a laboratory proof of concept. It does not establish that the approach is an effective treatment for people; further independent and clinical research would be needed.",
         "takeaway": "CellGemma may help scientists choose which experiments to run, but its predictions are a research aid rather than a proven cancer therapy."
       },
-      "slug": "deepmind-s-open-cellgemma-model-aims-to-speed-up-early-cancer-research-055d2201"
+      "slug": "deepmind-s-open-cellgemma-model-aims-to-speed-up-early-cancer-research-055d2201",
+      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     }
   ],
   "feed_errors": [
+    "Google DeepMind: ParseError",
     "Anthropic: HTTPError",
     "Microsoft AI: HTTPError"
   ],
