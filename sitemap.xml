@@ -1,6 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://neuralbrief.onrender.com/</loc></url>
-<url><loc>https://neuralbrief.onrender.com/privacy.html</loc></url>
-<url><loc>https://neuralbrief.onrender.com/disclaimer.html</loc></url>
+  <url><loc>https://neuralbrief.onrender.com/</loc></url>
+  <url><loc>https://neuralbrief.onrender.com/privacy.html</loc></url>
+  <url><loc>https://neuralbrief.onrender.com/disclaimer.html</loc></url>
+  <url><loc>https://neuralbrief.onrender.com/articles/california-government-workers-to-get-wider-access-to-openai-tools-f114df21/</loc></url>
+  <url><loc>https://neuralbrief.onrender.com/articles/anthropic-says-one-metric-is-not-enough-to-track-frontier-ai-progress-a01aee81/</loc></url>
+  <url><loc>https://neuralbrief.onrender.com/articles/hugging-face-lets-developers-store-ai-containers-beside-models-and-dat-1c599598/</loc></url>
+  <url><loc>https://neuralbrief.onrender.com/articles/google-explores-training-reasoning-ai-without-human-written-thought-ex-e7551dee/</loc></url>
+  <url><loc>https://neuralbrief.onrender.com/articles/aws-gives-ai-agents-their-own-identities-to-tighten-access-controls-94f881dd/</loc></url>
+  <url><loc>https://neuralbrief.onrender.com/articles/claude-enterprise-can-now-check-files-before-storing-them-0c0cc3fb/</loc></url>
+  <url><loc>https://neuralbrief.onrender.com/articles/minimax-unveils-m4-a-multimodal-model-built-for-long-context-ai-work-41c7e507/</loc></url>
+  <url><loc>https://neuralbrief.onrender.com/articles/alibaba-releases-qwen4-an-open-multimodal-model-with-a-million-token-c-30073375/</loc></url>
+  <url><loc>https://neuralbrief.onrender.com/articles/fujitsu-says-its-new-ai-architecture-can-speed-up-some-llm-workloads-a2bdbcfb/</loc></url>
+  <url><loc>https://neuralbrief.onrender.com/articles/intuit-and-openai-introduce-an-ai-system-for-security-investigations-4cb875fa/</loc></url>
+  <url><loc>https://neuralbrief.onrender.com/articles/good-ai-governance-should-be-built-into-the-way-systems-work-30c810b4/</loc></url>
+  <url><loc>https://neuralbrief.onrender.com/articles/the-key-question-for-ai-agents-when-should-a-person-step-in-75746718/</loc></url>
+  <url><loc>https://neuralbrief.onrender.com/articles/openai-outlines-three-ways-it-evaluates-ai-alignment-945434b7/</loc></url>
+  <url><loc>https://neuralbrief.onrender.com/articles/a-law-firm-explores-using-ai-to-make-its-past-work-easier-to-access-3e66faa0/</loc></url>
+  <url><loc>https://neuralbrief.onrender.com/articles/openai-foundation-commits-100-million-to-help-nonprofits-build-with-ai-094dbb10/</loc></url>
+  <url><loc>https://neuralbrief.onrender.com/articles/ai2-opens-molmo-3-a-model-designed-to-understand-images-in-3d-8b62c407/</loc></url>
+  <url><loc>https://neuralbrief.onrender.com/articles/microsoft-upgrades-its-speech-model-for-65-languages-and-faster-transc-6f962f26/</loc></url>
+  <url><loc>https://neuralbrief.onrender.com/articles/big-tech-urges-a-faster-move-to-quantum-resistant-encryption-c5f08b7a/</loc></url>
+  <url><loc>https://neuralbrief.onrender.com/articles/mistral-introduces-crashtral-for-faster-vehicle-crash-simulation-5594ecef/</loc></url>
+  <url><loc>https://neuralbrief.onrender.com/articles/gemini-api-lets-developers-change-an-agent-s-rules-mid-conversation-75e5dd0c/</loc></url>
+  <url><loc>https://neuralbrief.onrender.com/articles/google-s-pillowfort-turns-game-ideas-into-editable-2d-and-3d-projects-b6f5b4ce/</loc></url>
+  <url><loc>https://neuralbrief.onrender.com/articles/salesforce-releases-an-open-voice-model-that-can-trigger-business-acti-3c0df8ac/</loc></url>
+  <url><loc>https://neuralbrief.onrender.com/articles/openai-research-examines-how-businesses-are-using-advanced-reasoning-m-b29cd02d/</loc></url>
+  <url><loc>https://neuralbrief.onrender.com/articles/aws-turns-its-devops-assistant-into-a-broader-operations-agent-2ffc5e69/</loc></url>
+  <url><loc>https://neuralbrief.onrender.com/articles/google-releases-medgemma-2-for-healthcare-developers-386eb658/</loc></url>
+  <url><loc>https://neuralbrief.onrender.com/articles/deepmind-s-open-cellgemma-model-aims-to-speed-up-early-cancer-research-055d2201/</loc></url>
 </urlset>
