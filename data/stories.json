@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:25:34.278948+00:00",
+  "generated_at": "2026-12-05T01:44:10.979476+00:00",
   "stories": [
     {
       "title": "MiniMax introduces M4, a large multimodal open-weight model",
@@ -409,6 +409,7 @@
     }
   ],
   "feed_errors": [
+    "Google DeepMind: ParseError",
     "Anthropic: HTTPError",
     "Microsoft AI: HTTPError"
   ],
