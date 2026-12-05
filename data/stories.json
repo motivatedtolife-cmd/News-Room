@@ -1,6 +1,75 @@
 {
-  "generated_at": "2026-12-05T08:04:00+05:30",
+  "generated_at": "2026-12-05T11:29:00+05:30",
   "stories": [
+    {
+      "title": "Google Research introduces commitment tuning for reasoning models",
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+      "rss_summary": "Google Research introduced commitment tuning, a post-training method that combines ideas from supervised fine-tuning and reinforcement learning. Its experiments show models learning from question-and-answer pairs without human-written reasoning traces.",
+      "source": "Google Research",
+      "category": "Research",
+      "date": "2026-12-04T00:00:00+00:00",
+      "editorial_status": "published",
+      "editorial": {
+        "headline": "Google explores training reasoning AI without human-written thought examples",
+        "dek": "Google Research's commitment tuning method aims to help models learn from questions and answers alone, without annotated reasoning traces.",
+        "what_happened": "Google Research has introduced commitment tuning, a method for training reasoning models that does not require people to write out the reasoning steps for every training example. The approach uses a parameter called commitment to balance two familiar training approaches: supervised fine-tuning and reinforcement learning.",
+        "key_details": [
+          "The method is designed to learn from input-and-answer pairs without annotated rationales.",
+          "Google describes a training approach called Gradient-Amplified RL, or GARL, that adjusts how strongly the model learns from examples it currently finds difficult.",
+          "The experiments cover text question-answering using Qwen 3 and Gemma 4 E4B models.",
+          "Google reports that intermediate commitment settings helped tested models learn from a cold start while remaining more resistant to noisy labels than the highest setting."
+        ],
+        "why_it_matters": "Writing high-quality reasoning traces can be difficult, expensive or impractical in areas such as robotics and scientific research. A training method that needs only inputs and answers could make it easier to build reasoning systems for tasks where step-by-step explanations are hard to collect.",
+        "what_next": "The published experiments are research results, not proof that the method works equally well across all models or real-world tasks. Further testing in robotics, science and other domains will show how broadly it can be applied.",
+        "takeaway": "Google is exploring a way to reduce the need for human-written reasoning examples when training AI, but the results remain an early research direction."
+      }
+    },
+    {
+      "title": "AWS previews unique identities for AI agents and workloads",
+      "url": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/",
+      "rss_summary": "AWS introduced IAM agent and workload identity in preview. It gives supported AI agents and workloads unique identities and uses attestation checks before issuing short-lived credentials.",
+      "source": "AWS",
+      "category": "Products",
+      "date": "2026-12-04T00:00:00+00:00",
+      "editorial_status": "published",
+      "editorial": {
+        "headline": "AWS gives AI agents their own identities to tighten access controls",
+        "dek": "A new IAM preview gives supported agents and workloads unique identities, helping organisations replace long-lived secrets with short-lived credentials.",
+        "what_happened": "Amazon Web Services has introduced IAM agent and workload identity in preview. The feature gives each supported AI agent or software workload a unique identity. AWS says its Security Token Service checks information about the workload before issuing credentials that can be used to access services.",
+        "key_details": [
+          "The preview supports workloads running on Amazon EKS, Bedrock AgentCore Runtime and Bedrock AgentCore Gateway.",
+          "AWS can issue short-lived credentials, including JWTs or X.509 certificates for supported external services.",
+          "Organisations can manage identities centrally and use them in access policies.",
+          "CloudTrail can record a workload's unique identifier to help teams trace activity."
+        ],
+        "why_it_matters": "AI agents can interact with business data and software tools, so organisations need to know which agent is making a request and what it is allowed to access. Individual identities can make it easier to limit permissions, trace actions and reduce reliance on shared or long-lived secrets.",
+        "what_next": "The capability is currently a preview and supports a defined set of AWS services. Teams will need to review compatibility and access policies before using it in production.",
+        "takeaway": "As AI agents gain access to more systems, identity and permission controls are becoming an important part of enterprise AI security."
+      }
+    },
+    {
+      "title": "Anthropic adds pre-storage file checks to Claude Enterprise",
+      "url": "https://claude.com/changelog/inference-hooks-check-uploaded-files",
+      "rss_summary": "Anthropic introduced beta file checks for Claude Enterprise Inference hooks. An organisation's endpoint can inspect covered uploads and allow or deny them before Claude stores them.",
+      "source": "Anthropic",
+      "category": "Products",
+      "date": "2026-12-04T00:00:00+00:00",
+      "editorial_status": "published",
+      "editorial": {
+        "headline": "Claude Enterprise can now check files before storing them",
+        "dek": "Anthropic's new beta feature lets an organisation's security endpoint inspect covered uploads and block them before they reach Claude.",
+        "what_happened": "Anthropic has added file checks to Inference hooks in Claude Enterprise. The feature lets an organisation's own endpoint review certain files uploaded in chats and classic projects, then allow or deny the upload before Claude stores it.",
+        "key_details": [
+          "The feature is in beta for Claude Enterprise.",
+          "Checks can use file details, Microsoft sensitivity labels or file content.",
+          "The organisation's endpoint makes the allow-or-deny decision before storage.",
+          "The feature is off by default and an organisation Owner must enable it in the Inference hooks settings."
+        ],
+        "why_it_matters": "Businesses often need to prevent sensitive or restricted information from entering AI tools. Checking files before storage gives security teams another control point for enforcing internal data-handling rules.",
+        "what_next": "Because the feature is in beta and off by default, Enterprise administrators need to review Anthropic's documentation and configure their own endpoint before relying on it.",
+        "takeaway": "Anthropic is adding more enterprise controls around what information can enter Claude, with file checks currently limited to an opt-in beta."
+      }
+    },
     {
       "title": "MiniMax introduces M4, a large multimodal open-weight model",
       "url": "https://ir.minimax.io/news-events/new-releases",
