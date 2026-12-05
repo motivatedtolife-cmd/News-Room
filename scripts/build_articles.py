@@ -84,3 +84,5 @@ def main():
  news+='</urlset>\n'; (ROOT/"news-sitemap.xml").write_text(news,encoding="utf-8")
  print(f"Generated {len(stories)} article pages; {len(recent)} news sitemap entries.")
 if __name__=="__main__": main()
+
+# Rebuild article pages and sitemaps after the December 5 evening edition.
