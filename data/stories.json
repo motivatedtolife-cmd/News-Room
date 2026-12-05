@@ -1,6 +1,29 @@
 {
-  "generated_at": "2026-12-05T07:30:04.111303+00:00",
+  "generated_at": "2026-12-05T14:02:00+05:30",
   "stories": [
+    {
+      "title": "OpenAI and California agree to expand AI access for public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government/",
+      "rss_summary": "OpenAI for Government announced a statewide agreement making ChatGPT Enterprise available to eligible California state and local government agencies, with no monthly platform fee per user and a 50% discount on usage.",
+      "source": "OpenAI",
+      "category": "Industry",
+      "date": "2026-12-04T00:00:00-08:00",
+      "editorial_status": "published",
+      "editorial": {
+        "headline": "California government workers to get wider access to OpenAI tools",
+        "dek": "A new statewide agreement lets eligible state and local agencies use ChatGPT Enterprise with discounted usage, aiming to reduce routine administrative work.",
+        "what_happened": "OpenAI for Government has announced a statewide agreement with California to make its AI tools available to state and local government employees. The company says agencies can use ChatGPT Enterprise to support tasks such as reviewing complex documents, managing budgets and handling routine administrative work.",
+        "key_details": [
+          "The agreement covers eligible California state and local government agencies.",
+          "OpenAI says there is no monthly platform fee per user and eligible agencies receive a 50% discount on usage.",
+          "The agreement has no minimum seat count or spending commitment, according to OpenAI.",
+          "Agencies can decide which local workflows to explore, with the company citing document review and public-program information as potential uses."
+        ],
+        "why_it_matters": "Government agencies handle large volumes of paperwork and public-service requests. Wider access to AI tools could help staff organise information and reduce time spent on routine tasks, but public-sector use also requires safeguards for privacy, accuracy and human review.",
+        "what_next": "The agreement enables eligible agencies to get started, but adoption and results will depend on each agency's needs, procurement choices and oversight. OpenAI has also listed purchasing instructions and an informational webinar for interested agencies.",
+        "takeaway": "The deal is a concrete example of AI vendors targeting public-sector workflows; the real test will be whether agencies can use the tools safely and deliver measurable service improvements."
+      }
+    },
     {
       "title": "Anthropic shares model-training data and argues for broader AI safety measures",
       "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
