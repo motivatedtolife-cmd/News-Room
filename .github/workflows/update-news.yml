@@ -39,7 +39,7 @@ jobs:
         run: |
           git config user.name "NeuralBrief Bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/stories.json articles sitemap.xml news-sitemap.xml
+          git add data/stories.json articles assets/story-art sitemap.xml news-sitemap.xml
           if git diff --cached --quiet; then
             echo "No editorial edition changes."
           else
