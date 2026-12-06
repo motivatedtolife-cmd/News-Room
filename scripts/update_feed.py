@@ -216,7 +216,7 @@ def main():
     candidates.sort(key=lambda item: item["date"], reverse=True)
     candidates = candidates[:30]
 
-    result, generated = [], 0
+    result, generated, newly_published = [], 0, 0
     for item in candidates:
         cached = previous.get(item["url"])
         if cached:
@@ -241,6 +241,7 @@ def main():
             item["edition_published_at"] = now.isoformat()
             result.append(item)
             generated += 1
+            newly_published += 1
             time.sleep(1.5)
         except urllib.error.HTTPError as exc:
             try:
@@ -271,7 +272,7 @@ def main():
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(
         json.dumps({
-            "generated_at": now.isoformat(),
+            "generated_at": now.isoformat() if newly_published else old.get("generated_at") or now.isoformat(),
             "stories": result,
             "feed_errors": errors,
             "max_age_days": MAX_AGE_DAYS,
