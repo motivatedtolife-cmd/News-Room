@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:29:19.018457+00:00",
+  "generated_at": "2026-12-06T04:54:00+00:00",
   "stories": [
     {
       "title": "OpenAI and California agree to expand AI access for public servants",
@@ -717,6 +717,31 @@
       },
       "slug": "deepmind-s-open-cellgemma-model-aims-to-speed-up-early-cancer-research-055d2201",
       "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
+    },
+    {
+      "title": "OpenAI and Anthropic disclose AI-discovered weaknesses in internet cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "rss_summary": "OpenAI and Anthropic said researchers at both companies separately found weaknesses in some cryptography protecting the internet while testing unreleased AI models. The companies said the findings were reported to the US government, do not affect NIST post-quantum standards and are not an immediate public threat. They are accelerating migration of their own systems to post-quantum cryptography, targeting the first half of 2027.",
+      "source": "OpenAI and Anthropic",
+      "category": "Research",
+      "date": "2026-12-05T00:00:00+00:00",
+      "editorial_status": "published",
+      "editorial": {
+        "headline": "OpenAI and Anthropic disclose AI-discovered weaknesses in internet cryptography",
+        "dek": "The companies say unreleased models exposed weaknesses in some existing internet encryption mathematics. They stress the findings do not affect NIST’s post-quantum standards and are not an immediate public threat.",
+        "what_happened": "OpenAI and Anthropic say researchers at both companies independently identified weaknesses in some cryptography used to protect internet communications while testing unreleased AI models. In a joint statement, they said the weaknesses exist in the underlying mathematics, were reported to the US government and are not an immediate threat to the public.",
+        "key_details": [
+          "The companies said the discoveries do not affect NIST’s post-quantum cryptography standards.",
+          "OpenAI and Anthropic said they have restricted access to the findings and tightened security around their most capable models.",
+          "Both companies are accelerating migration of their own systems to post-quantum cryptography, targeting the first half of 2027, with critical systems moving earlier.",
+          "They said they are adding safeguards to reduce the risk of their models being used to develop attacks on widely used cryptography."
+        ],
+        "why_it_matters": "The announcement shows how advanced AI systems can assist research into mathematical problems that underpin digital security. The companies say the findings are not an immediate public threat, but they reinforce the need for organisations to prepare for stronger encryption standards and for careful disclosure of security research.",
+        "what_next": "The companies have not published the methods or exact discovery timelines. Organisations should follow official cybersecurity guidance on migrating to standardised post-quantum cryptography rather than treating the announcement as evidence that current encryption has been broadly broken.",
+        "takeaway": "AI-assisted cryptography research is advancing, but OpenAI and Anthropic say the disclosed weaknesses do not undermine NIST’s post-quantum standards or pose an immediate public threat."
+      },
+      "slug": "openai-and-anthropic-disclose-ai-discovered-weaknesses-in-internet-cryptography-ac4c28c6",
+      "edition_published_at": "2026-12-06T04:54:00+00:00"
     }
   ],
   "feed_errors": [
