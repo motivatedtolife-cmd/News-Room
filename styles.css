@@ -55,3 +55,19 @@ footer{padding:38px 6%;display:grid;grid-template-columns:1fr 1fr 1fr;align-item
 .story-card-copy .article-expand{width:100%;}
 .article-hero-image{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:16px;margin:28px 0 34px;background:#142a40;box-shadow:0 14px 36px #10233818;}
 @media(max-width:760px){.feature-card{grid-template-columns:1fr;}.feature-art img{min-height:0;aspect-ratio:16/9;}.story-card-copy{padding:18px;}.article-hero-image{margin:20px 0 26px;}}
+
+/* Instagram discovery links */
+.instagram-nav{display:inline-flex;align-items:center;gap:8px;color:#d7e0ea;text-decoration:none;font-size:11px;font-weight:700;white-space:nowrap}
+.instagram-nav svg,.instagram-promo-mark svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.instagram-nav:hover{color:var(--lime)}
+.instagram-promo{margin:0 6% 76px;padding:34px 4%;display:flex;align-items:center;gap:24px;border-radius:16px;background:linear-gradient(110deg,#14283d,#1d4554);color:white}
+.instagram-promo-mark{width:54px;height:54px;flex:0 0 54px;display:grid;place-items:center;border:1px solid #ffffff42;border-radius:15px;color:var(--lime)}
+.instagram-promo-mark svg{width:27px;height:27px}
+.instagram-promo-copy{flex:1}
+.instagram-promo-copy .eyebrow{color:#a9c4d3;font-size:9px}
+.instagram-promo-copy h2{margin:7px 0 5px;font:800 25px Manrope,sans-serif;letter-spacing:-.05em}
+.instagram-promo-copy p{margin:0;color:#c1d0dc;font-size:12px;line-height:1.6}
+.instagram-promo-link{padding:13px 17px;border-radius:30px;background:var(--lime);color:#172337;text-decoration:none;font-size:11px;font-weight:800;white-space:nowrap}
+.instagram-promo-link span{margin-left:8px}
+.instagram-promo-link:hover{background:#ddff9c}
+@media(max-width:760px){.masthead{gap:12px}.masthead nav{margin-left:auto}.instagram-nav{font-size:0;gap:0}.instagram-nav svg{width:21px;height:21px}.instagram-promo{margin:0 5% 52px;padding:25px 22px;display:grid;grid-template-columns:42px 1fr;gap:14px}.instagram-promo-mark{width:42px;height:42px;flex-basis:42px;border-radius:12px}.instagram-promo-copy h2{font-size:22px}.instagram-promo-copy p{font-size:11px}.instagram-promo-link{grid-column:1/-1;justify-self:start;padding:12px 15px}}
