@@ -743,30 +743,6 @@
       },
       "slug": "salesforce-releases-an-open-voice-model-that-can-trigger-business-acti-3c0df8ac",
       "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
-    },
-    {
-      "title": "The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "rss_summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "source": "OpenAI",
-      "category": "Products",
-      "date": "2026-12-02T20:00:00+00:00",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "OpenAI research examines how businesses are using advanced reasoning models",
-        "dek": "OpenAI Economic Research has published an analysis of business use of frontier reasoning models, including differences across job roles and capabilities.",
-        "what_happened": "The research examines the growing use of advanced reasoning models in business settings. It looks at how usage differs depending on the role and the capabilities being used.",
-        "key_details": [
-          "The analysis comes from OpenAI Economic Research.",
-          "It focuses on business use of frontier reasoning models.",
-          "It examines variation across roles and model capabilities."
-        ],
-        "why_it_matters": "A single adoption figure can hide how differently teams use AI. Looking at usage by role and capability can provide a more detailed picture of where these systems are being applied.",
-        "what_next": "The RSS summary does not include the study’s underlying data, sample size or specific findings, so no numerical conclusions can be drawn from it here.",
-        "takeaway": "Understanding business AI adoption requires looking beyond overall usage to the tasks and roles involved."
-      },
-      "slug": "openai-research-examines-how-businesses-are-using-advanced-reasoning-m-b29cd02d",
-      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     }
   ],
   "feed_errors": [
