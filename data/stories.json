@@ -1,6 +1,31 @@
 {
-  "generated_at": "2026-12-07T05:00:00+00:00",
+  "generated_at": "2026-12-07T15:10:00+00:00",
   "stories": [
+    {
+      "title": "Apple reportedly explores an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "rss_summary": "The Verge, citing Bloomberg's Mark Gurman, reports that Apple has discussed a dedicated App Store section for third-party AI agents and ways for apps to bundle agents that Siri could access. Apple has not announced the plan.",
+      "source": "The Verge (reporting Bloomberg)",
+      "category": "Industry",
+      "date": "2026-12-07T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-07T15:10:00+00:00",
+      "editorial": {
+        "headline": "Apple reportedly explores an App Store for AI agents",
+        "dek": "A reported idea could let developers distribute task-focused AI agents through Apple's app ecosystem, but the company has not announced a product or launch plan.",
+        "what_happened": "Apple has reportedly discussed ways to distribute third-party AI agents through its App Store, including a possible dedicated section and an option for developers to bundle an agent with an app. The idea could also allow Siri to work with agents supplied by those apps. The report comes from The Verge, which cites Bloomberg's Mark Gurman. Apple has not publicly confirmed the discussions.",
+        "key_details": [
+          "One reported scenario would let an iPhone user download an app and receive its associated AI agent as part of the same installation.",
+          "A dedicated App Store area could help users discover third-party agents rather than finding them only inside individual apps.",
+          "The report describes internal discussions, not a confirmed Apple product, feature or release timetable.",
+          "Separately, Apple is reportedly exploring ways for its online store to work with external AI platforms; that is a distinct reported initiative."
+        ],
+        "why_it_matters": "AI agents are moving from standalone chat interfaces into services that can carry out specific tasks. If Apple opens a distribution route for third-party agents, it could give developers a familiar way to reach iPhone users while keeping Apple's app ecosystem central to discovery and installation.",
+        "what_next": "The key questions are whether Apple will formally announce an agent marketplace, how third-party agents would connect with Siri, what permissions and privacy controls would apply, and whether developers would face new review requirements. None of those details has been confirmed.",
+        "takeaway": "Apple is reportedly considering how AI agents could fit into its App Store model. For now, this is an unconfirmed strategy under discussion, not a launched feature."
+      },
+      "slug": "apple-reportedly-explores-an-app-store-for-ai-agents-2d5f4512"
+    },
     {
       "title": "ARC Prize 2026 names winners across its AI reasoning competitions",
       "url": "https://arcprize.org/competitions/2026",
