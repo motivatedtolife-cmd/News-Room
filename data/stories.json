@@ -52,31 +52,6 @@
       "slug": "openai-publishes-ai-generated-proof-challenging-a-major-4d-topology-co-b8fd480f"
     },
     {
-      "title": "YouTube moves to exclude fully AI-generated music from subscription payouts",
-      "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
-      "rss_summary": "YouTube says it is rolling out changes to exclude fully AI-generated tracks from subscription revenue payouts. It is also introducing a tool to detect AI-generated imitations of participating artists' singing voices.",
-      "source": "YouTube Official Blog",
-      "category": "Industry",
-      "date": "2026-12-04T00:00:00+00:00",
-      "editorial_status": "published",
-      "edition_published_at": "2026-12-07T05:00:00+00:00",
-      "editorial": {
-        "headline": "YouTube moves to exclude fully AI-generated music from subscription payouts",
-        "dek": "The policy is designed to direct subscription revenue towards human artists. Fully AI-generated tracks can remain on the platform and may still qualify for advertising revenue under existing rules.",
-        "what_happened": "YouTube is rolling out a change that excludes tracks made entirely with AI from its subscription revenue-sharing payouts. The company says the move is intended to ensure that money paid by music subscribers benefits the people who create and perform music. YouTube is also beginning to introduce a detection tool that can identify AI-generated videos simulating the singing voices of participating artists, allowing those artists to request removal or leave the content online.",
-        "key_details": [
-          "The new payout restriction applies to fully AI-generated tracks, rather than every song that uses AI-assisted tools.",
-          "YouTube says the tracks are not being removed from the service by this policy.",
-          "The announcement concerns subscription payouts; it does not state a blanket ban on advertising revenue for AI music.",
-          "The voice-likeness detection tool is being rolled out for artists and their representatives who participate."
-        ],
-        "why_it_matters": "The decision creates a clearer financial distinction between fully synthetic music and work made by human artists. It may influence how streaming platforms define originality, attribution and eligibility for creator payments as AI music becomes more common.",
-        "what_next": "The rollout and enforcement details will matter, particularly how YouTube identifies fully AI-generated tracks and distinguishes them from music where AI is only one part of a human-led production process.",
-        "takeaway": "YouTube is tightening the rules around subscription payments for fully AI-generated music, but it is not banning AI music from the platform."
-      },
-      "slug": "youtube-moves-to-exclude-fully-ai-generated-music-from-subscription-pa-155321fc"
-    },
-    {
       "title": "OpenAI and Anthropic disclose AI-discovered weaknesses in internet cryptography",
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
       "rss_summary": "OpenAI and Anthropic said researchers at both companies separately found weaknesses in some cryptography protecting the internet while testing unreleased AI models. The companies said the findings were reported to the US government, do not affect NIST post-quantum standards and are not an immediate public threat. They are accelerating migration of their own systems to post-quantum cryptography, targeting the first half of 2027.",
@@ -175,6 +150,31 @@
       },
       "slug": "hugging-face-lets-developers-store-ai-containers-beside-models-and-dat-1c599598",
       "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
+    },
+    {
+      "title": "YouTube moves to exclude fully AI-generated music from subscription payouts",
+      "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+      "rss_summary": "YouTube says it is rolling out changes to exclude fully AI-generated tracks from subscription revenue payouts. It is also introducing a tool to detect AI-generated imitations of participating artists' singing voices.",
+      "source": "YouTube Official Blog",
+      "category": "Industry",
+      "date": "2026-12-04T00:00:00+00:00",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-07T05:00:00+00:00",
+      "editorial": {
+        "headline": "YouTube moves to exclude fully AI-generated music from subscription payouts",
+        "dek": "The policy is designed to direct subscription revenue towards human artists. Fully AI-generated tracks can remain on the platform and may still qualify for advertising revenue under existing rules.",
+        "what_happened": "YouTube is rolling out a change that excludes tracks made entirely with AI from its subscription revenue-sharing payouts. The company says the move is intended to ensure that money paid by music subscribers benefits the people who create and perform music. YouTube is also beginning to introduce a detection tool that can identify AI-generated videos simulating the singing voices of participating artists, allowing those artists to request removal or leave the content online.",
+        "key_details": [
+          "The new payout restriction applies to fully AI-generated tracks, rather than every song that uses AI-assisted tools.",
+          "YouTube says the tracks are not being removed from the service by this policy.",
+          "The announcement concerns subscription payouts; it does not state a blanket ban on advertising revenue for AI music.",
+          "The voice-likeness detection tool is being rolled out for artists and their representatives who participate."
+        ],
+        "why_it_matters": "The decision creates a clearer financial distinction between fully synthetic music and work made by human artists. It may influence how streaming platforms define originality, attribution and eligibility for creator payments as AI music becomes more common.",
+        "what_next": "The rollout and enforcement details will matter, particularly how YouTube identifies fully AI-generated tracks and distinguishes them from music where AI is only one part of a human-led production process.",
+        "takeaway": "YouTube is tightening the rules around subscription payments for fully AI-generated music, but it is not banning AI music from the platform."
+      },
+      "slug": "youtube-moves-to-exclude-fully-ai-generated-music-from-subscription-pa-155321fc"
     },
     {
       "title": "Google Research introduces commitment tuning for reasoning models",
@@ -745,7 +745,6 @@
     }
   ],
   "feed_errors": [
-    "Google DeepMind: ParseError",
     "Anthropic: HTTPError",
     "Microsoft AI: HTTPError"
   ],
