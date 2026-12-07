@@ -85,4 +85,4 @@ def main():
  print(f"Generated {len(stories)} article pages; {len(recent)} news sitemap entries.")
 if __name__=="__main__": main()
 
-# Rebuild article pages and sitemaps after the December 5 evening edition.
+# Rebuild article pages and sitemaps after the December 7 morning edition.
