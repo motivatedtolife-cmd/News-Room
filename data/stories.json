@@ -1,6 +1,78 @@
 {
-  "generated_at": "2026-12-06T04:54:00+00:00",
+  "generated_at": "2026-12-07T05:00:00+00:00",
   "stories": [
+    {
+      "title": "ARC Prize 2026 names winners across its AI reasoning competitions",
+      "url": "https://arcprize.org/competitions/2026",
+      "rss_summary": "The official ARC Prize 2026 results name Yi-Chia Chen's Fields Model team as the ARC-AGI-2 winner with a 91.3% private score and Tufa Labs as the ARC-AGI-3 winner with 72.6%.",
+      "source": "ARC Prize",
+      "category": "Research",
+      "date": "2026-12-07T00:00:00+00:00",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-07T05:00:00+00:00",
+      "editorial": {
+        "headline": "ARC Prize 2026 names winners across its AI reasoning competitions",
+        "dek": "Yi-Chia Chen's Fields Model team topped ARC-AGI-2, while Tufa Labs led ARC-AGI-3, in results published by the benchmark's organisers.",
+        "what_happened": "The ARC Prize organisation has published the final results of its 2026 competitions, including the first ARC-AGI Grand Prize. Yi-Chia Chen's Fields Model team placed first in ARC-AGI-2 with a 91.3% private score and a total prize of $427,500. Tufa Labs took first place in ARC-AGI-3 with a 72.6% score and $40,000 in prize money.",
+        "key_details": [
+          "ARC-AGI-2's second-place team, Tufa Labs, recorded a 90.0% private score.",
+          "Yi-Chia Chen's team placed second in ARC-AGI-3 with a 71.2% score.",
+          "The organisers also announced paper-award winners, including PRO-LONG: Programmatic Memory Enables Long-Horizon Reasoning.",
+          "The organisers say they aim to launch ARC-AGI-4 in the first quarter of 2027."
+        ],
+        "why_it_matters": "ARC benchmarks are designed to test whether AI systems can adapt to unfamiliar visual reasoning tasks rather than simply repeat memorised patterns. The results provide a useful snapshot of progress on these specific challenges, although benchmark scores should not be interpreted as a complete measure of general intelligence.",
+        "what_next": "The next discussion will centre on the methods behind the leading submissions, how well they generalise beyond the competition tasks and what the planned ARC-AGI-4 benchmark will measure.",
+        "takeaway": "The 2026 results show strong progress on ARC's reasoning challenges, while also underlining the need to evaluate AI systems across a wider range of real-world tasks."
+      }
+    },
+    {
+      "title": "YouTube moves to exclude fully AI-generated music from subscription payouts",
+      "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+      "rss_summary": "YouTube says it is rolling out changes to exclude fully AI-generated tracks from subscription revenue payouts. It is also introducing a tool to detect AI-generated imitations of participating artists' singing voices.",
+      "source": "YouTube Official Blog",
+      "category": "Industry",
+      "date": "2026-12-04T00:00:00+00:00",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-07T05:00:00+00:00",
+      "editorial": {
+        "headline": "YouTube moves to exclude fully AI-generated music from subscription payouts",
+        "dek": "The policy is designed to direct subscription revenue towards human artists. Fully AI-generated tracks can remain on the platform and may still qualify for advertising revenue under existing rules.",
+        "what_happened": "YouTube is rolling out a change that excludes tracks made entirely with AI from its subscription revenue-sharing payouts. The company says the move is intended to ensure that money paid by music subscribers benefits the people who create and perform music. YouTube is also beginning to introduce a detection tool that can identify AI-generated videos simulating the singing voices of participating artists, allowing those artists to request removal or leave the content online.",
+        "key_details": [
+          "The new payout restriction applies to fully AI-generated tracks, rather than every song that uses AI-assisted tools.",
+          "YouTube says the tracks are not being removed from the service by this policy.",
+          "The announcement concerns subscription payouts; it does not state a blanket ban on advertising revenue for AI music.",
+          "The voice-likeness detection tool is being rolled out for artists and their representatives who participate."
+        ],
+        "why_it_matters": "The decision creates a clearer financial distinction between fully synthetic music and work made by human artists. It may influence how streaming platforms define originality, attribution and eligibility for creator payments as AI music becomes more common.",
+        "what_next": "The rollout and enforcement details will matter, particularly how YouTube identifies fully AI-generated tracks and distinguishes them from music where AI is only one part of a human-led production process.",
+        "takeaway": "YouTube is tightening the rules around subscription payments for fully AI-generated music, but it is not banning AI music from the platform."
+      }
+    },
+    {
+      "title": "OpenAI publishes AI-generated proof challenging a major four-dimensional topology conjecture",
+      "url": "https://www.nature.com/articles/d41586-026-03994-0",
+      "rss_summary": "OpenAI says its AI model produced mathematical constructions challenging the smooth generalized Poincaré conjecture in four dimensions. The work is presented in six manuscripts and has not yet been independently verified by mathematicians.",
+      "source": "Nature",
+      "category": "Research",
+      "date": "2026-12-05T00:00:00+00:00",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-07T05:00:00+00:00",
+      "editorial": {
+        "headline": "OpenAI publishes AI-generated proof challenging a major 4D topology conjecture",
+        "dek": "Six manuscripts describe AI-assisted constructions that could overturn a long-standing problem in four-dimensional topology. Independent mathematical review is still underway.",
+        "what_happened": "OpenAI has released six research manuscripts describing mathematical constructions generated with help from an AI model. The work challenges the smooth four-dimensional version of the generalized Poincaré conjecture, a long-standing question about whether certain four-dimensional spaces are equivalent to a standard sphere under smooth transformations. The papers propose examples of so-called exotic four-spheres, but the claims have not yet completed independent expert verification.",
+        "key_details": [
+          "The work concerns smooth four-dimensional topology, not the already solved three-dimensional Poincaré conjecture.",
+          "Nature reports that mathematicians have begun examining the proposed proofs and that one construction appears to have been checked using the Lean proof assistant.",
+          "OpenAI's manuscripts present more than one line of mathematical construction.",
+          "The result should be treated as a major research claim under review, not yet as a universally accepted theorem."
+        ],
+        "why_it_matters": "If the constructions withstand expert scrutiny, they would represent a significant contribution to a difficult area of pure mathematics. The episode also illustrates how advanced AI systems may help researchers explore proofs and generate new mathematical ideas, while formal checking and independent peer review remain essential.",
+        "what_next": "Mathematicians will need to verify the arguments, assumptions and formal details. The next milestone is independent confirmation by specialists and publication or formal validation through the mathematical research process.",
+        "takeaway": "AI may be contributing to frontier mathematics, but the distinction between an AI-generated proof claim and a result accepted by the research community remains important."
+      }
+    },
     {
       "title": "OpenAI and Anthropic disclose AI-discovered weaknesses in internet cryptography",
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
