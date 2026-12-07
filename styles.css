@@ -71,3 +71,13 @@ footer{padding:38px 6%;display:grid;grid-template-columns:1fr 1fr 1fr;align-item
 .instagram-promo-link span{margin-left:8px}
 .instagram-promo-link:hover{background:#ddff9c}
 @media(max-width:760px){.masthead{gap:12px}.masthead nav{margin-left:auto}.instagram-nav{font-size:0;gap:0}.instagram-nav svg{width:21px;height:21px}.instagram-promo{margin:0 5% 52px;padding:25px 22px;display:grid;grid-template-columns:42px 1fr;gap:14px}.instagram-promo-mark{width:42px;height:42px;flex-basis:42px;border-radius:12px}.instagram-promo-copy h2{font-size:22px}.instagram-promo-copy p{font-size:11px}.instagram-promo-link{grid-column:1/-1;justify-self:start;padding:12px 15px}}
+
+/* Instagram's familiar gradient app icon treatment */
+.instagram-nav svg,.instagram-promo-mark svg{
+  background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285aeb 90%);
+  border-radius:6px;
+  padding:3px;
+  stroke:#fff;
+  fill:none;
+  box-sizing:border-box;
+}
