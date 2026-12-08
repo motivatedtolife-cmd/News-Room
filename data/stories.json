@@ -2,6 +2,31 @@
   "generated_at": "2026-12-08T13:08:00+00:00",
   "stories": [
     {
+      "title": "OpenAI, Nvidia, Microsoft and Notion back shared standards for AI agents",
+      "url": "https://interoperable-context.org/letter",
+      "rss_summary": "The four companies published an open letter backing interoperable context standards, aiming to make selected knowledge bases, skills, plugins, instructions and work products reusable across AI agents. The letter says conversation histories, memories and personalisation may remain private within individual platforms. No implementation timetable is specified.",
+      "source": "Interoperable Context (joint open letter)",
+      "category": "Industry",
+      "date": "2026-12-08T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-08T05:32:00+00:00",
+      "editorial": {
+        "headline": "OpenAI, Nvidia, Microsoft and Notion back shared standards for AI agents",
+        "dek": "A new industry initiative aims to make selected instructions, skills and work documents usable across different AI agents, reducing the need to rebuild workflows when switching tools.",
+        "what_happened": "OpenAI, Nvidia, Microsoft and Notion have backed an initiative called Interoperable Context. In a joint open letter, the companies say they will expand support for existing standards and work together on new ones where needed, so selected information can move between compatible AI agents.",
+        "key_details": [
+          "The initiative points to existing efforts including Model Context Protocol (MCP), AGENTS.md, Agent Skills and Agent Plugins.",
+          "Examples of shareable context include knowledge bases, reusable instructions, skills, plugins and documents or other work products created by one agent.",
+          "The letter says conversation histories, memories, personalisation and other internal platform states may remain private rather than being made interoperable.",
+          "The companies invite other organisations to join a working group; the letter does not give a product launch date or implementation timetable."
+        ],
+        "why_it_matters": "As people and businesses use several AI agents for different tasks, their instructions and working materials can become trapped in separate platforms. Shared standards could make it easier to switch tools or use multiple agents without rebuilding the same workflows from scratch.",
+        "what_next": "The next step is practical standards work and wider participation from developers and platform providers. The initiative is currently a commitment to collaborate, not a finished universal system that already transfers context between every AI agent.",
+        "takeaway": "The companies are pushing for more portable AI workflows, but the proposal covers selected working context—not every chat history or personal memory."
+      },
+      "slug": "openai-nvidia-microsoft-and-notion-back-shared-standards-for-ai-agents-f30b552b"
+    },
+    {
       "title": "UK commits over £300 million to strengthen home-grown AI hardware",
       "url": "https://www.gov.uk/government/news/over-300-million-of-investment-delivered-in-six-months-to-reindustrialise-britain-through-advanced-computing-hardware",
       "rss_summary": "The UK government says more than £300 million has been delivered under its AI Hardware Plan in six months. The programme combines contracts for domestic AI chipmakers, investment in testing facilities, semiconductor skills and plans for a £750 million heterogeneous AI supercomputer.",
@@ -26,31 +51,6 @@
         "takeaway": "The UK is trying to build more of the infrastructure behind AI at home. The £300 million figure covers a mix of contracts, facilities, skills and research support—not a single cash grant to one chipmaker."
       },
       "slug": "uk-commits-over-300-million-to-strengthen-home-grown-ai-hardware-08c841d6"
-    },
-    {
-      "title": "OpenAI, Nvidia, Microsoft and Notion back shared standards for AI agents",
-      "url": "https://interoperable-context.org/letter",
-      "rss_summary": "The four companies published an open letter backing interoperable context standards, aiming to make selected knowledge bases, skills, plugins, instructions and work products reusable across AI agents. The letter says conversation histories, memories and personalisation may remain private within individual platforms. No implementation timetable is specified.",
-      "source": "Interoperable Context (joint open letter)",
-      "category": "Industry",
-      "date": "2026-12-08T00:00:00+05:30",
-      "editorial_status": "published",
-      "edition_published_at": "2026-12-08T05:32:00+00:00",
-      "editorial": {
-        "headline": "OpenAI, Nvidia, Microsoft and Notion back shared standards for AI agents",
-        "dek": "A new industry initiative aims to make selected instructions, skills and work documents usable across different AI agents, reducing the need to rebuild workflows when switching tools.",
-        "what_happened": "OpenAI, Nvidia, Microsoft and Notion have backed an initiative called Interoperable Context. In a joint open letter, the companies say they will expand support for existing standards and work together on new ones where needed, so selected information can move between compatible AI agents.",
-        "key_details": [
-          "The initiative points to existing efforts including Model Context Protocol (MCP), AGENTS.md, Agent Skills and Agent Plugins.",
-          "Examples of shareable context include knowledge bases, reusable instructions, skills, plugins and documents or other work products created by one agent.",
-          "The letter says conversation histories, memories, personalisation and other internal platform states may remain private rather than being made interoperable.",
-          "The companies invite other organisations to join a working group; the letter does not give a product launch date or implementation timetable."
-        ],
-        "why_it_matters": "As people and businesses use several AI agents for different tasks, their instructions and working materials can become trapped in separate platforms. Shared standards could make it easier to switch tools or use multiple agents without rebuilding the same workflows from scratch.",
-        "what_next": "The next step is practical standards work and wider participation from developers and platform providers. The initiative is currently a commitment to collaborate, not a finished universal system that already transfers context between every AI agent.",
-        "takeaway": "The companies are pushing for more portable AI workflows, but the proposal covers selected working context—not every chat history or personal memory."
-      },
-      "slug": "openai-nvidia-microsoft-and-notion-back-shared-standards-for-ai-agents-f30b552b"
     },
     {
       "title": "Apple reportedly explores an App Store for AI agents",
@@ -744,35 +744,9 @@
       },
       "slug": "gemini-api-lets-developers-change-an-agent-s-rules-mid-conversation-75e5dd0c",
       "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
-    },
-    {
-      "title": "Google Labs introduces Pillowfort for AI-assisted game creation",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
-      "rss_summary": "Pillowfort is an experimental browser-based canvas for building, editing, remixing and exporting playable 2D and 3D games with AI assistance.",
-      "source": "Google",
-      "category": "Products",
-      "date": "2026-12-03T00:00:00+00:00",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "Google’s Pillowfort turns game ideas into editable 2D and 3D projects",
-        "dek": "The experimental Google Labs tool uses AI to help creators build and revise browser-based games while keeping creative decisions in their hands.",
-        "what_happened": "Google Labs has introduced Pillowfort, an experimental web-based canvas for creating, editing and sharing playable 2D and 3D games. Users can begin with a written idea, an uploaded sketch or an existing game they want to remix.",
-        "key_details": [
-          "Pillowfort is built with the Gemini 4 model family.",
-          "Creators can mark up a live game canvas and describe changes in a conversation.",
-          "Projects can be shared through browser links or exported as ZIP files.",
-          "Google says the experiment is rolling out first in the US, India, Japan, Mexico, Nigeria, Pakistan and the Philippines for adults."
-        ],
-        "why_it_matters": "The tool puts AI assistance inside a visual game-making workflow rather than limiting it to a chat window. That could make it easier for creators to test ideas and refine a project without handing over creative control.",
-        "what_next": "Pillowfort is an early experiment. Google says direct publishing to its Playground platform is planned for a later release.",
-        "takeaway": "Pillowfort is Google’s attempt to make AI a hands-on collaborator in game creation, not just a code generator."
-      },
-      "slug": "google-s-pillowfort-turns-game-ideas-into-editable-2d-and-3d-projects-b6f5b4ce",
-      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     }
   ],
   "feed_errors": [
-    "Google DeepMind: ParseError",
     "Anthropic: HTTPError",
     "Microsoft AI: HTTPError"
   ],
