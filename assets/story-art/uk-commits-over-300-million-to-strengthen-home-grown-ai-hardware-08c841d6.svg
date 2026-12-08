@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">Britain's AI hardware investment</title><desc id="d">An illustrated semiconductor chip connected to photonic compute circuits and an AI infrastructure network.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08182b"/><stop offset="1" stop-color="#102f45"/></linearGradient>
+ <linearGradient id="chip" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9f34a"/><stop offset=".55" stop-color="#20d9f2"/><stop offset="1" stop-color="#5796ff"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#20d9f2" stop-opacity=".25"/><stop offset="1" stop-color="#20d9f2" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<circle cx="680" cy="310" r="340" fill="url(#halo)"/>
+<g stroke="#4bc6d9" stroke-opacity=".18" fill="none">
+ <path d="M0 90H1200M0 180H1200M0 270H1200M0 360H1200M0 450H1200M0 540H1200M120 0V675M240 0V675M360 0V675M480 0V675M600 0V675M720 0V675M840 0V675M960 0V675M1080 0V675"/>
+</g>
+<g fill="none" stroke="#20d9f2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M600 210H420L330 120H205M600 465H430L335 555H180M780 210H930L1010 130H1110M780 465H930L1010 545H1110"/>
+ <path d="M600 190V115H740M600 485V565H735"/>
+</g>
+<g fill="#d9f34a"><circle cx="205" cy="120" r="9"/><circle cx="180" cy="555" r="9"/><circle cx="1110" cy="130" r="9"/><circle cx="1110" cy="545" r="9"/><circle cx="740" cy="115" r="9"/><circle cx="735" cy="565" r="9"/></g>
+<g transform="translate(690 337)">
+ <rect x="-160" y="-160" width="320" height="320" rx="32" fill="#071321" stroke="#20d9f2" stroke-width="4"/>
+ <rect x="-125" y="-125" width="250" height="250" rx="22" fill="#122d42" stroke="#d9f34a" stroke-opacity=".8" stroke-width="3"/>
+ <rect x="-88" y="-88" width="176" height="176" rx="16" fill="url(#chip)"/>
+ <path d="M-55 -38H55M-55 0H55M-55 38H55M-38 -55V55M0 -55V55M38 -55V55" stroke="#082338" stroke-width="8" opacity=".75"/>
+ <g stroke="#20d9f2" stroke-width="7" stroke-linecap="round"><path d="M-160 -95H-195M-160 -35H-195M-160 35H-195M-160 95H-195M160 -95H195M160 -35H195M160 35H195M160 95H195M-95 -160V-195M-35 -160V-195M35 -160V-195M95 -160V-195M-95 160V195M-35 160V195M35 160V195M95 160V195"/></g>
+</g>
+<g font-family="Arial,sans-serif" fill="#eaf5f7">
+ <text x="64" y="78" font-size="20" letter-spacing="7" fill="#20d9f2">NEURALBRIEF  /  AI INFRASTRUCTURE</text>
+ <text x="64" y="610" font-size="38" font-weight="700">THE NEXT GENERATION OF AI CHIPS</text>
+ <text x="66" y="648" font-size="17" letter-spacing="3" fill="#b8ced9">BRITAIN'S £300M+ HARDWARE PUSH</text>
+</g></svg>
