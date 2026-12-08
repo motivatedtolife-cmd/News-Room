@@ -1,6 +1,30 @@
 {
-  "generated_at": "2026-12-07T15:10:00+00:00",
+  "generated_at": "2026-12-08T05:32:00+00:00",
   "stories": [
+    {
+      "title": "OpenAI, Nvidia, Microsoft and Notion back shared standards for AI agents",
+      "url": "https://interoperable-context.org/letter",
+      "rss_summary": "The four companies published an open letter backing interoperable context standards, aiming to make selected knowledge bases, skills, plugins, instructions and work products reusable across AI agents. The letter says conversation histories, memories and personalisation may remain private within individual platforms. No implementation timetable is specified.",
+      "source": "Interoperable Context (joint open letter)",
+      "category": "Industry",
+      "date": "2026-12-08T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-08T05:32:00+00:00",
+      "editorial": {
+        "headline": "OpenAI, Nvidia, Microsoft and Notion back shared standards for AI agents",
+        "dek": "A new industry initiative aims to make selected instructions, skills and work documents usable across different AI agents, reducing the need to rebuild workflows when switching tools.",
+        "what_happened": "OpenAI, Nvidia, Microsoft and Notion have backed an initiative called Interoperable Context. In a joint open letter, the companies say they will expand support for existing standards and work together on new ones where needed, so selected information can move between compatible AI agents.",
+        "key_details": [
+          "The initiative points to existing efforts including Model Context Protocol (MCP), AGENTS.md, Agent Skills and Agent Plugins.",
+          "Examples of shareable context include knowledge bases, reusable instructions, skills, plugins and documents or other work products created by one agent.",
+          "The letter says conversation histories, memories, personalisation and other internal platform states may remain private rather than being made interoperable.",
+          "The companies invite other organisations to join a working group; the letter does not give a product launch date or implementation timetable."
+        ],
+        "why_it_matters": "As people and businesses use several AI agents for different tasks, their instructions and working materials can become trapped in separate platforms. Shared standards could make it easier to switch tools or use multiple agents without rebuilding the same workflows from scratch.",
+        "what_next": "The next step is practical standards work and wider participation from developers and platform providers. The initiative is currently a commitment to collaborate, not a finished universal system that already transfers context between every AI agent.",
+        "takeaway": "The companies are pushing for more portable AI workflows, but the proposal covers selected working context—not every chat history or personal memory."
+      }
+    },
     {
       "title": "Apple reportedly explores an App Store for AI agents",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
