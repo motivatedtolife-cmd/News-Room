@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-08T05:32:00+00:00",
+  "generated_at": "2026-12-08T13:08:00+00:00",
   "stories": [
+    {
+      "title": "UK commits over £300 million to strengthen home-grown AI hardware",
+      "url": "https://www.gov.uk/government/news/over-300-million-of-investment-delivered-in-six-months-to-reindustrialise-britain-through-advanced-computing-hardware",
+      "rss_summary": "The UK government says more than £300 million has been delivered under its AI Hardware Plan in six months. The programme combines contracts for domestic AI chipmakers, investment in testing facilities, semiconductor skills and plans for a £750 million heterogeneous AI supercomputer.",
+      "source": "UK Government (GOV.UK)",
+      "category": "Industry",
+      "date": "2026-12-08T00:00:00+00:00",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-08T13:08:00+00:00",
+      "editorial": {
+        "headline": "UK commits over £300 million to strengthen home-grown AI hardware",
+        "dek": "Britain says more than £300 million has been delivered in six months through its AI Hardware Plan, backing chip startups, research facilities and a new generation of computing infrastructure.",
+        "what_happened": "The UK government says it has delivered more than £300 million in investment and support for advanced computing hardware during the first six months of its AI Hardware Plan. The programme is intended to help British semiconductor companies develop and test technologies that could power future AI systems, while reducing reliance on overseas suppliers.",
+        "key_details": [
+          "The wider AI Hardware Plan brings together £1.1 billion in public and private investment.",
+          "More than £140 million in government contracts has been awarded to British firms Fractile, OLIX and Lumai to develop and supply AI hardware.",
+          "The government is committing £25 million to expand the ARIA-backed Scaling Inference Lab and £9.8 million for the AIRR Foundry at Durham University, where new hardware can be tested on real AI workloads.",
+          "A £48 million semiconductor skills commitment includes bursaries already supporting 700 undergraduate students and a schools programme planned for January 2027.",
+          "The plan also includes a £750 million commitment to a heterogeneous AI supercomputer that can combine different types of computing hardware."
+        ],
+        "why_it_matters": "AI development depends not only on models but also on the chips, memory, networking and energy-efficient systems used to train and run them. Supporting alternative hardware could give researchers and companies more options, help new suppliers reach customers and improve resilience in a market dominated by a small number of major vendors.",
+        "what_next": "The key test will be whether the funded companies can deliver hardware that performs reliably on real workloads and compete commercially. The government says the new testing facilities and national computing resource are intended to help move promising designs from development into practical use.",
+        "takeaway": "The UK is trying to build more of the infrastructure behind AI at home. The £300 million figure covers a mix of contracts, facilities, skills and research support—not a single cash grant to one chipmaker."
+      },
+      "slug": "uk-commits-over-300-million-to-strengthen-home-grown-ai-hardware-08c841d6"
+    },
     {
       "title": "OpenAI, Nvidia, Microsoft and Notion back shared standards for AI agents",
       "url": "https://interoperable-context.org/letter",
