@@ -23,7 +23,8 @@
         "why_it_matters": "As people and businesses use several AI agents for different tasks, their instructions and working materials can become trapped in separate platforms. Shared standards could make it easier to switch tools or use multiple agents without rebuilding the same workflows from scratch.",
         "what_next": "The next step is practical standards work and wider participation from developers and platform providers. The initiative is currently a commitment to collaborate, not a finished universal system that already transfers context between every AI agent.",
         "takeaway": "The companies are pushing for more portable AI workflows, but the proposal covers selected working context—not every chat history or personal memory."
-      }
+      },
+      "slug": "openai-nvidia-microsoft-and-notion-back-shared-standards-for-ai-agents-f30b552b"
     },
     {
       "title": "Apple reportedly explores an App Store for AI agents",
@@ -742,34 +743,10 @@
       },
       "slug": "google-s-pillowfort-turns-game-ideas-into-editable-2d-and-3d-projects-b6f5b4ce",
       "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
-    },
-    {
-      "title": "Salesforce releases open-weight SOV-Omni-1-Mini voice model",
-      "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
-      "rss_summary": "Salesforce's Missionforce Sovereign AI team released SOV-Omni-1-Mini, an Apache 2.0 open-weight model for speech understanding, reasoning and tool use. It pairs a speech encoder with a Gemma 4 31B backbone and can turn spoken requests into tool calls.",
-      "source": "Salesforce Missionforce Sovereign AI",
-      "category": "Products",
-      "date": "2026-12-03T00:00:00+00:00",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "Salesforce releases an open voice model that can trigger business actions",
-        "dek": "SOV-Omni-1-Mini is designed to understand spoken requests, reason over them and call tools. Its weights are released under the Apache 2.0 licence.",
-        "what_happened": "Salesforce's Missionforce Sovereign AI team has released SOV-Omni-1-Mini, an open-weight model built for speech understanding and reasoning. It is designed to take spoken input and produce either a text response or a structured tool call, such as an instruction to update a customer record.",
-        "key_details": [
-          "The model combines a speech encoder with a Gemma 4 31B language-model backbone.",
-          "It supports speech-to-action workflows and multi-turn voice interactions.",
-          "Salesforce says the model is released under the Apache 2.0 licence.",
-          "The release includes an initial harness for assembling a voice-agent workflow; developers must add a text-to-speech component for spoken replies."
-        ],
-        "why_it_matters": "Voice interfaces often separate speech recognition, language reasoning and actions into different components. Combining speech understanding and reasoning in one model could simplify some voice-agent designs, although production systems still need careful tool permissions and safeguards.",
-        "what_next": "Developers can inspect the released weights and harness. The benchmark rankings in the announcement are reported by the model's authors and should be treated as vendor-reported results until independently reproduced.",
-        "takeaway": "SOV-Omni-1-Mini aims to move voice AI beyond transcription toward spoken requests that can drive tools and workflows."
-      },
-      "slug": "salesforce-releases-an-open-voice-model-that-can-trigger-business-acti-3c0df8ac",
-      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     }
   ],
   "feed_errors": [
+    "Google DeepMind: ParseError",
     "Anthropic: HTTPError",
     "Microsoft AI: HTTPError"
   ],
