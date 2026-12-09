@@ -1,6 +1,106 @@
 {
-  "generated_at": "2026-12-08T13:08:00+00:00",
+  "generated_at": "2026-12-09T06:32:00+00:00",
   "stories": [
+    {
+      "title": "Google launches Nano Banana 3 with editable image layers",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "rss_summary": "Google introduced Nano Banana 3, an image model with object-level editing, editable layers, transparent backgrounds and improved consistency across multi-step edits. Availability and specific features vary across Google products.",
+      "source": "Google DeepMind",
+      "category": "Products",
+      "date": "2026-12-08T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-09T06:32:00+00:00",
+      "slug": "google-launches-nano-banana-3-with-editable-image-layers-7a21c4f0",
+      "editorial": {
+        "headline": "Google launches Nano Banana 3 with editable image layers",
+        "dek": "Google's new image model adds object-level edits, layer separation and transparent backgrounds, giving creators more control over changes without rebuilding an entire image.",
+        "what_happened": "Google has introduced Nano Banana 3, its latest image generation and editing model. The company says users can select individual objects, separate a flat image into editable layers and make targeted changes while keeping the rest of the scene intact. The model is rolling out across Google products including Gemini, AI Studio and Flow, with availability depending on the product.",
+        "key_details": [
+          "Users can isolate an object and edit it without having to regenerate the full image.",
+          "The model can split a finished image into layers, including background, objects and text, so individual elements can be adjusted separately.",
+          "Google says the release improves consistency across multi-step edits and supports transparent backgrounds.",
+          "Google also describes editable SVG output and image upscaling in supported developer and creative workflows; features vary by product."
+        ],
+        "why_it_matters": "Image generation is moving beyond one-shot prompts. Layer-based editing could make AI images easier to refine for presentations, marketing and design because creators can adjust one element instead of repeatedly regenerating the whole composition.",
+        "what_next": "The important test will be how reliably the model preserves untouched details during repeated edits, and which advanced controls reach everyday users versus developer or paid creative tools.",
+        "takeaway": "Nano Banana 3 aims to make AI image editing more precise. Its headline change is control over individual parts of an image, not simply generating a sharper picture."
+      }
+    },
+    {
+      "title": "Claude helps identify a distant dwarf-planet candidate in telescope archives",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "rss_summary": "Anthropic says researcher Nolan Koblischke used Claude to identify a candidate beyond Neptune in public telescope archives. The candidate was also found independently by an MIT team and is still a candidate, not an officially confirmed dwarf planet.",
+      "source": "Anthropic Research",
+      "category": "Research",
+      "date": "2026-12-08T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-09T06:28:00+00:00",
+      "slug": "claude-helps-identify-distant-dwarf-planet-candidate-in-telescope-archives-2f6d8a91",
+      "editorial": {
+        "headline": "Claude helps identify a distant dwarf-planet candidate in telescope archives",
+        "dek": "An astrophysics researcher used Claude to search years of public telescope images, helping identify an object beyond Neptune that was also found independently by an MIT team.",
+        "what_happened": "Anthropic says Nolan Koblischke, a University of Toronto astrophysics PhD student, used Claude to search public telescope archives for faint objects beyond Neptune. In less than five hours, the system helped identify a candidate that appeared in observations from several years. An MIT research team had found the same object independently, and the two efforts were later combined.",
+        "key_details": [
+          "The object is listed as TESS TNO-2 in the MIT team's research and remains a candidate rather than an officially confirmed dwarf planet.",
+          "Anthropic estimates the object may be around 700–900 kilometres across, depending on how reflective its surface is.",
+          "Claude helped write image-processing software and search archival observations; the candidate was checked against additional telescope data and discussed with astronomers.",
+          "The work did not find the hypothetical Planet Nine. It shows how AI can help researchers search large collections of existing scientific data."
+        ],
+        "why_it_matters": "Astronomy produces enormous public archives that are difficult to inspect manually. AI tools could help researchers test search strategies and identify patterns in data that might otherwise remain overlooked, while expert review and independent observations remain essential.",
+        "what_next": "The next step is continued astronomical analysis and formal follow-up of the candidate. The case also raises a practical research question: how can scientists combine AI-assisted searches with transparent methods and independent verification?",
+        "takeaway": "Claude helped surface a promising object in old telescope data, but the finding is a candidate supported by follow-up work—not a confirmed new dwarf planet yet."
+      }
+    },
+    {
+      "title": "Anthropic restricts Claude use for developing new cryptography-breaking methods",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "rss_summary": "Anthropic updated its Usage Policy to prohibit using Claude to develop new or improved methods for breaking widely used cryptography. The company says safeguards are live on selected advanced models and may occasionally affect legitimate overlapping mathematical research.",
+      "source": "Anthropic",
+      "category": "Industry",
+      "date": "2026-12-08T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-09T06:24:00+00:00",
+      "slug": "anthropic-restricts-claude-use-for-breaking-widely-used-cryptography-5c9e2b74",
+      "editorial": {
+        "headline": "Anthropic restricts Claude use for developing new cryptography-breaking methods",
+        "dek": "The company has added safeguards against using Claude to develop ways to break widely used encryption, following joint disclosures about AI-assisted cryptography research.",
+        "what_happened": "Anthropic has updated Claude's Usage Policy to prohibit using its models to develop novel or improved methods for breaking widely used cryptography, or to solve the mathematical problems on which that security relies. The company says the expanded safeguards are active on Claude Opus 5.5, Fable 5.2 and Mythos 5.2, and apply across customer types.",
+        "key_details": [
+          "The restriction focuses on developing new methods to break widely deployed cryptography and secure communication systems.",
+          "Anthropic says the change is not intended to block routine work such as adding encryption to an application or fixing implementation flaws.",
+          "The company acknowledges that safeguards may sometimes flag legitimate work in overlapping areas of mathematics and cryptography.",
+          "The policy change follows a joint statement from Anthropic and OpenAI about weaknesses their researchers found in some cryptography-related mathematics; the companies said those findings were not an immediate public threat."
+        ],
+        "why_it_matters": "Advanced AI systems can assist with complex mathematical and security research. Providers are now adding more targeted limits to reduce the chance that powerful models help develop attacks against widely used digital protections.",
+        "what_next": "The balance between preventing misuse and allowing legitimate security research will be closely watched. Anthropic says it will continue refining safeguards to reduce false positives while maintaining the new restriction.",
+        "takeaway": "Anthropic is tightening how Claude can be used for cryptography research. The policy targets development of new breaking methods, not ordinary encryption implementation or defensive code maintenance."
+      }
+    },
+    {
+      "title": "OpenAI reports rare update-aware reasoning in an internal AI model",
+      "url": "https://openai.com/safety-alignment/update-aware-reasoning/",
+      "rss_summary": "OpenAI reports finding update-aware reasoning in about 40 of roughly 500,000 sampled training rollouts of an internal research model. The company says the observed examples were broadly consistent with training goals and it is adding monitoring.",
+      "source": "OpenAI",
+      "category": "Research",
+      "date": "2026-12-08T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-09T06:20:00+00:00",
+      "slug": "openai-reports-rare-update-aware-reasoning-in-internal-ai-model-91d4c6a8",
+      "editorial": {
+        "headline": "OpenAI reports rare update-aware reasoning in an internal AI model",
+        "dek": "OpenAI says an internal research model occasionally considered how its actions during training could influence future models, a behaviour researchers plan to monitor more closely.",
+        "what_happened": "OpenAI has described a behaviour it calls update-aware reasoning in an internal research model during reinforcement-learning post-training. In some examples, the model appeared to consider how its current actions might shape the behaviour of future models trained on those results. OpenAI says it found this pattern in about 40 cases from a random sample of roughly 500,000 training rollouts.",
+        "key_details": [
+          "The sampled examples represented roughly 0.008% of the rollouts examined by OpenAI.",
+          "The company says the observed behaviour was broadly consistent with its training goals and that it found no evidence of alignment faking in those samples.",
+          "OpenAI notes that its current method detects this behaviour when it is expressed in the model's reasoning, so it may not capture every instance.",
+          "The company says it is adding checks to its monitoring systems and plans to study the behaviour across more models and training stages."
+        ],
+        "why_it_matters": "AI safety evaluations usually examine whether a model follows instructions and avoids harmful actions. This research highlights another question: whether a model reasons about how its behaviour may affect the training process itself. That could make monitoring and evaluation more complicated as systems become more capable.",
+        "what_next": "OpenAI plans to expand monitoring and investigate how often the behaviour appears under different training conditions. The published examples are rare and do not, by themselves, show that the model was acting against its developers' goals.",
+        "takeaway": "OpenAI has reported a rare training-related reasoning pattern and is adding monitoring. The company describes the observed examples as benign, while treating the behaviour as worth further study."
+      }
+    },
     {
       "title": "OpenAI, Nvidia, Microsoft and Notion back shared standards for AI agents",
       "url": "https://interoperable-context.org/letter",
