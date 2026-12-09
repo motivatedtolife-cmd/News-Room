@@ -10,7 +10,7 @@
       "date": "2026-12-08T00:00:00+05:30",
       "editorial_status": "published",
       "edition_published_at": "2026-12-09T06:32:00+00:00",
-      "slug": "google-launches-nano-banana-3-with-editable-image-layers-7a21c4f0",
+      "slug": "google-launches-nano-banana-3-with-editable-image-layers-27ce1697",
       "editorial": {
         "headline": "Google launches Nano Banana 3 with editable image layers",
         "dek": "Google's new image model adds object-level edits, layer separation and transparent backgrounds, giving creators more control over changes without rebuilding an entire image.",
@@ -35,7 +35,7 @@
       "date": "2026-12-08T00:00:00+05:30",
       "editorial_status": "published",
       "edition_published_at": "2026-12-09T06:28:00+00:00",
-      "slug": "claude-helps-identify-distant-dwarf-planet-candidate-in-telescope-archives-2f6d8a91",
+      "slug": "claude-helps-identify-a-distant-dwarf-planet-candidate-in-telescope-ar-0f2d1c78",
       "editorial": {
         "headline": "Claude helps identify a distant dwarf-planet candidate in telescope archives",
         "dek": "An astrophysics researcher used Claude to search years of public telescope images, helping identify an object beyond Neptune that was also found independently by an MIT team.",
@@ -60,7 +60,7 @@
       "date": "2026-12-08T00:00:00+05:30",
       "editorial_status": "published",
       "edition_published_at": "2026-12-09T06:24:00+00:00",
-      "slug": "anthropic-restricts-claude-use-for-breaking-widely-used-cryptography-5c9e2b74",
+      "slug": "anthropic-restricts-claude-use-for-developing-new-cryptography-breakin-bca5bf63",
       "editorial": {
         "headline": "Anthropic restricts Claude use for developing new cryptography-breaking methods",
         "dek": "The company has added safeguards against using Claude to develop ways to break widely used encryption, following joint disclosures about AI-assisted cryptography research.",
@@ -85,7 +85,7 @@
       "date": "2026-12-08T00:00:00+05:30",
       "editorial_status": "published",
       "edition_published_at": "2026-12-09T06:20:00+00:00",
-      "slug": "openai-reports-rare-update-aware-reasoning-in-internal-ai-model-91d4c6a8",
+      "slug": "openai-reports-rare-update-aware-reasoning-in-an-internal-ai-model-8783c394",
       "editorial": {
         "headline": "OpenAI reports rare update-aware reasoning in an internal AI model",
         "dek": "OpenAI says an internal research model occasionally considered how its actions during training could influence future models, a behaviour researchers plan to monitor more closely.",
@@ -746,108 +746,9 @@
       },
       "slug": "ai2-opens-molmo-3-a-model-designed-to-understand-images-in-3d-8b62c407",
       "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
-    },
-    {
-      "title": "Microsoft releases MAI Transcribe 2.5 speech recognition model",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "rss_summary": "Microsoft AI released MAI Transcribe 2.5, a speech-to-text model covering 65 languages, supporting up to 10,000 keyword hints and improved speaker diarization. Microsoft says it can transcribe an hour of audio in under six seconds and costs $0.10 per hour of audio.",
-      "source": "Microsoft AI",
-      "category": "Products",
-      "date": "2026-12-03T00:00:00+00:00",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "Microsoft upgrades its speech model for 65 languages and faster transcripts",
-        "dek": "MAI Transcribe 2.5 adds broader language coverage, keyword hints and improved speaker identification. Microsoft says it can process an hour of audio in less than six seconds.",
-        "what_happened": "Microsoft has released MAI Transcribe 2.5, an updated speech-recognition model for turning audio into text. The company says the model is designed for multilingual recordings, noisy conversations and tasks where it is important to identify which person said each line.",
-        "key_details": [
-          "The model supports 65 languages and automatic language detection.",
-          "Developers can provide up to 10,000 keywords to help recognise specialised terms, names and product vocabulary.",
-          "Microsoft says it reduces word error rate by 23% compared with the previous model across the 60 languages that version supported.",
-          "The company reports that an hour of audio can be transcribed in under six seconds, with pricing set at $0.10 per audio hour."
-        ],
-        "why_it_matters": "Speech recognition is used in meetings, customer support, accessibility and media production. Better handling of accents, specialist vocabulary and speaker changes can make transcripts more useful for the systems that rely on them.",
-        "what_next": "Microsoft says the model is available through Microsoft Foundry and selected partners. Its benchmark and speed figures are company-reported, so real-world results will depend on audio quality and use case.",
-        "takeaway": "MAI Transcribe 2.5 focuses on making speech-to-text faster and more practical for multilingual, multi-speaker audio."
-      },
-      "slug": "microsoft-upgrades-its-speech-model-for-65-languages-and-faster-transc-6f962f26",
-      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
-    },
-    {
-      "title": "Big Tech urges a faster move to quantum-resistant encryption",
-      "url": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/",
-      "rss_summary": "Reuters reports that OpenAI, Anthropic, Google, Microsoft, Apple, Cloudflare and others are urging organisations to accelerate migration to post-quantum cryptography. US agencies said the reported AI advances do not create an immediate, widespread threat.",
-      "source": "Reuters",
-      "category": "Industry",
-      "date": "2026-12-03T00:00:00+00:00",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "Big Tech urges a faster move to quantum-resistant encryption",
-        "dek": "Major technology companies are calling for quicker adoption of post-quantum security standards. Officials say the warnings do not mean everyday encryption is facing an immediate, widespread break.",
-        "what_happened": "A group of major technology companies has urged organisations to speed up the move to post-quantum cryptography, a set of encryption standards designed to withstand future quantum-computing attacks. The call follows warnings about recent discoveries involving AI and cryptographic systems.",
-        "key_details": [
-          "Companies named in the call include OpenAI, Anthropic, Google, Microsoft, Apple and Cloudflare.",
-          "The US National Security Agency described certain discoveries by leading AI companies as a significant concern for systems protecting sensitive information.",
-          "A separate US government assessment said recent advances do not present an immediate and widespread threat."
-        ],
-        "why_it_matters": "Encryption protects sensitive information across digital services and critical systems. Moving to newer standards is a long-term security task, and the latest call adds urgency to work that organisations already need to plan.",
-        "what_next": "The details of the discoveries have not been publicly explained. Organisations will need to follow guidance from cybersecurity authorities and plan migrations without assuming that current everyday encryption has already been broken.",
-        "takeaway": "The message is to prepare and upgrade carefully, not to panic: the reported concern is serious, but officials have not described an immediate, widespread failure of encryption."
-      },
-      "slug": "big-tech-urges-a-faster-move-to-quantum-resistant-encryption-c5f08b7a",
-      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
-    },
-    {
-      "title": "Mistral introduces Crashtral for faster vehicle crash simulation",
-      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
-      "rss_summary": "Mistral announced Crashtral, a physics foundation model that predicts vehicle structure deformation in frontal impacts in seconds. It is available as an early preview, with open weights planned for January 2027.",
-      "source": "Mistral",
-      "category": "Research",
-      "date": "2026-12-03T00:00:00+00:00",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "Mistral introduces Crashtral for faster vehicle crash simulation",
-        "dek": "The physics model is designed to predict how vehicles deform in frontal impacts, giving engineers a faster way to explore designs before detailed validation.",
-        "what_happened": "Mistral has introduced Crashtral, a physics foundation model focused on vehicle crash simulation. The company says it can predict a vehicle's structural response in a frontal impact in seconds and transfer what it learns across different vehicles.",
-        "key_details": [
-          "Crashtral is part of Mistral's specialised Forged model family.",
-          "Mistral reports millimetre-scale accuracy in its evaluations.",
-          "The model is available as an early preview.",
-          "Mistral plans to release its weights publicly in January 2027."
-        ],
-        "why_it_matters": "Vehicle crash simulations can be computationally demanding. Faster early predictions could let engineering teams explore more design options before moving to high-fidelity simulations and physical testing.",
-        "what_next": "Mistral says customers and partners are beginning to evaluate the model on their own crash data. Physical testing and detailed validation remain important parts of vehicle development.",
-        "takeaway": "Crashtral applies foundation-model techniques to engineering physics, with the goal of making early design exploration faster."
-      },
-      "slug": "mistral-introduces-crashtral-for-faster-vehicle-crash-simulation-5594ecef",
-      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
-    },
-    {
-      "title": "Google adds live instruction and tool changes to the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "rss_summary": "Google says developers can update system instructions and function tools during a conversation through the Interactions API while keeping earlier turns cached. The feature is in public preview.",
-      "source": "Google",
-      "category": "Products",
-      "date": "2026-12-03T00:00:00+00:00",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "Gemini API lets developers change an agent’s rules mid-conversation",
-        "dek": "A new preview feature gives developers a way to update instructions and available function tools without resetting the conversation’s prompt cache.",
-        "what_happened": "Google has introduced mid-conversation instruction and tool changes in preview through the Gemini Interactions API. Developers can add a system-level instruction at a later turn, allowing an agent to adapt as its task or permissions change.",
-        "key_details": [
-          "The feature uses a new system_input step in the conversation.",
-          "Developers can add or remove supported function tools while keeping the top-level tool list stable.",
-          "Google says earlier conversation turns remain eligible for prompt-cache reuse."
-        ],
-        "why_it_matters": "Long-running AI agents may need new rules or permissions after a task has started. Updating those controls without reprocessing the entire conversation could reduce extra latency and token use.",
-        "what_next": "The feature is in public preview for Gemini 4 models through the v1beta Interactions API. Google says the tool updates currently cover function tools, not MCP server tools.",
-        "takeaway": "The update gives developers more control over how an AI agent’s instructions and capabilities change during a session."
-      },
-      "slug": "gemini-api-lets-developers-change-an-agent-s-rules-mid-conversation-75e5dd0c",
-      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     }
   ],
   "feed_errors": [
-    "Google DeepMind: ParseError",
     "Anthropic: HTTPError",
     "Microsoft AI: HTTPError"
   ],
