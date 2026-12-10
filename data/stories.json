@@ -1,6 +1,106 @@
 {
-  "generated_at": "2026-12-09T06:32:00+00:00",
+  "generated_at": "2026-12-10T06:10:00+00:00",
   "stories": [
+    {
+      "title": "Google expands Gemini agent for businesses with specialised AI minis",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+      "rss_summary": "Google Cloud says its Gemini agent is expanding globally to organisations of all sizes, with Workspace integration, specialised coworker agents called minis, expanded model choice and governance features.",
+      "source": "Google Cloud",
+      "category": "Products",
+      "date": "2026-12-09T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-10T06:10:00+00:00",
+      "slug": "google-expands-gemini-agent-for-businesses-with-specialised-ai-minis-6d3a1c9e",
+      "editorial": {
+        "headline": "Google expands Gemini agent for businesses with specialised AI minis",
+        "dek": "Google is taking its workplace AI agent to more organisations and adding smaller task-focused agents that can coordinate repeatable work across teams.",
+        "what_happened": "Google Cloud announced a global expansion of the Gemini agent for businesses. The agent is designed to handle multi-step work across research, analysis, code and media using company context and connected workplace tools. Google is also introducing specialised coworker agents called minis for repeatable tasks such as onboarding, pipeline reporting and launch readiness.",
+        "key_details": [
+          "Google says the rollout is expanding to organisations of all sizes, from small businesses to large enterprises.",
+          "The Gemini agent is available through Google Workspace and can connect to business data across supported platforms.",
+          "Minis are specialised agents for recurring team workflows and are being introduced in preview.",
+          "Google says businesses will have expanded model choice, built-in governance and self-serve onboarding; some integrations and capabilities remain in preview."
+        ],
+        "why_it_matters": "Workplace AI is moving from answering prompts inside individual apps toward coordinating work across several systems. If these agents can use company data safely and complete repeatable tasks reliably, they could change how teams handle routine operations.",
+        "what_next": "The key questions are how well the agents perform on real company workflows, what controls administrators receive and how pricing scales as usage grows. Several capabilities are still in preview, so availability will vary.",
+        "takeaway": "Google is positioning Gemini as a workplace agent platform, not just a chat assistant. The new minis aim to delegate recurring team tasks, with enterprise governance and rollout details still important."
+      }
+    },
+    {
+      "title": "Anthropic launches Claude Explore beta for sharing and reusing AI-made tools",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "rss_summary": "Anthropic introduced Explore, a beta page where users can discover shared Claude artifacts such as dashboards and calculators, use them or create private versions. Team and Enterprise organisations get internal Explore pages; a public page is also available with regional limits.",
+      "source": "Anthropic",
+      "category": "Products",
+      "date": "2026-12-09T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-10T06:10:00+00:00",
+      "slug": "anthropic-launches-claude-explore-beta-for-sharing-ai-made-tools-2b4e8f61",
+      "editorial": {
+        "headline": "Anthropic launches Claude Explore beta for sharing and reusing AI-made tools",
+        "dek": "A new discovery page lets people find dashboards, calculators and other Claude artifacts, then adapt a copy instead of building from scratch.",
+        "what_happened": "Anthropic has introduced Explore, a beta page for discovering artifacts created with Claude. Artifacts can include interactive tools such as dashboards, calculators and task trackers. Users can open a shared creation or choose to make their own copy and customise it with Claude.",
+        "key_details": [
+          "Team and Enterprise organisations can use an internal Explore page to discover artifacts shared by coworkers.",
+          "Anthropic also provides a public Explore page that people can browse without signing in.",
+          "Organisations can make an artifact discoverable by sharing it with the company and enabling the Show on Explore setting.",
+          "Explore is in beta on web and desktop. Enterprise administrators may need to enable it, and the public page is unavailable in the EU and UK."
+        ],
+        "why_it_matters": "AI-generated tools become more useful when they can be shared and improved instead of remaining isolated in one person's chat. Explore gives teams a simple way to reuse small internal apps and reduce duplicated work.",
+        "what_next": "The value of Explore will depend on how easy it is to find trustworthy, maintained artifacts and how organisations manage access to the data those tools use. Its beta status and plan restrictions also limit who can use the team features.",
+        "takeaway": "Claude Explore turns AI-made artifacts into reusable team resources. It is a sharing and discovery layer, not a universal app store open to every account."
+      }
+    },
+    {
+      "title": "TensorFlow 2.22 adds Python 3.14 and updated GPU support",
+      "url": "https://developers.googleblog.com/en/whats-new-in-tensorflow-222/",
+      "rss_summary": "Google Developers announced TensorFlow 2.22 with Python 3.14 support, NVIDIA tensorflow-cuda13 packages, and updated cuDNN and Intel oneDNN dependencies. The project says future work will focus on critical fixes and dependency updates.",
+      "source": "Google Developers",
+      "category": "Research",
+      "date": "2026-12-09T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-10T06:10:00+00:00",
+      "slug": "tensorflow-2-22-adds-python-3-14-and-updated-gpu-support-8f72c4a1",
+      "editorial": {
+        "headline": "TensorFlow 2.22 adds Python 3.14 and updated GPU support",
+        "dek": "The latest TensorFlow release updates compatibility and core dependencies, while the project signals a stronger focus on maintenance rather than major new generative AI features.",
+        "what_happened": "Google Developers has announced TensorFlow 2.22. The release adds support for Python 3.14, NVIDIA tensorflow-cuda13 packages and updated dependencies including cuDNN 9.10 and 9.12 and Intel oneDNN 3.14.1. The project also outlined a maintenance-focused direction for future releases.",
+        "key_details": [
+          "TensorFlow 2.22 adds support for Python 3.14.",
+          "The release includes NVIDIA tensorflow-cuda13 packages and updates to cuDNN and Intel oneDNN.",
+          "Google says future TensorFlow work will concentrate on critical bugs, security fixes, dependency updates and relevant community contributions.",
+          "The announcement encourages developers exploring new generative AI work to also consider Keras 3, JAX and TorchTPU, and recommends moving from TensorFlow Lite to LiteRT for newer on-device workloads."
+        ],
+        "why_it_matters": "Framework compatibility affects how easily developers can maintain training and inference environments. New Python and GPU-library support can reduce friction for teams upgrading their toolchains, while the maintenance emphasis helps clarify TensorFlow's role in the wider ML ecosystem.",
+        "what_next": "Developers should check the official release notes and test compatibility with their hardware, CUDA stack and existing projects before upgrading. The project's guidance also suggests evaluating other frameworks for new generative AI workloads.",
+        "takeaway": "TensorFlow 2.22 is mainly a compatibility and maintenance release. Its practical value is updated Python and GPU support, not a claim of a new breakthrough model."
+      }
+    },
+    {
+      "title": "IBM and AWS form group to scale enterprise AI agents and prepare for quantum risks",
+      "url": "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks",
+      "rss_summary": "IBM and AWS announced a joint transformation group to help enterprises deploy governed AI agents, modernise core systems and prepare sensitive data for post-quantum cryptography.",
+      "source": "IBM Newsroom",
+      "category": "Industry",
+      "date": "2026-12-09T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-10T06:10:00+00:00",
+      "slug": "ibm-and-aws-form-group-to-scale-enterprise-ai-agents-and-prepare-for-quantum-risks-c7a50d32",
+      "editorial": {
+        "headline": "IBM and AWS form group to scale enterprise AI agents and prepare for quantum risks",
+        "dek": "The collaboration combines certified AI agents, business-system modernisation and post-quantum security services for companies moving AI into critical operations.",
+        "what_happened": "IBM and Amazon Web Services have announced the IBM AWS Transformation Group, a joint effort to help enterprises introduce agentic AI into core business processes. The programme combines IBM Consulting expertise with AWS infrastructure and services, and also includes support for preparing systems for post-quantum cryptography.",
+        "key_details": [
+          "IBM Consulting plans to build and certify industry-focused AI agents using AWS and IBM technologies, with agents expected to be available through AWS Marketplace.",
+          "The group will help modernise core business applications and connect enterprise data to AI systems with appropriate controls.",
+          "Initial focus areas include regulated sectors such as government, healthcare, energy and industrial operations.",
+          "IBM Quantum Safe Transformation Services on AWS will help organisations identify vulnerable cryptography and plan migration to post-quantum protections."
+        ],
+        "why_it_matters": "Companies cannot safely deploy useful agents if those systems cannot access the right business data or if their actions cannot be controlled and audited. The partnership highlights that enterprise AI adoption depends on security, permissions, infrastructure and modernised data systems as much as model capability.",
+        "what_next": "The announcement describes a services and delivery programme rather than a single new AI model. Its impact will depend on customer deployments, measurable results and how effectively the security and governance controls work in practice.",
+        "takeaway": "IBM and AWS are targeting the infrastructure around enterprise AI agents: trusted data access, governed actions and longer-term cryptographic protection."
+      }
+    },
     {
       "title": "Google launches Nano Banana 3 with editable image layers",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
