@@ -10,7 +10,7 @@
       "date": "2026-12-09T00:00:00+05:30",
       "editorial_status": "published",
       "edition_published_at": "2026-12-10T06:10:00+00:00",
-      "slug": "google-expands-gemini-agent-for-businesses-with-specialised-ai-minis-6d3a1c9e",
+      "slug": "google-expands-gemini-agent-for-businesses-with-specialised-ai-minis-60c509f7",
       "editorial": {
         "headline": "Google expands Gemini agent for businesses with specialised AI minis",
         "dek": "Google is taking its workplace AI agent to more organisations and adding smaller task-focused agents that can coordinate repeatable work across teams.",
@@ -35,7 +35,7 @@
       "date": "2026-12-09T00:00:00+05:30",
       "editorial_status": "published",
       "edition_published_at": "2026-12-10T06:10:00+00:00",
-      "slug": "anthropic-launches-claude-explore-beta-for-sharing-ai-made-tools-2b4e8f61",
+      "slug": "anthropic-launches-claude-explore-beta-for-sharing-and-reusing-ai-made-2973dea7",
       "editorial": {
         "headline": "Anthropic launches Claude Explore beta for sharing and reusing AI-made tools",
         "dek": "A new discovery page lets people find dashboards, calculators and other Claude artifacts, then adapt a copy instead of building from scratch.",
@@ -60,7 +60,7 @@
       "date": "2026-12-09T00:00:00+05:30",
       "editorial_status": "published",
       "edition_published_at": "2026-12-10T06:10:00+00:00",
-      "slug": "tensorflow-2-22-adds-python-3-14-and-updated-gpu-support-8f72c4a1",
+      "slug": "tensorflow-2-22-adds-python-3-14-and-updated-gpu-support-eaf607e5",
       "editorial": {
         "headline": "TensorFlow 2.22 adds Python 3.14 and updated GPU support",
         "dek": "The latest TensorFlow release updates compatibility and core dependencies, while the project signals a stronger focus on maintenance rather than major new generative AI features.",
@@ -85,7 +85,7 @@
       "date": "2026-12-09T00:00:00+05:30",
       "editorial_status": "published",
       "edition_published_at": "2026-12-10T06:10:00+00:00",
-      "slug": "ibm-and-aws-form-group-to-scale-enterprise-ai-agents-and-prepare-for-quantum-risks-c7a50d32",
+      "slug": "ibm-and-aws-form-group-to-scale-enterprise-ai-agents-and-prepare-for-q-88f5bc0a",
       "editorial": {
         "headline": "IBM and AWS form group to scale enterprise AI agents and prepare for quantum risks",
         "dek": "The collaboration combines certified AI agents, business-system modernisation and post-quantum security services for companies moving AI into critical operations.",
@@ -748,107 +748,10 @@
       },
       "slug": "the-key-question-for-ai-agents-when-should-a-person-step-in-75746718",
       "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
-    },
-    {
-      "title": "How we measure alignment",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "rss_summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "source": "OpenAI",
-      "category": "Products",
-      "date": "2026-12-03T12:00:00+00:00",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "OpenAI outlines three ways it evaluates AI alignment",
-        "dek": "OpenAI describes a measurement approach that combines fixed evaluations, monitoring during development and deployment, and adversarial audits.",
-        "what_happened": "OpenAI has outlined how it measures alignment in its AI systems. The approach uses several methods rather than relying on a single test.",
-        "key_details": [
-          "The process includes static evaluations, often called evals.",
-          "It includes monitoring during training and after deployment.",
-          "It also uses adversarial auditing to probe potential weaknesses."
-        ],
-        "why_it_matters": "AI behaviour can vary across tests and real-world use. Combining different evaluation methods can reveal different kinds of problems, while the company acknowledges that each approach has limitations.",
-        "what_next": "The announcement says the methods have different strengths and shortcomings. The supplied summary does not provide specific evaluation results or performance figures.",
-        "takeaway": "Alignment measurement relies on multiple checks because no single evaluation method tells the whole story."
-      },
-      "slug": "openai-outlines-three-ways-it-evaluates-ai-alignment-945434b7",
-      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
-    },
-    {
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "rss_summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "source": "OpenAI",
-      "category": "Products",
-      "date": "2026-12-03T08:00:00+00:00",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "A law firm explores using AI to make its past work easier to access",
-        "dek": "Pillsbury’s Chief AI Officer says AI could help lawyers find and use the firm’s previous work, while leaving legal judgement with human professionals.",
-        "what_happened": "Pillsbury is exploring how AI can help its lawyers draw on the firm’s collective legal knowledge. The firm’s Chief AI Officer, Oz Benamram, describes a model in which AI supports access to prior work without taking over legal judgement.",
-        "key_details": [
-          "The initiative concerns the firm’s existing legal knowledge and prior work.",
-          "AI is being considered as a way to help lawyers draw on that material.",
-          "The stated approach keeps legal judgement in the hands of lawyers."
-        ],
-        "why_it_matters": "Professional services firms hold substantial knowledge in past matters and documents. Making that knowledge easier to find could support legal work, but the source summary emphasises that professional judgement remains human-led.",
-        "what_next": "The supplied announcement summary does not detail the tools, rollout schedule or measured impact of the initiative.",
-        "takeaway": "In this example, AI is positioned as a knowledge assistant for lawyers, not a replacement for legal judgement."
-      },
-      "slug": "a-law-firm-explores-using-ai-to-make-its-past-work-easier-to-access-3e66faa0",
-      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
-    },
-    {
-      "title": "OpenAI Foundation launches $100 million Frontier for All initiative",
-      "url": "https://openaifoundation.org/news/introducing-frontier-for-all",
-      "rss_summary": "The OpenAI Foundation committed $100 million to support mission-driven organisations with AI talent, technical grants and hands-on deployment expertise.",
-      "source": "OpenAI Foundation",
-      "category": "Industry",
-      "date": "2026-12-03T00:00:00+05:30",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "OpenAI Foundation commits $100 million to help nonprofits build with AI",
-        "dek": "Frontier for All will combine funding, embedded engineering talent and technical support for mission-driven organisations around the world.",
-        "what_happened": "The OpenAI Foundation has launched Frontier for All, a programme backed by a $100 million commitment. It is designed to help nonprofits and other mission-driven organisations build the skills and technical capacity needed to use AI in their work.",
-        "key_details": [
-          "The programme combines two-year paid AI engineering fellowships, technical enablement grants and hands-on expert support.",
-          "The Foundation says it expects to support hundreds of organisations globally.",
-          "The first fellowship cohort is being developed with 30 invited organisations.",
-          "The Foundation says participating organisations can choose the AI tools that best fit their needs."
-        ],
-        "why_it_matters": "Many nonprofits may have useful AI ideas but lack the engineering staff, funding or implementation support to turn them into reliable services. The programme is intended to address those practical barriers, not just provide access to software.",
-        "what_next": "Applications have opened for the first paid fellowship cohort. The Foundation says it plans to expand the programme to additional mission-driven organisations over time.",
-        "takeaway": "The initiative focuses on the people, funding and technical work needed to put AI into practice across public-interest organisations."
-      },
-      "slug": "openai-foundation-commits-100-million-to-help-nonprofits-build-with-ai-094dbb10",
-      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
-    },
-    {
-      "title": "Ai2 releases Molmo 3 with stronger 3D visual understanding",
-      "url": "https://allenai.org/blog/molmo3",
-      "rss_summary": "Ai2 released Molmo 3, an open vision-language family with 4B and 8B models, training data and code. It combines spatial reasoning, 3D grounding, depth estimation, surface orientation and segmentation with general image and video understanding.",
-      "source": "Ai2",
-      "category": "Research",
-      "date": "2026-12-03T00:00:00+00:00",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "Ai2 opens Molmo 3, a model designed to understand images in 3D",
-        "dek": "The new vision-language models can estimate depth, locate objects across camera views and identify shapes in images. Ai2 is releasing the weights, training data and code for researchers and developers.",
-        "what_happened": "The Allen Institute for AI has released Molmo 3, a family of open vision-language models built to understand spatial details in images and video. Alongside general visual understanding, the models are designed to estimate distances, recognise surface orientation and connect the same object across different camera views.",
-        "key_details": [
-          "Molmo 3 is available in 4-billion and 8-billion parameter versions.",
-          "Ai2 says the models can return points, segmentation masks and 3D bounding boxes to identify objects and regions.",
-          "The release includes model weights, training data and code.",
-          "The work is aimed at areas such as robotics, augmented reality and 3D reconstruction."
-        ],
-        "why_it_matters": "Many visual AI systems can describe what appears in an image but struggle to reason about where objects are and how they relate in space. More precise spatial understanding could support systems that need to interact with the physical world.",
-        "what_next": "Researchers can inspect and adapt the released models and datasets. Ai2 says it wants to improve the pointing and segmentation methods and explore how to combine these abilities with stronger reasoning.",
-        "takeaway": "Molmo 3 is an open research release focused on helping AI move from describing images to understanding their spatial structure."
-      },
-      "slug": "ai2-opens-molmo-3-a-model-designed-to-understand-images-in-3d-8b62c407",
-      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     }
   ],
   "feed_errors": [
+    "Google DeepMind: ParseError",
     "Anthropic: HTTPError",
     "Microsoft AI: HTTPError"
   ],
