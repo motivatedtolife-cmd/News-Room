@@ -1,6 +1,80 @@
 {
-  "generated_at": "2026-12-10T06:10:00+00:00",
+  "generated_at": "2026-12-11T04:45:00+00:00",
   "stories": [
+    {
+      "title": "Google's Gemini-powered intelligent eyewear goes on sale",
+      "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
+      "source": "Google",
+      "category": "Products",
+      "date": "2026-12-10T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-11T04:45:00+00:00",
+      "slug": "google-gemini-intelligent-eyewear-goes-on-sale-11-december-2026-3f8c21a6",
+      "editorial": {
+        "headline": "Google's Gemini-powered intelligent eyewear goes on sale",
+        "dek": "Google's new smart glasses are now available through selected retail partners, bringing hands-free Gemini assistance into everyday settings.",
+        "what_happened": "Google says its intelligent eyewear, developed with Samsung and fashion partners Gentle Monster and Warby Parker, went on sale on December 10. The glasses pair with a compatible phone and let users interact with Gemini hands-free, including asking questions about what the camera sees and receiving spoken assistance.",
+        "key_details": [
+          "The first retail launch is through Gentle Monster and Warby Parker online and in selected stores.",
+          "Gemini can provide hands-free answers and use the glasses' camera to understand what the wearer is looking at.",
+          "Google describes additional integrations for services such as Audible, Uber and Calm when paired with compatible Pixel or Galaxy phones.",
+          "At launch, Google says use is limited to supported Google accounts in the United States and South Korea, with a compatible adult account and phone required.",
+          "Google highlights privacy controls and says more features are planned for next year."
+        ],
+        "why_it_matters": "AI assistants are moving beyond phones and computers into wearable devices. Glasses offer a more immediate, hands-free interface, but their usefulness will depend on battery life, comfort, reliable responses and clear privacy controls for people nearby.",
+        "what_next": "Watch for wider geographic availability, more supported phone models and the real-world performance of camera-based assistance. Google's current launch restrictions mean this is not yet a broadly available product in markets such as India.",
+        "takeaway": "Gemini eyewear is a meaningful step toward ambient AI, but the first release is geographically limited and still depends on a compatible phone."
+      }
+    },
+    {
+      "title": "Perplexity brings multiplayer collaboration to AI Teammates",
+      "url": "https://www.perplexity.ai/",
+      "source": "Perplexity",
+      "category": "Products",
+      "date": "2026-12-10T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-11T04:45:00+00:00",
+      "slug": "perplexity-brings-multiplayer-collaboration-to-ai-teammates-11-december-2026-6b19d0c4",
+      "editorial": {
+        "headline": "Perplexity brings multiplayer collaboration to AI Teammates",
+        "dek": "Several AI teammates can now work inside one shared project, splitting tasks and editing the same deliverables alongside human coworkers.",
+        "what_happened": "Perplexity has introduced a multiplayer mode for Teammates. Instead of assigning a task to one AI teammate, users can add several agents to the same Project, give them different instructions and let them coordinate work while sharing context and files.",
+        "key_details": [
+          "Multiple Teammates can work in the same chat and hand tasks to one another.",
+          "Each teammate can have its own instructions and tools, allowing work to be divided by role.",
+          "Human coworkers invited to a Project and the AI teammates can work from and edit shared files and artifacts.",
+          "Perplexity says the feature is available on the web for Max subscribers and Enterprise teams with Teammates enabled.",
+          "Enterprise administrators control whether the Teammates feature is enabled for their organisation."
+        ],
+        "why_it_matters": "AI collaboration is evolving from one assistant responding to one person into teams of specialised agents working on a shared assignment. Shared context and deliverables could make complex research and document workflows more coordinated, though oversight remains important.",
+        "what_next": "The practical test is whether multiple agents can coordinate without duplicating work, introducing conflicting edits or making errors harder to trace. Access is currently limited to selected paid plans and Enterprise deployments.",
+        "takeaway": "Perplexity is turning AI Teammates into a collaborative workspace. The feature is promising for team workflows, but it is not a general free-tier release."
+      }
+    },
+    {
+      "title": "Meta expands its Muse AI agent into Messenger and Facebook chats",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "source": "TechCrunch",
+      "category": "Industry",
+      "date": "2026-12-10T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-11T04:45:00+00:00",
+      "slug": "meta-expands-muse-ai-agent-into-messenger-and-facebook-chats-11-december-2026-9c42a7e1",
+      "editorial": {
+        "headline": "Meta expands its Muse AI agent into Messenger and Facebook chats",
+        "dek": "Meta is bringing its personal AI agent into familiar messaging surfaces, making task-oriented assistance available without a separate standalone app.",
+        "what_happened": "Meta has expanded Muse, its personal AI agent, into Messenger chats and Facebook. The move follows its earlier arrival in Instagram direct messages and WhatsApp, extending access through apps people already use to communicate.",
+        "key_details": [
+          "Muse can be reached inside Messenger and Facebook rather than requiring users to open a separate assistant app.",
+          "The expansion follows Muse's earlier availability across Instagram messaging and WhatsApp.",
+          "Meta positions Muse as an agent designed to help with tasks, not only answer questions.",
+          "The feature's availability and supported actions may vary by market and account as the rollout progresses."
+        ],
+        "why_it_matters": "Putting an AI agent inside messaging apps lowers the friction of trying task-based assistants. It also increases the importance of clear permissions, confirmation for sensitive actions and transparency about what the agent can access or do.",
+        "what_next": "The main questions are how widely the rollout reaches users, which actions are supported in each app and how Meta communicates privacy, permissions and confirmation steps.",
+        "takeaway": "Meta is distributing its AI agent through its messaging network. Wider reach could help adoption, but users will need clear control over the agent's access and actions."
+      }
+    },
     {
       "title": "Google expands Gemini agent for businesses with specialised AI minis",
       "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
