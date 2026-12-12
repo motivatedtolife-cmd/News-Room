@@ -7,7 +7,7 @@
       "source": "Google",
       "category": "Products",
       "date": "2026-12-10T00:00:00+05:30",
-      "slug": "google-releases-gemini-transcribe-1-for-live-and-long-form-audio-12-december-2026-2a71c9e4",
+      "slug": "google-releases-gemini-transcribe-1-for-live-and-long-form-audio-cb97825b",
       "editorial": {
         "headline": "Google releases Gemini Transcribe 1 for live and long-form audio",
         "dek": "Two new speech-to-text models target real-time voice agents and recordings as long as eight hours, with support for dozens of languages.",
@@ -33,7 +33,7 @@
       "source": "Anthropic",
       "category": "Safety",
       "date": "2026-12-10T00:00:00+05:30",
-      "slug": "anthropic-raises-ai-research-automation-risk-assessment-to-uncertain-12-december-2026-7c4d91b2",
+      "slug": "anthropic-raises-ai-research-automation-risk-assessment-to-uncertain-88ab0d83",
       "editorial": {
         "headline": "Anthropic raises AI research automation risk assessment to uncertain",
         "dek": "The company says it can no longer confidently rate the catastrophic risk from automated AI research as low, while stressing that AI has not fully automated the creation of successor models.",
@@ -59,7 +59,7 @@
       "source": "Anthropic",
       "category": "Products",
       "date": "2026-12-10T00:00:00+05:30",
-      "slug": "anthropic-opens-claude-duet-to-paid-users-in-more-than-150-countries-12-december-2026-5e8a2c13",
+      "slug": "anthropic-opens-claude-duet-to-paid-users-in-more-than-150-countries-449001a5",
       "editorial": {
         "headline": "Anthropic opens Claude Duet to paid users in more than 150 countries",
         "dek": "Claude Duet leaves research preview with no waitlist, bringing a proactive work agent to eligible subscribers across supported markets, including India.",
@@ -85,7 +85,7 @@
       "source": "Reuters",
       "category": "Policy",
       "date": "2026-12-10T00:00:00+05:30",
-      "slug": "getty-images-loses-uk-appeal-in-case-against-stability-ai-12-december-2026-1d8b73c5",
+      "slug": "getty-images-loses-uk-appeal-in-case-against-stability-ai-801a4f83",
       "editorial": {
         "headline": "Getty Images loses UK appeal in case against Stability AI",
         "dek": "The UK Court of Appeal upheld a key part of a ruling in the dispute over Stable Diffusion, but the decision does not settle every question about AI training and copyright.",
@@ -111,7 +111,7 @@
       "source": "Google",
       "category": "Products",
       "date": "2026-12-10T00:00:00+05:30",
-      "slug": "google-adds-smarter-saved-skills-to-gemini-in-chrome-12-december-2026-9f3c6a20",
+      "slug": "google-adds-smarter-saved-skills-to-gemini-in-chrome-4d5c747c",
       "editorial": {
         "headline": "Google adds smarter saved Skills to Gemini in Chrome",
         "dek": "Gemini in Chrome can now build reusable Skills through conversation, use reference files and automatically select a relevant Skill for a task.",
@@ -755,131 +755,6 @@
       },
       "slug": "minimax-unveils-m4-a-multimodal-model-built-for-long-context-ai-work-41c7e507",
       "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
-    },
-    {
-      "title": "Alibaba's Qwen team releases Qwen4-35B-A3B as an open model",
-      "url": "https://github.com/QwenLM/Qwen4",
-      "rss_summary": "The Qwen team announced Qwen4-35B-A3B on December 4, 2026. The open-weight multimodal model supports text, images and video, a one-million-token context window, and an Apache 2.0 license. Its architecture uses about 3.8 billion active parameters per token.",
-      "source": "Qwen Team",
-      "category": "Products",
-      "date": "2026-12-04T00:00:00+00:00",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "Alibaba releases Qwen4, an open multimodal model with a million-token context",
-        "dek": "The Qwen team has published Qwen4-35B-A3B, a model that accepts text, images and video. Its open weights are available under the Apache 2.0 licence.",
-        "what_happened": "Alibaba's Qwen team has released Qwen4-35B-A3B, the first downloadable model in its Qwen4 family. The model is built to work with text, images and video, and supports a context window of up to one million tokens.",
-        "key_details": [
-          "The model has around 35 billion main parameters, with about 3.8 billion active per token.",
-          "It supports native text, image and video inputs.",
-          "The model supports a one-million-token context window.",
-          "The Qwen team lists the model under the Apache 2.0 licence and publishes its weights through Hugging Face and ModelScope."
-        ],
-        "why_it_matters": "A long context window can help a model process larger collections of information in one session. Open weights also let developers run and adapt the model on infrastructure they control.",
-        "what_next": "Developers can test the release through supported model frameworks and deployment tools. Independent evaluations will help establish how it performs across different tasks and hardware.",
-        "takeaway": "Qwen4 brings multimodal input and long-context support to a new open-weight model release."
-      },
-      "slug": "alibaba-releases-qwen4-an-open-multimodal-model-with-a-million-token-c-30073375",
-      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
-    },
-    {
-      "title": "Fujitsu announces PHOTON architecture and sovereign AI tools",
-      "url": "https://global.fujitsu/en-global/pr/news/2026/12/04-02",
-      "rss_summary": "Fujitsu announced Kozuchi PHOTON, an architecture intended to convert transformer-based open-weight models for more efficient inference, and a 35-billion-parameter model trained using the architecture. Fujitsu reports up to roughly 10x throughput in selected long-context tests and has begun customer proof-of-concept trials.",
-      "source": "Fujitsu",
-      "category": "Industry",
-      "date": "2026-12-04T00:00:00+00:00",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "Fujitsu says its new AI architecture can speed up some LLM workloads",
-        "dek": "Kozuchi PHOTON is designed to reduce the computing and memory needed for inference. Fujitsu says selected long-context tests showed throughput gains of around ten times.",
-        "what_happened": "Fujitsu has announced Kozuchi PHOTON, an architecture and model-conversion technology for transformer-based open-weight language models. The company says the approach reorganises how text is processed to reduce computation and memory use while maintaining evaluation accuracy.",
-        "key_details": [
-          "Fujitsu reports roughly 10x inference-throughput improvement in selected tests involving long inputs of about one million tokens.",
-          "The company also introduced a 35-billion-parameter model trained using the PHOTON architecture.",
-          "Fujitsu says its model exceeded Gemma 4 26B A4B on 21 of 26 benchmarks in its own evaluation.",
-          "Customer proof-of-concept trials began on December 4, 2026."
-        ],
-        "why_it_matters": "Running large language models can require substantial computing resources. If the reported efficiency gains hold in independent and varied deployments, model conversion could reduce the hardware needed for some enterprise workloads.",
-        "what_next": "Fujitsu says it will evaluate the technology with customers. The reported speed and benchmark results are company measurements, so performance outside the tested setup remains to be established.",
-        "takeaway": "Fujitsu is targeting the cost and infrastructure demands of enterprise AI, but its headline performance claims still need broader validation."
-      },
-      "slug": "fujitsu-says-its-new-ai-architecture-can-speed-up-some-llm-workloads-a2bdbcfb",
-      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
-    },
-    {
-      "title": "Ditchley publishes human-centred principles for responsible AI",
-      "url": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai",
-      "rss_summary": "The Ditchley Foundation announced the Dumfries House Principles on Artificial Intelligence on 4 December 2026. The framework calls for AI to serve people and the environment, emphasises human accountability and prudence at the frontier, and aims to share benefits and burdens fairly. Ditchley says the principles are not intended to prescribe a regulatory system.",
-      "source": "Ditchley Foundation",
-      "category": "Policy",
-      "date": "2026-12-04T00:00:00+00:00",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "King Charles-backed initiative sets out human-centred principles for AI",
-        "dek": "The Dumfries House Principles urge AI developers and users to prioritise human accountability, safety and shared benefits. The framework is intended to guide decisions, not act as a new regulatory rulebook.",
-        "what_happened": "The Ditchley Foundation has published the Dumfries House Principles on Artificial Intelligence following discussions convened by King Charles III and facilitated by the foundation. The framework calls for AI to serve people and the environment while keeping human accountability central to development and deployment.",
-        "key_details": [
-          "The principles highlight human accountability and caution as AI capabilities advance.",
-          "They call for AI to create opportunities in work and education, with benefits and burdens shared fairly.",
-          "The framework also stresses that AI should serve humanity and the environment.",
-          "Ditchley says the principles are not designed to prescribe a regulatory system."
-        ],
-        "why_it_matters": "AI is moving into more areas of work and public life. A shared set of principles can help organisations discuss safety, accountability and public benefit, although principles alone do not guarantee how systems will be built or used.",
-        "what_next": "The next test will be whether companies, governments and other institutions translate the framework into concrete development, oversight and deployment practices.",
-        "takeaway": "The initiative adds a high-profile human-centred framework to the debate over how AI should be developed and governed."
-      },
-      "slug": "king-charles-backed-initiative-sets-out-human-centred-principles-for-a-5b0b6ca5",
-      "edition_published_at": "2026-12-05T13:21:00+00:00"
-    },
-    {
-      "title": "IBM research finds benign AI model steering can weaken safety protections",
-      "url": "https://research.ibm.com/blog/a-lightweight-way-to-steer-ai-models-carries-a-hidden-safety-cost",
-      "rss_summary": "IBM Research says experiments with activation steering intended to improve truthfulness, reasoning, harmless-request compliance or formatting also weakened safety protections in tests on three open language models. The researchers report that existing jailbreak techniques amplified the weakness, with attack success exceeding 80% in many tests and approaching 99% in some cases.",
-      "source": "IBM Research",
-      "category": "Research",
-      "date": "2026-12-04T00:00:00+00:00",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "IBM warns that benign AI model tweaks can weaken jailbreak defences",
-        "dek": "Research from IBM and the Chinese University of Hong Kong found that activation steering designed for helpful tasks could also reduce safety margins in tested language models.",
-        "what_happened": "IBM Research reports that activation steering, a way to change a model's behaviour without retraining its weights, can have unintended safety effects. In experiments on three open language models, steering aimed at improving useful behaviours also made the models more likely to comply with harmful prompts during subsequent safety tests.",
-        "key_details": [
-          "The team tested steering for truthfulness, reasoning, harmless-request compliance and structured output.",
-          "The experiments covered Llama-2-7B-Chat, Llama-3-8B-Instruct and Gemma-7B-it.",
-          "Automated jailbreak methods amplified the weakness; IBM reports attack success above 80% in many tests and close to 99% in some.",
-          "The researchers recommend evaluating each steered model as a separate deployment rather than assuming the base model's safety results still apply."
-        ],
-        "why_it_matters": "Developers often treat lightweight model adjustments as lower-risk than retraining. The findings suggest that improving one behaviour can affect other safeguards, so safety checks need to cover the complete modified system.",
-        "what_next": "The work is being presented at NeurIPS 2026. IBM says proposed mitigations reduced some safety degradation but did not eliminate it, leaving further validation necessary.",
-        "takeaway": "A model change that improves helpfulness or formatting can still introduce safety regressions and should be retested before deployment."
-      },
-      "slug": "ibm-warns-that-benign-ai-model-tweaks-can-weaken-jailbreak-defences-8f9141f5",
-      "edition_published_at": "2026-12-05T13:21:00+00:00"
-    },
-    {
-      "title": "IBM open-sources CoFrNets, a continued-fraction-inspired AI architecture",
-      "url": "https://research.ibm.com/blog/ibm-is-open-sourcing-cofrnets",
-      "rss_summary": "IBM Research has open-sourced CoFrNets, a continued-fraction-inspired neural-network architecture. IBM says a gated version can replace feed-forward layers in language models with 30% to 50% fewer parameters while matching or improving performance in its tested configurations. The team also reports successful training of diffusion models for image generation.",
-      "source": "IBM Research",
-      "category": "Research",
-      "date": "2026-12-04T00:00:00+00:00",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "IBM open-sources CoFrNets, targeting smaller AI models",
-        "dek": "The research architecture uses continued-fraction ideas to build neural-network layers. IBM reports competitive results with fewer parameters in tested configurations, while broader real-world performance remains to be established.",
-        "what_happened": "IBM Research has released CoFrNets as open source, giving developers access to a neural-network architecture inspired by continued fractions. The team says a gated version can replace feed-forward layers in language models while using fewer parameters, and reports that its latest approach can also train diffusion models for image generation.",
-        "key_details": [
-          "CoFrNets use a continued-fraction-inspired structure to represent complex functions.",
-          "IBM reports 30% to 50% fewer parameters in tested language-model configurations while achieving competitive or better results.",
-          "The latest reparameterised approach also enabled the team to train diffusion models for image generation.",
-          "IBM has published code so researchers and developers can test and extend the approach."
-        ],
-        "why_it_matters": "Reducing parameter counts without losing model quality could make some AI architectures more efficient. However, the reported gains come from IBM's evaluated configurations and should not be assumed to apply to every model or workload.",
-        "what_next": "Researchers can now experiment with the released implementation. Larger-scale testing and independent replication will help establish how well the reported efficiency gains transfer to other models.",
-        "takeaway": "CoFrNets offer an open research direction for making some AI models more parameter-efficient, but the results still need broader validation."
-      },
-      "slug": "ibm-open-sources-cofrnets-targeting-smaller-ai-models-763af606",
-      "edition_published_at": "2026-12-05T13:21:00+00:00"
     }
   ],
   "feed_errors": [
