@@ -1,6 +1,136 @@
 {
-  "generated_at": "2026-12-11T04:45:00+00:00",
+  "generated_at": "2026-12-12T08:00:00+00:00",
   "stories": [
+    {
+      "title": "Google releases Gemini Transcribe 1 for live and long-form audio",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "source": "Google",
+      "category": "Products",
+      "date": "2026-12-10T00:00:00+05:30",
+      "slug": "google-releases-gemini-transcribe-1-for-live-and-long-form-audio-12-december-2026-2a71c9e4",
+      "editorial": {
+        "headline": "Google releases Gemini Transcribe 1 for live and long-form audio",
+        "dek": "Two new speech-to-text models target real-time voice agents and recordings as long as eight hours, with support for dozens of languages.",
+        "what_happened": "Google has introduced Gemini Transcribe Live 1 and Gemini Transcribe 1, two audio-to-text models designed for different transcription jobs. The Live model handles streaming speech and phone conversations, while the standard model processes longer recordings in batches.",
+        "key_details": [
+          "Gemini Transcribe Live 1 supports 88 languages and is designed for real-time streaming, including noisy phone calls.",
+          "Gemini Transcribe 1 supports 93 languages and can process recordings up to eight hours long.",
+          "The batch model can provide word-level timestamps and separate up to eight speakers on recordings under 15 minutes.",
+          "Both models support up to 1,000 custom terms to improve recognition of specialist vocabulary.",
+          "Google says the models are available through Google AI Studio and the Gemini API, with consumer features rolling out in Gemini and YouTube."
+        ],
+        "why_it_matters": "More reliable transcription can improve captions, meeting records, call-centre tools and voice agents. The ability to handle long recordings and specialist terms may reduce manual correction, although accuracy can still vary with accents, noise and language.",
+        "what_next": "Developers and businesses will test how the models perform on their own audio, especially in noisy environments and less common accents. Wider consumer availability will depend on Google's rollout.",
+        "takeaway": "Google is expanding Gemini into speech infrastructure, with separate models for live conversations and lengthy recordings. The practical gains will depend on real-world accuracy and availability."
+      },
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-12T08:00:00+00:00",
+      "rss_summary": "Two new speech-to-text models target real-time voice agents and recordings as long as eight hours, with support for dozens of languages."
+    },
+    {
+      "title": "Anthropic raises AI research automation risk assessment to uncertain",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "source": "Anthropic",
+      "category": "Safety",
+      "date": "2026-12-10T00:00:00+05:30",
+      "slug": "anthropic-raises-ai-research-automation-risk-assessment-to-uncertain-12-december-2026-7c4d91b2",
+      "editorial": {
+        "headline": "Anthropic raises AI research automation risk assessment to uncertain",
+        "dek": "The company says it can no longer confidently rate the catastrophic risk from automated AI research as low, while stressing that AI has not fully automated the creation of successor models.",
+        "what_happened": "Anthropic has updated two parts of its AI risk assessment after evaluating its latest internal models. It now describes the catastrophic risk from AI systems automating AI research and development as “uncertain”, rather than “low”. The company says its assessment of catastrophic risk from model misalignment remains “low”, although it has increased since August.",
+        "key_details": [
+          "Anthropic says its models have begun producing some improvements that are useful enough to be deployed in real products.",
+          "The company says AI research and development is not fully automated; models are not independently building their successors from scratch.",
+          "Anthropic identifies model-weight security as a major concern, warning that sophisticated attackers could target valuable AI assets.",
+          "The company says it has delayed pretraining its next frontier model until January while it strengthens security and alignment work.",
+          "Anthropic is expanding risk evaluations and using more restricted computing environments for its most capable models."
+        ],
+        "why_it_matters": "If AI systems become more capable at helping researchers improve future models, development cycles could accelerate. Anthropic's update highlights the need to assess not only what models can do today, but also how they could change the pace and security of future AI development.",
+        "what_next": "The key question is whether stronger security, evaluations and deployment controls can keep pace with model capabilities. Anthropic says it plans to publish another full risk report in the coming months.",
+        "takeaway": "Anthropic has not said AI can already build its own successors. It has said the risks around AI-assisted research are harder to assess and require stronger safeguards."
+      },
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-12T08:00:00+00:00",
+      "rss_summary": "The company says it can no longer confidently rate the catastrophic risk from automated AI research as low, while stressing that AI has not fully automated the creation of successor models."
+    },
+    {
+      "title": "Anthropic opens Claude Duet to paid users in more than 150 countries",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "source": "Anthropic",
+      "category": "Products",
+      "date": "2026-12-10T00:00:00+05:30",
+      "slug": "anthropic-opens-claude-duet-to-paid-users-in-more-than-150-countries-12-december-2026-5e8a2c13",
+      "editorial": {
+        "headline": "Anthropic opens Claude Duet to paid users in more than 150 countries",
+        "dek": "Claude Duet leaves research preview with no waitlist, bringing a proactive work agent to eligible subscribers across supported markets, including India.",
+        "what_happened": "Anthropic has moved Claude Duet out of research preview and removed its waitlist. The standalone agent can check connected tools such as email and calendars, prepare briefs and carry out work across supported services while keeping users involved in important decisions.",
+        "key_details": [
+          "Anthropic says Claude Duet is available on iOS, Android, Mac and the web in more than 150 countries.",
+          "Access is included with Pro, Max, Ultra and Team plans; Enterprise customers can request private beta access.",
+          "The agent uses a cloud computer and browser, and can work with more than 15,000 connectors and plugins listed in the Claude Marketplace.",
+          "Anthropic says Duet asks for approval before higher-risk actions such as payments and deletions.",
+          "The European Economic Area, the United Kingdom and Switzerland are excluded from the current rollout; Indian availability is reported by local technology coverage."
+        ],
+        "why_it_matters": "The launch reflects a shift from chatbots that wait for prompts to agents that monitor connected work tools and prepare tasks proactively. That makes permissions, visibility and user approval especially important.",
+        "what_next": "Users will need to assess which accounts and files they connect, how much work consumes their plan limits and which actions require approval. Anthropic says it is continuing to improve the agent's safeguards and visibility.",
+        "takeaway": "Claude Duet is now broadly available to eligible paid subscribers, but it is not a free-plan feature. Review connected accounts and permissions before letting an agent work in the background."
+      },
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-12T08:00:00+00:00",
+      "rss_summary": "Claude Duet leaves research preview with no waitlist, bringing a proactive work agent to eligible subscribers across supported markets, including India."
+    },
+    {
+      "title": "Getty Images loses UK appeal in case against Stability AI",
+      "url": "https://www.reuters.com/world/getty-images-loses-appeal-uk-lawsuit-over-ai-image-generator-2026-12-10/",
+      "source": "Reuters",
+      "category": "Policy",
+      "date": "2026-12-10T00:00:00+05:30",
+      "slug": "getty-images-loses-uk-appeal-in-case-against-stability-ai-12-december-2026-1d8b73c5",
+      "editorial": {
+        "headline": "Getty Images loses UK appeal in case against Stability AI",
+        "dek": "The UK Court of Appeal upheld a key part of a ruling in the dispute over Stable Diffusion, but the decision does not settle every question about AI training and copyright.",
+        "what_happened": "Getty Images has lost its appeal in the UK copyright case against Stability AI. The Court of Appeal upheld the rejection of Getty's argument that distributing Stable Diffusion in the UK amounted to importing an infringing copy of its photographs. Getty had earlier dropped a separate claim that generated images reproduced its copyrighted works because the model was trained outside the UK.",
+        "key_details": [
+          "The case concerned Stable Diffusion, an image generator trained in part on Getty Images material.",
+          "The appeal focused on whether the AI model itself could be treated as an infringing copy under the legal provisions Getty relied on.",
+          "The Court of Appeal dismissed Getty's challenge to the lower court's decision.",
+          "Getty said the case underlines the need for stronger transparency requirements so creators can understand how their work is used.",
+          "The ruling is specific to the claims and legal issues considered in the UK case."
+        ],
+        "why_it_matters": "The decision adds to the legal debate over how copyright law applies to AI models and the data used to train them. It may influence how similar disputes are argued, but it does not create a universal rule for every country or every form of AI training.",
+        "what_next": "Creators, AI developers and policymakers will continue to watch for cases that address training data, transparency and generated outputs under different legal systems.",
+        "takeaway": "The UK appeal is a significant result for Stability AI, but it should not be read as a blanket ruling that all AI training practices are lawful."
+      },
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-12T08:00:00+00:00",
+      "rss_summary": "The UK Court of Appeal upheld a key part of a ruling in the dispute over Stable Diffusion, but the decision does not settle every question about AI training and copyright."
+    },
+    {
+      "title": "Google adds smarter saved Skills to Gemini in Chrome",
+      "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+      "source": "Google",
+      "category": "Products",
+      "date": "2026-12-10T00:00:00+05:30",
+      "slug": "google-adds-smarter-saved-skills-to-gemini-in-chrome-12-december-2026-9f3c6a20",
+      "editorial": {
+        "headline": "Google adds smarter saved Skills to Gemini in Chrome",
+        "dek": "Gemini in Chrome can now build reusable Skills through conversation, use reference files and automatically select a relevant Skill for a task.",
+        "what_happened": "Google has announced three updates to Skills in Gemini in Chrome. Users can attach reference files to saved instructions, ask Gemini to create a Skill through a conversation and allow Chrome to automatically apply a suitable saved Skill when it matches the current task.",
+        "key_details": [
+          "Reference files can provide extra context such as a style guide, checklist or research template.",
+          "Users can describe a repeatable task in a chat and ask Gemini to turn it into a reusable Skill.",
+          "Gemini can automatically apply a saved Skill when it is relevant to the page and the user's request.",
+          "Users can turn automatic use on or off for individual Skills and still invoke them manually.",
+          "Google says the updates are rolling out on Chrome desktop in regions and languages where Gemini in Chrome is supported; confirmation is still required for sensitive actions."
+        ],
+        "why_it_matters": "Reusable instructions can reduce repetitive prompting and help people apply consistent processes while browsing. Automatic selection makes the assistant more convenient, but users should review saved instructions and keep control over when they run.",
+        "what_next": "The rollout is gradual, so availability will vary. Users should check Chrome's Skills settings and review which Skills can activate automatically.",
+        "takeaway": "Gemini in Chrome is moving toward reusable, context-aware workflows. The new controls matter because saved instructions can influence how the assistant handles future tasks."
+      },
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-12T08:00:00+00:00",
+      "rss_summary": "Gemini in Chrome can now build reusable Skills through conversation, use reference files and automatically select a relevant Skill for a task."
+    },
     {
       "title": "Google's Gemini-powered intelligent eyewear goes on sale",
       "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
