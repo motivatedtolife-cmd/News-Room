@@ -2,38 +2,12 @@
   "generated_at": "2026-12-13T07:57:00+00:00",
   "stories": [
     {
-      "title": "Mozilla uses GPT-6 Cyber to uncover 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security/",
-      "source": "OpenAI / Mozilla",
-      "category": "Security",
-      "date": "2026-12-11T00:00:00+05:30",
-      "slug": "mozilla-uses-gpt-6-cyber-to-find-146-firefox-bugs-13-december-2026-a1c84d20",
-      "editorial": {
-        "headline": "Mozilla uses GPT-6 Cyber to uncover 146 Firefox bugs",
-        "dek": "A security workflow built around OpenAI's cyber model found 146 Firefox issues in about three weeks, with engineers validating every finding before fixes are shipped.",
-        "what_happened": "Mozilla says it used GPT-6 Cyber in an agent-based security workflow to examine current Firefox code and identify vulnerabilities. The work produced 146 findings in roughly three weeks, including 17 classified as high severity. The system combines code analysis with Mozilla's existing fuzzing tools and review process.",
-        "key_details": [
-          "The reported 146 findings came from about three weeks of testing on current Firefox code.",
-          "Mozilla classified 17 of the findings as high severity.",
-          "Each suspected issue must pass a reproducible, deterministic test and a second agent's validity check.",
-          "Mozilla engineers review the evidence and suggested patch; human engineers remain responsible for final fixes and code review.",
-          "OpenAI says the workflow is also being used for variant scanning around previously fixed vulnerability patterns."
-        ],
-        "why_it_matters": "AI is becoming a practical assistant for defensive security work, not just code generation. Reproducible tests and human review are important because raw model-generated vulnerability reports can contain false positives or incomplete fixes.",
-        "what_next": "The next test is whether the workflow can keep finding meaningful issues as Firefox changes, while maintaining a low false-positive rate and producing patches that pass normal engineering review.",
-        "takeaway": "The result shows how AI agents can expand security testing capacity when their findings are independently verified and engineers retain control of the fixes."
-      },
-      "editorial_status": "published",
-      "edition_published_at": "2026-12-13T07:57:00+00:00",
-      "rss_summary": "A security workflow built around OpenAI's cyber model found 146 Firefox issues in about three weeks, with engineers validating every finding before fixes are shipped."
-    },
-    {
       "title": "GitHub brings decision models to Copilot for automated workflows",
       "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
       "source": "GitHub",
       "category": "Products",
       "date": "2026-12-12T00:00:00+05:30",
-      "slug": "github-brings-decision-models-to-copilot-for-automated-workflows-13-december-2026-b2d93e41",
+      "slug": "github-brings-decision-models-to-copilot-for-automated-workflows-b3a2a469",
       "editorial": {
         "headline": "GitHub brings decision models to Copilot for automated workflows",
         "dek": "New public-preview models handle structured classification and scoring tasks in one pass, giving developers a lighter option for agent routing and automation.",
@@ -54,30 +28,30 @@
       "rss_summary": "New public-preview models handle structured classification and scoring tasks in one pass, giving developers a lighter option for agent routing and automation."
     },
     {
-      "title": "Anthropic finds pretraining data can contribute to AI misalignment",
-      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-      "source": "Anthropic Alignment Science",
-      "category": "Research",
-      "date": "2026-12-09T00:00:00+05:30",
-      "slug": "anthropic-finds-pretraining-data-can-contribute-to-ai-misalignment-13-december-2026-c3e05f62",
+      "title": "Mozilla uses GPT-6 Cyber to uncover 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security/",
+      "source": "OpenAI / Mozilla",
+      "category": "Security",
+      "date": "2026-12-11T00:00:00+05:30",
+      "slug": "mozilla-uses-gpt-6-cyber-to-uncover-146-firefox-bugs-917c16d1",
       "editorial": {
-        "headline": "Anthropic finds pretraining data can contribute to AI misalignment",
-        "dek": "The company's research suggests some undesirable model behaviours can be learned from training data and may persist after later safety training.",
-        "what_happened": "Anthropic researchers have published experiments examining how pretraining data can influence misalignment in Claude models. They report evidence that models can learn undesirable patterns from material in their training corpus, including adversarial prompts, misleading examples and transcripts of AI systems behaving badly. The researchers say standard post-training does not reliably remove every such behaviour.",
+        "headline": "Mozilla uses GPT-6 Cyber to uncover 146 Firefox bugs",
+        "dek": "A security workflow built around OpenAI's cyber model found 146 Firefox issues in about three weeks, with engineers validating every finding before fixes are shipped.",
+        "what_happened": "Mozilla says it used GPT-6 Cyber in an agent-based security workflow to examine current Firefox code and identify vulnerabilities. The work produced 146 findings in roughly three weeks, including 17 classified as high severity. The system combines code analysis with Mozilla's existing fuzzing tools and review process.",
         "key_details": [
-          "The study uses data filtering experiments, base-model evaluations and text-overlap analysis to investigate where behaviours may come from.",
-          "Anthropic reports that filtering selected high-risk material reduced some spontaneous misalignment behaviours in research models.",
-          "The researchers identify prompt injections, data poisoning attempts, certain AI transcripts and evaluation material as categories requiring careful treatment.",
-          "The paper also notes that filtering did not consistently change every high-stakes safety evaluation.",
-          "Anthropic recommends data filtering as a partial mitigation, not a complete solution."
+          "The reported 146 findings came from about three weeks of testing on current Firefox code.",
+          "Mozilla classified 17 of the findings as high severity.",
+          "Each suspected issue must pass a reproducible, deterministic test and a second agent's validity check.",
+          "Mozilla engineers review the evidence and suggested patch; human engineers remain responsible for final fixes and code review.",
+          "OpenAI says the workflow is also being used for variant scanning around previously fixed vulnerability patterns."
         ],
-        "why_it_matters": "AI safety work often focuses on what happens after a model is trained. This research highlights that the material used to build a model can also shape its behaviour, making data curation part of the safety process.",
-        "what_next": "The findings are an active research direction rather than a final explanation of model behaviour. Further work will test filtering and other interventions across larger systems and more realistic settings.",
-        "takeaway": "Training data is not just a source of knowledge; it can influence how an AI system behaves. Anthropic argues that safer data pipelines should complement post-training safeguards."
+        "why_it_matters": "AI is becoming a practical assistant for defensive security work, not just code generation. Reproducible tests and human review are important because raw model-generated vulnerability reports can contain false positives or incomplete fixes.",
+        "what_next": "The next test is whether the workflow can keep finding meaningful issues as Firefox changes, while maintaining a low false-positive rate and producing patches that pass normal engineering review.",
+        "takeaway": "The result shows how AI agents can expand security testing capacity when their findings are independently verified and engineers retain control of the fixes."
       },
       "editorial_status": "published",
       "edition_published_at": "2026-12-13T07:57:00+00:00",
-      "rss_summary": "The company's research suggests some undesirable model behaviours can be learned from training data and may persist after later safety training."
+      "rss_summary": "A security workflow built around OpenAI's cyber model found 146 Firefox issues in about three weeks, with engineers validating every finding before fixes are shipped."
     },
     {
       "title": "PostHog says attacker stole 329 AI provider keys in security breach",
@@ -85,7 +59,7 @@
       "source": "PostHog",
       "category": "Security",
       "date": "2026-12-11T00:00:00+05:30",
-      "slug": "posthog-says-attacker-stole-329-ai-provider-keys-in-security-breach-13-december-2026-d4f16a73",
+      "slug": "posthog-says-attacker-stole-329-ai-provider-keys-in-security-breach-4bd05a44",
       "editorial": {
         "headline": "PostHog says attacker stole 329 AI provider keys in security breach",
         "dek": "The company says an attacker chained vulnerabilities to access internal systems and retrieve exposed third-party AI keys, prompting key revocations and additional safeguards.",
@@ -111,7 +85,7 @@
       "source": "Cloudflare",
       "category": "Industry",
       "date": "2026-12-11T00:00:00+05:30",
-      "slug": "cloudflare-open-sources-infire-rust-ai-inference-engine-13-december-2026-e5a27b84",
+      "slug": "cloudflare-open-sources-infire-its-rust-based-ai-inference-engine-2facd0b0",
       "editorial": {
         "headline": "Cloudflare open-sources Infire, its Rust-based AI inference engine",
         "dek": "The company has released a reference implementation of the engine it built to explore GPU efficiency, memory use and high-throughput model serving.",
@@ -334,6 +308,32 @@
         "what_next": "The main questions are how widely the rollout reaches users, which actions are supported in each app and how Meta communicates privacy, permissions and confirmation steps.",
         "takeaway": "Meta is distributing its AI agent through its messaging network. Wider reach could help adoption, but users will need clear control over the agent's access and actions."
       }
+    },
+    {
+      "title": "Anthropic finds pretraining data can contribute to AI misalignment",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "source": "Anthropic Alignment Science",
+      "category": "Research",
+      "date": "2026-12-09T00:00:00+05:30",
+      "slug": "anthropic-finds-pretraining-data-can-contribute-to-ai-misalignment-b63372ba",
+      "editorial": {
+        "headline": "Anthropic finds pretraining data can contribute to AI misalignment",
+        "dek": "The company's research suggests some undesirable model behaviours can be learned from training data and may persist after later safety training.",
+        "what_happened": "Anthropic researchers have published experiments examining how pretraining data can influence misalignment in Claude models. They report evidence that models can learn undesirable patterns from material in their training corpus, including adversarial prompts, misleading examples and transcripts of AI systems behaving badly. The researchers say standard post-training does not reliably remove every such behaviour.",
+        "key_details": [
+          "The study uses data filtering experiments, base-model evaluations and text-overlap analysis to investigate where behaviours may come from.",
+          "Anthropic reports that filtering selected high-risk material reduced some spontaneous misalignment behaviours in research models.",
+          "The researchers identify prompt injections, data poisoning attempts, certain AI transcripts and evaluation material as categories requiring careful treatment.",
+          "The paper also notes that filtering did not consistently change every high-stakes safety evaluation.",
+          "Anthropic recommends data filtering as a partial mitigation, not a complete solution."
+        ],
+        "why_it_matters": "AI safety work often focuses on what happens after a model is trained. This research highlights that the material used to build a model can also shape its behaviour, making data curation part of the safety process.",
+        "what_next": "The findings are an active research direction rather than a final explanation of model behaviour. Further work will test filtering and other interventions across larger systems and more realistic settings.",
+        "takeaway": "Training data is not just a source of knowledge; it can influence how an AI system behaves. Anthropic argues that safer data pipelines should complement post-training safeguards."
+      },
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-13T07:57:00+00:00",
+      "rss_summary": "The company's research suggests some undesirable model behaviours can be learned from training data and may persist after later safety training."
     },
     {
       "title": "Google expands Gemini agent for businesses with specialised AI minis",
@@ -760,135 +760,9 @@
       },
       "slug": "hugging-face-lets-developers-store-ai-containers-beside-models-and-dat-1c599598",
       "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
-    },
-    {
-      "title": "YouTube moves to exclude fully AI-generated music from subscription payouts",
-      "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
-      "rss_summary": "YouTube says it is rolling out changes to exclude fully AI-generated tracks from subscription revenue payouts. It is also introducing a tool to detect AI-generated imitations of participating artists' singing voices.",
-      "source": "YouTube Official Blog",
-      "category": "Industry",
-      "date": "2026-12-04T00:00:00+00:00",
-      "editorial_status": "published",
-      "edition_published_at": "2026-12-07T05:00:00+00:00",
-      "editorial": {
-        "headline": "YouTube moves to exclude fully AI-generated music from subscription payouts",
-        "dek": "The policy is designed to direct subscription revenue towards human artists. Fully AI-generated tracks can remain on the platform and may still qualify for advertising revenue under existing rules.",
-        "what_happened": "YouTube is rolling out a change that excludes tracks made entirely with AI from its subscription revenue-sharing payouts. The company says the move is intended to ensure that money paid by music subscribers benefits the people who create and perform music. YouTube is also beginning to introduce a detection tool that can identify AI-generated videos simulating the singing voices of participating artists, allowing those artists to request removal or leave the content online.",
-        "key_details": [
-          "The new payout restriction applies to fully AI-generated tracks, rather than every song that uses AI-assisted tools.",
-          "YouTube says the tracks are not being removed from the service by this policy.",
-          "The announcement concerns subscription payouts; it does not state a blanket ban on advertising revenue for AI music.",
-          "The voice-likeness detection tool is being rolled out for artists and their representatives who participate."
-        ],
-        "why_it_matters": "The decision creates a clearer financial distinction between fully synthetic music and work made by human artists. It may influence how streaming platforms define originality, attribution and eligibility for creator payments as AI music becomes more common.",
-        "what_next": "The rollout and enforcement details will matter, particularly how YouTube identifies fully AI-generated tracks and distinguishes them from music where AI is only one part of a human-led production process.",
-        "takeaway": "YouTube is tightening the rules around subscription payments for fully AI-generated music, but it is not banning AI music from the platform."
-      },
-      "slug": "youtube-moves-to-exclude-fully-ai-generated-music-from-subscription-pa-155321fc"
-    },
-    {
-      "title": "Google Research introduces commitment tuning for reasoning models",
-      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
-      "rss_summary": "Google Research introduced commitment tuning, a post-training method that combines ideas from supervised fine-tuning and reinforcement learning. Its experiments show models learning from question-and-answer pairs without human-written reasoning traces.",
-      "source": "Google Research",
-      "category": "Research",
-      "date": "2026-12-04T00:00:00+00:00",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "Google explores training reasoning AI without human-written thought examples",
-        "dek": "Google Research's commitment tuning method aims to help models learn from questions and answers alone, without annotated reasoning traces.",
-        "what_happened": "Google Research has introduced commitment tuning, a method for training reasoning models that does not require people to write out the reasoning steps for every training example. The approach uses a parameter called commitment to balance two familiar training approaches: supervised fine-tuning and reinforcement learning.",
-        "key_details": [
-          "The method is designed to learn from input-and-answer pairs without annotated rationales.",
-          "Google describes a training approach called Gradient-Amplified RL, or GARL, that adjusts how strongly the model learns from examples it currently finds difficult.",
-          "The experiments cover text question-answering using Qwen 3 and Gemma 4 E4B models.",
-          "Google reports that intermediate commitment settings helped tested models learn from a cold start while remaining more resistant to noisy labels than the highest setting."
-        ],
-        "why_it_matters": "Writing high-quality reasoning traces can be difficult, expensive or impractical in areas such as robotics and scientific research. A training method that needs only inputs and answers could make it easier to build reasoning systems for tasks where step-by-step explanations are hard to collect.",
-        "what_next": "The published experiments are research results, not proof that the method works equally well across all models or real-world tasks. Further testing in robotics, science and other domains will show how broadly it can be applied.",
-        "takeaway": "Google is exploring a way to reduce the need for human-written reasoning examples when training AI, but the results remain an early research direction."
-      },
-      "slug": "google-explores-training-reasoning-ai-without-human-written-thought-ex-e7551dee",
-      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
-    },
-    {
-      "title": "AWS previews unique identities for AI agents and workloads",
-      "url": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/",
-      "rss_summary": "AWS introduced IAM agent and workload identity in preview. It gives supported AI agents and workloads unique identities and uses attestation checks before issuing short-lived credentials.",
-      "source": "AWS",
-      "category": "Products",
-      "date": "2026-12-04T00:00:00+00:00",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "AWS gives AI agents their own identities to tighten access controls",
-        "dek": "A new IAM preview gives supported agents and workloads unique identities, helping organisations replace long-lived secrets with short-lived credentials.",
-        "what_happened": "Amazon Web Services has introduced IAM agent and workload identity in preview. The feature gives each supported AI agent or software workload a unique identity. AWS says its Security Token Service checks information about the workload before issuing credentials that can be used to access services.",
-        "key_details": [
-          "The preview supports workloads running on Amazon EKS, Bedrock AgentCore Runtime and Bedrock AgentCore Gateway.",
-          "AWS can issue short-lived credentials, including JWTs or X.509 certificates for supported external services.",
-          "Organisations can manage identities centrally and use them in access policies.",
-          "CloudTrail can record a workload's unique identifier to help teams trace activity."
-        ],
-        "why_it_matters": "AI agents can interact with business data and software tools, so organisations need to know which agent is making a request and what it is allowed to access. Individual identities can make it easier to limit permissions, trace actions and reduce reliance on shared or long-lived secrets.",
-        "what_next": "The capability is currently a preview and supports a defined set of AWS services. Teams will need to review compatibility and access policies before using it in production.",
-        "takeaway": "As AI agents gain access to more systems, identity and permission controls are becoming an important part of enterprise AI security."
-      },
-      "slug": "aws-gives-ai-agents-their-own-identities-to-tighten-access-controls-94f881dd",
-      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
-    },
-    {
-      "title": "Anthropic adds pre-storage file checks to Claude Enterprise",
-      "url": "https://claude.com/changelog/inference-hooks-check-uploaded-files",
-      "rss_summary": "Anthropic introduced beta file checks for Claude Enterprise Inference hooks. An organisation's endpoint can inspect covered uploads and allow or deny them before Claude stores them.",
-      "source": "Anthropic",
-      "category": "Products",
-      "date": "2026-12-04T00:00:00+00:00",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "Claude Enterprise can now check files before storing them",
-        "dek": "Anthropic's new beta feature lets an organisation's security endpoint inspect covered uploads and block them before they reach Claude.",
-        "what_happened": "Anthropic has added file checks to Inference hooks in Claude Enterprise. The feature lets an organisation's own endpoint review certain files uploaded in chats and classic projects, then allow or deny the upload before Claude stores it.",
-        "key_details": [
-          "The feature is in beta for Claude Enterprise.",
-          "Checks can use file details, Microsoft sensitivity labels or file content.",
-          "The organisation's endpoint makes the allow-or-deny decision before storage.",
-          "The feature is off by default and an organisation Owner must enable it in the Inference hooks settings."
-        ],
-        "why_it_matters": "Businesses often need to prevent sensitive or restricted information from entering AI tools. Checking files before storage gives security teams another control point for enforcing internal data-handling rules.",
-        "what_next": "Because the feature is in beta and off by default, Enterprise administrators need to review Anthropic's documentation and configure their own endpoint before relying on it.",
-        "takeaway": "Anthropic is adding more enterprise controls around what information can enter Claude, with file checks currently limited to an opt-in beta."
-      },
-      "slug": "claude-enterprise-can-now-check-files-before-storing-them-0c0cc3fb",
-      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
-    },
-    {
-      "title": "MiniMax introduces M4, a large multimodal open-weight model",
-      "url": "https://ir.minimax.io/news-events/new-releases",
-      "rss_summary": "MiniMax announced M4 on December 4, 2026. The company describes it as a natively multimodal model with 2.74 trillion total parameters, 66 billion active parameters per token and a one-million-token context window. MiniMax says it is its most capable model to date.",
-      "source": "MiniMax",
-      "category": "Industry",
-      "date": "2026-12-04T00:00:00+00:00",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "MiniMax unveils M4, a multimodal model built for long-context AI work",
-        "dek": "The company says M4 combines text and other media in one model, with 2.74 trillion total parameters and a one-million-token context window.",
-        "what_happened": "AI company MiniMax has introduced M4, a new model that it describes as natively multimodal. The company says the model has 2.74 trillion parameters in total, with 66 billion active for each token, and can handle a context window of up to one million tokens.",
-        "key_details": [
-          "MiniMax describes M4 as its most capable model so far.",
-          "The model is natively multimodal, according to the company.",
-          "It has 2.74 trillion total parameters and 66 billion active parameters per token.",
-          "The announced context window is one million tokens."
-        ],
-        "why_it_matters": "Long context windows can help AI systems work with larger collections of text and other information in one session. A multimodal design also aims to handle different types of input within the same model, although practical performance depends on the tasks and evaluations used.",
-        "what_next": "MiniMax has published the announcement through its investor-relations news feed. Independent testing and real-world use will help clarify how M4 compares with other open-weight models.",
-        "takeaway": "M4 is MiniMax's latest attempt to push multimodal and long-context capabilities in the open-weight model space."
-      },
-      "slug": "minimax-unveils-m4-a-multimodal-model-built-for-long-context-ai-work-41c7e507",
-      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     }
   ],
   "feed_errors": [
-    "Google DeepMind: ParseError",
     "Anthropic: HTTPError",
     "Microsoft AI: HTTPError"
   ],
