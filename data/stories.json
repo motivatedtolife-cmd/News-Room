@@ -7,7 +7,7 @@
       "source": "OpenAI",
       "category": "Products",
       "date": "2026-12-15T00:00:00+05:30",
-      "slug": "openai-launches-skydive-voice-first-mac-computer-control-5d2a7c91",
+      "slug": "openai-launches-skydive-a-voice-first-way-to-control-a-mac-d508b7de",
       "editorial_status": "published",
       "edition_published_at": "2026-12-15T11:23:00+00:00",
       "rss_summary": "OpenAI introduced Skydive, a ChatGPT desktop interface for macOS that uses voice or text instructions to operate apps and navigate a user's computer in real time.",
@@ -33,7 +33,7 @@
       "source": "Google",
       "category": "Products",
       "date": "2026-12-15T00:00:00+05:30",
-      "slug": "google-rolls-out-proactive-gemini-agent-for-everyday-tasks-7a9c31e4",
+      "slug": "google-rolls-out-a-proactive-gemini-agent-for-everyday-tasks-5326e922",
       "editorial_status": "published",
       "edition_published_at": "2026-12-15T11:23:00+00:00",
       "rss_summary": "Google launched a new consumer Gemini agent for continuous conversations and background tasks, initially in the US, Canada, Australia and South Korea.",
@@ -54,38 +54,12 @@
       }
     },
     {
-      "title": "Anthropic adds custom home-screen widgets to Claude",
-      "url": "https://claude.com/resources/product-updates",
-      "source": "Anthropic",
-      "category": "Products",
-      "date": "2026-12-15T00:00:00+05:30",
-      "slug": "anthropic-adds-custom-home-screen-widgets-to-claude-3f8b62d0",
-      "editorial_status": "published",
-      "edition_published_at": "2026-12-15T11:23:00+00:00",
-      "rss_summary": "Anthropic says Claude can now create custom home-screen widgets for iPhone, iPad and Android in beta for Pro, Max and Ultra subscribers.",
-      "editorial": {
-        "headline": "Anthropic adds custom home-screen widgets to Claude",
-        "dek": "Claude users can ask the assistant to create personalised phone widgets, with the beta currently limited to higher-tier paid plans.",
-        "what_happened": "Anthropic has announced a beta feature that lets users ask Claude to build custom widgets for their phone's home screen. The feature is intended to turn prompts into small, glanceable tools that sit outside the main chat interface. Anthropic says users can get started by updating the Claude app.",
-        "key_details": [
-          "The widget feature is listed as a beta release in Anthropic's product updates.",
-          "Anthropic says it is available on Pro, Max and Ultra plans.",
-          "The company lists support for iPhone, iPad and Android home screens.",
-          "Users can describe the widget they want rather than building a separate app from scratch.",
-          "Availability and the range of supported widget behaviours may evolve during the beta."
-        ],
-        "why_it_matters": "AI assistants are beginning to create small interfaces that live directly on a device, rather than keeping every interaction inside a chat window. This could make personal utilities easier to build, although users should check what data a widget needs before connecting accounts or personal information.",
-        "what_next": "The main questions are how flexible the widgets become, whether they can refresh information reliably and whether the feature expands to more plans and regions.",
-        "takeaway": "Claude is testing a more personal way to turn prompts into everyday phone tools, but the feature is currently restricted to eligible paid plans."
-      }
-    },
-    {
       "title": "Anthropic introduces a model router for Claude Enterprise",
       "url": "https://claude.com/resources/product-updates",
       "source": "Anthropic",
       "category": "Enterprise",
       "date": "2026-12-15T00:00:00+05:30",
-      "slug": "anthropic-introduces-model-router-for-claude-enterprise-2c6e91af",
+      "slug": "anthropic-introduces-a-model-router-for-claude-enterprise-de75cc77",
       "editorial_status": "published",
       "edition_published_at": "2026-12-15T11:23:00+00:00",
       "rss_summary": "Anthropic listed a new model router for Claude Enterprise among its December 14 product updates, adding model selection infrastructure for business workflows.",
@@ -789,81 +763,6 @@
       },
       "slug": "openai-and-anthropic-disclose-ai-discovered-weaknesses-in-internet-cry-ac4c28c6",
       "edition_published_at": "2026-12-06T04:54:00+00:00"
-    },
-    {
-      "title": "OpenAI and California agree to expand AI access for public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government/",
-      "rss_summary": "OpenAI for Government announced a statewide agreement making ChatGPT Enterprise available to eligible California state and local government agencies, with no monthly platform fee per user and a 50% discount on usage.",
-      "source": "OpenAI",
-      "category": "Industry",
-      "date": "2026-12-04T00:00:00-08:00",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "California government workers to get wider access to OpenAI tools",
-        "dek": "A new statewide agreement lets eligible state and local agencies use ChatGPT Enterprise with discounted usage, aiming to reduce routine administrative work.",
-        "what_happened": "OpenAI for Government has announced a statewide agreement with California to make its AI tools available to state and local government employees. The company says agencies can use ChatGPT Enterprise to support tasks such as reviewing complex documents, managing budgets and handling routine administrative work.",
-        "key_details": [
-          "The agreement covers eligible California state and local government agencies.",
-          "OpenAI says there is no monthly platform fee per user and eligible agencies receive a 50% discount on usage.",
-          "The agreement has no minimum seat count or spending commitment, according to OpenAI.",
-          "Agencies can decide which local workflows to explore, with the company citing document review and public-program information as potential uses."
-        ],
-        "why_it_matters": "Government agencies handle large volumes of paperwork and public-service requests. Wider access to AI tools could help staff organise information and reduce time spent on routine tasks, but public-sector use also requires safeguards for privacy, accuracy and human review.",
-        "what_next": "The agreement enables eligible agencies to get started, but adoption and results will depend on each agency's needs, procurement choices and oversight. OpenAI has also listed purchasing instructions and an informational webinar for interested agencies.",
-        "takeaway": "The deal is a concrete example of AI vendors targeting public-sector workflows; the real test will be whether agencies can use the tools safely and deliver measurable service improvements."
-      },
-      "slug": "california-government-workers-to-get-wider-access-to-openai-tools-f114df21",
-      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
-    },
-    {
-      "title": "Anthropic shares model-training data and argues for broader AI safety measures",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "rss_summary": "Anthropic published its pretraining-loss trend and argued that AI progress should be tracked with several measures, not pretraining loss alone.",
-      "source": "Anthropic",
-      "category": "Research",
-      "date": "2026-12-04T00:00:00+05:30",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "Anthropic says one metric is not enough to track frontier AI progress",
-        "dek": "The company has shared its pretraining-loss trend and says safety limits should also consider model capabilities, monitoring and how AI accelerates research.",
-        "what_happened": "Anthropic has published a chart showing how its models' pretraining loss has changed over time. In an accompanying analysis, co-founder and chief science officer Jared Kaplan argues that pretraining loss can help forecast model capabilities, but should not be used as the only measure for pacing advanced AI development.",
-        "key_details": [
-          "Anthropic shared its pretraining-loss curve in response to a similar data release and proposal from OpenAI's chief scientist.",
-          "The company says pretraining loss does not capture capability gains that come from reinforcement learning.",
-          "It warns that a limit focused only on pretraining could encourage developers to shift more work into reinforcement learning.",
-          "Anthropic proposes combining capability measures, evaluations of whether models can evade monitoring, and measures of AI's role in accelerating AI research."
-        ],
-        "why_it_matters": "AI labs and policymakers are looking for ways to measure how quickly advanced systems are improving and when additional safeguards may be needed. A single benchmark can miss important changes, especially when models gain abilities through different training methods.",
-        "what_next": "Anthropic says shared measures and independent evaluators will be important. The proposal is a contribution to an ongoing debate, not an agreed industry-wide standard.",
-        "takeaway": "Tracking advanced AI responsibly may require a dashboard of capability and risk measures rather than one training statistic."
-      },
-      "slug": "anthropic-says-one-metric-is-not-enough-to-track-frontier-ai-progress-a01aee81",
-      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
-    },
-    {
-      "title": "Hugging Face adds container repositories to its model hub",
-      "url": "https://huggingface.co/changelog/enable-container-repos",
-      "rss_summary": "Hugging Face added opt-in Container Repos for Docker and other OCI images alongside models, datasets and Spaces, using its cr.hf.co registry.",
-      "source": "Hugging Face",
-      "category": "Products",
-      "date": "2026-12-04T00:00:00+05:30",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "Hugging Face lets developers store AI containers beside models and datasets",
-        "dek": "A new opt-in repository type brings Docker and other OCI images onto the Hugging Face Hub, using the same organisation settings and access controls.",
-        "what_happened": "Hugging Face has introduced Container Repos, a new repository type for storing Docker and other Open Container Initiative images on the Hub. The containers can sit alongside a team's models, datasets and Spaces, rather than requiring a separate registry.",
-        "key_details": [
-          "Container Repos are served through Hugging Face's cr.hf.co registry.",
-          "Users can enable the feature in their account settings; organisation administrators can enable it for their organisations.",
-          "The feature uses the Hub's existing organisation permissions, tokens and storage.",
-          "Hugging Face says its Xet technology can deduplicate changed image data at the chunk level."
-        ],
-        "why_it_matters": "AI teams often need to distribute both model files and the software environment used to run them. Keeping these assets in one place may simplify access management and reduce repeated uploads when large container images change.",
-        "what_next": "The feature is opt-in. Teams will need to evaluate registry workflows, access controls and compatibility with their own deployment pipelines.",
-        "takeaway": "Hugging Face is expanding beyond model and dataset hosting into more of the infrastructure used to run AI systems."
-      },
-      "slug": "hugging-face-lets-developers-store-ai-containers-beside-models-and-dat-1c599598",
-      "edition_published_at": "2026-12-05T09:29:37.563299+00:00"
     }
   ],
   "feed_errors": [
