@@ -6,7 +6,7 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
       "source": "Google DeepMind",
       "category": "AI Models",
-      "slug": "google-releases-gemini-decision-2-for-faster-multimodal-ai-decisions-6b41d9a2",
+      "slug": "google-releases-gemini-decision-2-for-faster-multimodal-ai-decisions-9c626afa",
       "rss_summary": "Google DeepMind has released Gemini Decision 2, a faster decision model that scores text, images, audio, video and PDFs for structured tasks, with public access through Google AI Studio and Gemini for business.",
       "editorial": {
         "headline": "Google releases Gemini Decision 2 for faster multimodal AI decisions",
@@ -32,7 +32,7 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
       "source": "Google Labs",
       "category": "AI Tools",
-      "slug": "google-flow-adds-creative-agent-for-complete-multi-shot-videos-8c24f0b1",
+      "slug": "google-flow-adds-a-creative-agent-for-complete-multi-shot-videos-472a13cd",
       "rss_summary": "Google has redesigned the Flow agent to plan, generate, score and edit multi-shot videos up to 60 seconds in a single chat thread, with early access for eligible Google AI Ultra subscribers.",
       "editorial": {
         "headline": "Google Flow adds a creative agent for complete multi-shot videos",
@@ -58,7 +58,7 @@
       "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
       "source": "Google Developers",
       "category": "Developer Tools",
-      "slug": "google-ai-studio-raises-free-app-publishing-limit-and-adds-analytics-1f73c8d4",
+      "slug": "google-ai-studio-raises-free-app-publishing-limit-and-adds-analytics-c36486aa",
       "rss_summary": "Google AI Studio now lets eligible Google Cloud Starter Tier accounts publish up to 10 live apps at no cost and adds a Firestore viewer plus built-in analytics for published apps.",
       "editorial": {
         "headline": "Google AI Studio raises free app publishing limit and adds analytics",
@@ -84,7 +84,7 @@
       "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
       "source": "Amazon Web Services",
       "category": "AI Safety",
-      "slug": "aws-adds-stronger-content-controls-to-bedrock-agentcore-policies-2e5a7c19",
+      "slug": "aws-adds-stronger-content-controls-to-bedrock-agentcore-policies-dba6ba59",
       "rss_summary": "AWS has expanded AgentCore Policy authoring with Bedrock Guardrails effects that can redact sensitive information, suppress disallowed responses or interrupt output streams.",
       "editorial": {
         "headline": "AWS adds stronger content controls to Bedrock AgentCore policies",
@@ -110,7 +110,7 @@
       "url": "https://www.amii.ca/updates-insights/amii-proud-to-partner-with-cisco-and-the-u-of-a-cuacar",
       "source": "Amii / Cisco / University of Alberta",
       "category": "AI Research",
-      "slug": "cisco-backs-9-million-agentic-ai-research-consortium-in-canada-4d8a21ef",
+      "slug": "cisco-backs-a-9-million-agentic-ai-research-consortium-in-canada-9b71523d",
       "rss_summary": "Cisco, the University of Alberta and Amii have launched a three-year C$9 million consortium to research agentic AI, with around 16 foundational and applied projects planned in its first year.",
       "editorial": {
         "headline": "Cisco backs a $9 million agentic AI research consortium in Canada",
@@ -767,135 +767,10 @@
         "takeaway": "The companies are pushing for more portable AI workflows, but the proposal covers selected working context—not every chat history or personal memory."
       },
       "slug": "openai-nvidia-microsoft-and-notion-back-shared-standards-for-ai-agents-f30b552b"
-    },
-    {
-      "title": "UK commits over £300 million to strengthen home-grown AI hardware",
-      "url": "https://www.gov.uk/government/news/over-300-million-of-investment-delivered-in-six-months-to-reindustrialise-britain-through-advanced-computing-hardware",
-      "rss_summary": "The UK government says more than £300 million has been delivered under its AI Hardware Plan in six months. The programme combines contracts for domestic AI chipmakers, investment in testing facilities, semiconductor skills and plans for a £750 million heterogeneous AI supercomputer.",
-      "source": "UK Government (GOV.UK)",
-      "category": "Industry",
-      "date": "2026-12-08T00:00:00+00:00",
-      "editorial_status": "published",
-      "edition_published_at": "2026-12-08T13:08:00+00:00",
-      "editorial": {
-        "headline": "UK commits over £300 million to strengthen home-grown AI hardware",
-        "dek": "Britain says more than £300 million has been delivered in six months through its AI Hardware Plan, backing chip startups, research facilities and a new generation of computing infrastructure.",
-        "what_happened": "The UK government says it has delivered more than £300 million in investment and support for advanced computing hardware during the first six months of its AI Hardware Plan. The programme is intended to help British semiconductor companies develop and test technologies that could power future AI systems, while reducing reliance on overseas suppliers.",
-        "key_details": [
-          "The wider AI Hardware Plan brings together £1.1 billion in public and private investment.",
-          "More than £140 million in government contracts has been awarded to British firms Fractile, OLIX and Lumai to develop and supply AI hardware.",
-          "The government is committing £25 million to expand the ARIA-backed Scaling Inference Lab and £9.8 million for the AIRR Foundry at Durham University, where new hardware can be tested on real AI workloads.",
-          "A £48 million semiconductor skills commitment includes bursaries already supporting 700 undergraduate students and a schools programme planned for January 2027.",
-          "The plan also includes a £750 million commitment to a heterogeneous AI supercomputer that can combine different types of computing hardware."
-        ],
-        "why_it_matters": "AI development depends not only on models but also on the chips, memory, networking and energy-efficient systems used to train and run them. Supporting alternative hardware could give researchers and companies more options, help new suppliers reach customers and improve resilience in a market dominated by a small number of major vendors.",
-        "what_next": "The key test will be whether the funded companies can deliver hardware that performs reliably on real workloads and compete commercially. The government says the new testing facilities and national computing resource are intended to help move promising designs from development into practical use.",
-        "takeaway": "The UK is trying to build more of the infrastructure behind AI at home. The £300 million figure covers a mix of contracts, facilities, skills and research support—not a single cash grant to one chipmaker."
-      },
-      "slug": "uk-commits-over-300-million-to-strengthen-home-grown-ai-hardware-08c841d6"
-    },
-    {
-      "title": "Apple reportedly explores an App Store for AI agents",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "rss_summary": "The Verge, citing Bloomberg's Mark Gurman, reports that Apple has discussed a dedicated App Store section for third-party AI agents and ways for apps to bundle agents that Siri could access. Apple has not announced the plan.",
-      "source": "The Verge (reporting Bloomberg)",
-      "category": "Industry",
-      "date": "2026-12-07T00:00:00+05:30",
-      "editorial_status": "published",
-      "edition_published_at": "2026-12-07T15:10:00+00:00",
-      "editorial": {
-        "headline": "Apple reportedly explores an App Store for AI agents",
-        "dek": "A reported idea could let developers distribute task-focused AI agents through Apple's app ecosystem, but the company has not announced a product or launch plan.",
-        "what_happened": "Apple has reportedly discussed ways to distribute third-party AI agents through its App Store, including a possible dedicated section and an option for developers to bundle an agent with an app. The idea could also allow Siri to work with agents supplied by those apps. The report comes from The Verge, which cites Bloomberg's Mark Gurman. Apple has not publicly confirmed the discussions.",
-        "key_details": [
-          "One reported scenario would let an iPhone user download an app and receive its associated AI agent as part of the same installation.",
-          "A dedicated App Store area could help users discover third-party agents rather than finding them only inside individual apps.",
-          "The report describes internal discussions, not a confirmed Apple product, feature or release timetable.",
-          "Separately, Apple is reportedly exploring ways for its online store to work with external AI platforms; that is a distinct reported initiative."
-        ],
-        "why_it_matters": "AI agents are moving from standalone chat interfaces into services that can carry out specific tasks. If Apple opens a distribution route for third-party agents, it could give developers a familiar way to reach iPhone users while keeping Apple's app ecosystem central to discovery and installation.",
-        "what_next": "The key questions are whether Apple will formally announce an agent marketplace, how third-party agents would connect with Siri, what permissions and privacy controls would apply, and whether developers would face new review requirements. None of those details has been confirmed.",
-        "takeaway": "Apple is reportedly considering how AI agents could fit into its App Store model. For now, this is an unconfirmed strategy under discussion, not a launched feature."
-      },
-      "slug": "apple-reportedly-explores-an-app-store-for-ai-agents-2d5f4512"
-    },
-    {
-      "title": "ARC Prize 2026 names winners across its AI reasoning competitions",
-      "url": "https://arcprize.org/competitions/2026",
-      "rss_summary": "The official ARC Prize 2026 results name Yi-Chia Chen's Fields Model team as the ARC-AGI-2 winner with a 91.3% private score and Tufa Labs as the ARC-AGI-3 winner with 72.6%.",
-      "source": "ARC Prize",
-      "category": "Research",
-      "date": "2026-12-07T00:00:00+00:00",
-      "editorial_status": "published",
-      "edition_published_at": "2026-12-07T05:00:00+00:00",
-      "editorial": {
-        "headline": "ARC Prize 2026 names winners across its AI reasoning competitions",
-        "dek": "Yi-Chia Chen's Fields Model team topped ARC-AGI-2, while Tufa Labs led ARC-AGI-3, in results published by the benchmark's organisers.",
-        "what_happened": "The ARC Prize organisation has published the final results of its 2026 competitions, including the first ARC-AGI Grand Prize. Yi-Chia Chen's Fields Model team placed first in ARC-AGI-2 with a 91.3% private score and a total prize of $427,500. Tufa Labs took first place in ARC-AGI-3 with a 72.6% score and $40,000 in prize money.",
-        "key_details": [
-          "ARC-AGI-2's second-place team, Tufa Labs, recorded a 90.0% private score.",
-          "Yi-Chia Chen's team placed second in ARC-AGI-3 with a 71.2% score.",
-          "The organisers also announced paper-award winners, including PRO-LONG: Programmatic Memory Enables Long-Horizon Reasoning.",
-          "The organisers say they aim to launch ARC-AGI-4 in the first quarter of 2027."
-        ],
-        "why_it_matters": "ARC benchmarks are designed to test whether AI systems can adapt to unfamiliar visual reasoning tasks rather than simply repeat memorised patterns. The results provide a useful snapshot of progress on these specific challenges, although benchmark scores should not be interpreted as a complete measure of general intelligence.",
-        "what_next": "The next discussion will centre on the methods behind the leading submissions, how well they generalise beyond the competition tasks and what the planned ARC-AGI-4 benchmark will measure.",
-        "takeaway": "The 2026 results show strong progress on ARC's reasoning challenges, while also underlining the need to evaluate AI systems across a wider range of real-world tasks."
-      },
-      "slug": "arc-prize-2026-names-winners-across-its-ai-reasoning-competitions-8cb7444b"
-    },
-    {
-      "title": "OpenAI publishes AI-generated proof challenging a major four-dimensional topology conjecture",
-      "url": "https://www.nature.com/articles/d41586-026-03994-0",
-      "rss_summary": "OpenAI says its AI model produced mathematical constructions challenging the smooth generalized Poincaré conjecture in four dimensions. The work is presented in six manuscripts and has not yet been independently verified by mathematicians.",
-      "source": "Nature",
-      "category": "Research",
-      "date": "2026-12-05T00:00:00+00:00",
-      "editorial_status": "published",
-      "edition_published_at": "2026-12-07T05:00:00+00:00",
-      "editorial": {
-        "headline": "OpenAI publishes AI-generated proof challenging a major 4D topology conjecture",
-        "dek": "Six manuscripts describe AI-assisted constructions that could overturn a long-standing problem in four-dimensional topology. Independent mathematical review is still underway.",
-        "what_happened": "OpenAI has released six research manuscripts describing mathematical constructions generated with help from an AI model. The work challenges the smooth four-dimensional version of the generalized Poincaré conjecture, a long-standing question about whether certain four-dimensional spaces are equivalent to a standard sphere under smooth transformations. The papers propose examples of so-called exotic four-spheres, but the claims have not yet completed independent expert verification.",
-        "key_details": [
-          "The work concerns smooth four-dimensional topology, not the already solved three-dimensional Poincaré conjecture.",
-          "Nature reports that mathematicians have begun examining the proposed proofs and that one construction appears to have been checked using the Lean proof assistant.",
-          "OpenAI's manuscripts present more than one line of mathematical construction.",
-          "The result should be treated as a major research claim under review, not yet as a universally accepted theorem."
-        ],
-        "why_it_matters": "If the constructions withstand expert scrutiny, they would represent a significant contribution to a difficult area of pure mathematics. The episode also illustrates how advanced AI systems may help researchers explore proofs and generate new mathematical ideas, while formal checking and independent peer review remain essential.",
-        "what_next": "Mathematicians will need to verify the arguments, assumptions and formal details. The next milestone is independent confirmation by specialists and publication or formal validation through the mathematical research process.",
-        "takeaway": "AI may be contributing to frontier mathematics, but the distinction between an AI-generated proof claim and a result accepted by the research community remains important."
-      },
-      "slug": "openai-publishes-ai-generated-proof-challenging-a-major-4d-topology-co-b8fd480f"
-    },
-    {
-      "title": "OpenAI and Anthropic disclose AI-discovered weaknesses in internet cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
-      "rss_summary": "OpenAI and Anthropic said researchers at both companies separately found weaknesses in some cryptography protecting the internet while testing unreleased AI models. The companies said the findings were reported to the US government, do not affect NIST post-quantum standards and are not an immediate public threat. They are accelerating migration of their own systems to post-quantum cryptography, targeting the first half of 2027.",
-      "source": "OpenAI and Anthropic",
-      "category": "Research",
-      "date": "2026-12-05T00:00:00+00:00",
-      "editorial_status": "published",
-      "editorial": {
-        "headline": "OpenAI and Anthropic disclose AI-discovered weaknesses in internet cryptography",
-        "dek": "The companies say unreleased models exposed weaknesses in some existing internet encryption mathematics. They stress the findings do not affect NIST’s post-quantum standards and are not an immediate public threat.",
-        "what_happened": "OpenAI and Anthropic say researchers at both companies independently identified weaknesses in some cryptography used to protect internet communications while testing unreleased AI models. In a joint statement, they said the weaknesses exist in the underlying mathematics, were reported to the US government and are not an immediate threat to the public.",
-        "key_details": [
-          "The companies said the discoveries do not affect NIST’s post-quantum cryptography standards.",
-          "OpenAI and Anthropic said they have restricted access to the findings and tightened security around their most capable models.",
-          "Both companies are accelerating migration of their own systems to post-quantum cryptography, targeting the first half of 2027, with critical systems moving earlier.",
-          "They said they are adding safeguards to reduce the risk of their models being used to develop attacks on widely used cryptography."
-        ],
-        "why_it_matters": "The announcement shows how advanced AI systems can assist research into mathematical problems that underpin digital security. The companies say the findings are not an immediate public threat, but they reinforce the need for organisations to prepare for stronger encryption standards and for careful disclosure of security research.",
-        "what_next": "The companies have not published the methods or exact discovery timelines. Organisations should follow official cybersecurity guidance on migrating to standardised post-quantum cryptography rather than treating the announcement as evidence that current encryption has been broadly broken.",
-        "takeaway": "AI-assisted cryptography research is advancing, but OpenAI and Anthropic say the disclosed weaknesses do not undermine NIST’s post-quantum standards or pose an immediate public threat."
-      },
-      "slug": "openai-and-anthropic-disclose-ai-discovered-weaknesses-in-internet-cry-ac4c28c6",
-      "edition_published_at": "2026-12-06T04:54:00+00:00"
     }
   ],
   "feed_errors": [
+    "Google DeepMind: ParseError",
     "Anthropic: HTTPError",
     "Microsoft AI: HTTPError"
   ],
