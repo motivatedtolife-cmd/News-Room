@@ -1,6 +1,136 @@
 {
-  "generated_at": "2026-12-16T05:47:00+00:00",
+  "generated_at": "2026-12-17T08:42:00+00:00",
   "stories": [
+    {
+      "title": "Google introduces Gemini Titanium for frontier cyber defense",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Google DeepMind",
+      "category": "Cybersecurity",
+      "slug": "google-introduces-gemini-titanium-for-frontier-cyber-defense-4a91c6e2",
+      "rss_summary": "Google has introduced Gemini Titanium, a specialised cybersecurity model for vetted defenders, reporting new results in vulnerability discovery, security testing and remediation.",
+      "editorial": {
+        "headline": "Google introduces Gemini Titanium for frontier cyber defense",
+        "dek": "The specialised model is being offered to vetted security partners, with Google reporting stronger vulnerability discovery and faster defensive testing.",
+        "what_happened": "Google DeepMind has introduced Gemini Titanium, a specialised AI model designed for advanced cybersecurity work. The company says it is built to help defenders find software weaknesses, test whether issues are exploitable, support patching and investigate security incidents. Because these capabilities can be dual-use, access is restricted to approved organisations through a more tightly governed tier of Google's Fairwind cyber defence programme.",
+        "key_details": [
+          "Google says its Chrome security team used Titanium to identify 140 previously unknown vulnerabilities in Chromium; the findings are going through responsible disclosure.",
+          "Google reports that Titanium found five times more verified vulnerabilities than competing models in its class during the company's tests.",
+          "The model is available to approved partners through Fairwind Beacon, which has additional eligibility checks and security controls.",
+          "Google says Titanium achieved a 92.2% pass@1 score on its SEC-bench Pro evaluation; these are company-reported results, not an independent guarantee of performance.",
+          "Google lists pricing at $6 per million input tokens and $30 per million output tokens for eligible access."
+        ],
+        "why_it_matters": "AI is changing both sides of cybersecurity. A model that helps defenders find and fix weaknesses faster could strengthen widely used software, but the same capabilities need careful access controls. Google's restricted rollout reflects the challenge of distributing powerful security tools without making them broadly available for misuse.",
+        "what_next": "The important test will be whether independent security teams can reproduce the reported results and turn discoveries into verified fixes. Wider access will depend on Google's safeguards, partner reviews and the quality of real-world defensive outcomes.",
+        "takeaway": "Gemini Titanium is a powerful new defensive cybersecurity model, but its first access tier is limited to vetted organisations and partners."
+      },
+      "date": "2026-12-17T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-17T08:42:00+00:00"
+    },
+    {
+      "title": "Meta unveils Muse Video 2 and Muse Image 2 for AI creation",
+      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "source": "Meta",
+      "category": "AI Tools",
+      "slug": "meta-unveils-muse-video-2-and-muse-image-2-for-ai-creation-8c2f5b17",
+      "rss_summary": "Meta has introduced Muse Video 2 and Muse Image 2, adding longer multi-scene video generation, synchronized audio and more capable image creation and editing across its apps.",
+      "editorial": {
+        "headline": "Meta unveils Muse Video 2 and Muse Image 2 for AI creation",
+        "dek": "The new models can create clips with synchronized audio, assemble multi-scene stories and make more detailed image edits across Meta's apps.",
+        "what_happened": "Meta has announced Muse Video 2 and Muse Image 2, new models for generating and editing video and images. Muse Video 2 can create individual clips of up to 30 seconds with audio synchronized to the scene. For longer stories, Muse can generate several scenes from one request and assemble them. Muse Image 2 is designed to improve image realism and editing, including changes requested at a specific point in a video.",
+        "key_details": [
+          "Muse Video 2 can generate individual video clips up to 30 seconds long with synchronized audio.",
+          "A single prompt can be expanded into a longer multi-scene story, with clips assembled into one video.",
+          "Muse Image 2 supports more realistic image generation and editing, including targeted changes to selected video keyframes.",
+          "Meta says the models are being integrated into Muse, Meta AI, Instagram, Edits and WhatsApp; developers can also access them through the Meta Model API.",
+          "Media generated in Muse or Meta AI carries Meta's invisible Content Seal watermark to help identify AI-generated content."
+        ],
+        "why_it_matters": "The update moves Meta's creative tools beyond short standalone generations toward connected production workflows. Multi-scene assembly, synchronized sound and targeted edits could make AI video creation more practical for creators and small businesses, while provenance signals matter as synthetic media becomes easier to produce.",
+        "what_next": "Availability and quality will vary across Meta's apps and regions. Creators will be watching how well the models preserve character and scene continuity, follow detailed edits and handle audio across longer sequences.",
+        "takeaway": "Muse Video 2 and Image 2 make Meta's creative AI more capable, with multi-scene video and synchronized audio among the headline additions."
+      },
+      "date": "2026-12-17T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-17T08:42:00+00:00"
+    },
+    {
+      "title": "Google launches Gemini Live 1 and full-duplex Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "source": "Google DeepMind",
+      "category": "AI Models",
+      "slug": "google-launches-gemini-live-1-and-full-duplex-live-duplex-1-2d7e9a41",
+      "rss_summary": "Google DeepMind has announced Gemini Live 1 for large-scale voice agents and Gemini Live Duplex 1, a model that can see, listen and speak simultaneously in real-time conversations.",
+      "editorial": {
+        "headline": "Google launches Gemini Live 1 and full-duplex Live Duplex 1",
+        "dek": "The new audio models aim to make voice AI more natural, with one model able to watch, listen and respond while a conversation is still underway.",
+        "what_happened": "Google DeepMind has introduced two real-time audio models: Gemini Live 1, designed to power production voice agents at scale, and Gemini Live Duplex 1, Google's first full-duplex model. Duplex can process live audio and video while speaking, allowing it to listen, react and respond without relying on strict turn-taking. Google says the models are available through AI Studio and its Live Interactions API, while Gemini Live 1 is also rolling out in the Gemini mobile app.",
+        "key_details": [
+          "Gemini Live 1 is designed for voice agents across more than 70 languages and over 2,000 voices, according to Google.",
+          "Gemini Live Duplex 1 can see, listen and talk at the same time, including responding to interruptions and visual changes during a conversation.",
+          "Google says Duplex is primarily optimised for English, while Live 1 is designed for multilingual production use.",
+          "Developers can try both models in Google AI Studio and build with them through the Live Interactions API.",
+          "Google reports that Duplex 1 ranks first on the Artificial Analysis Speech-to-Speech Index; the benchmark result is a company-reported launch claim."
+        ],
+        "why_it_matters": "Voice assistants have traditionally waited for a person to finish speaking before responding. Full-duplex interaction could make them feel more like collaborators, especially when users are showing a screen or camera and thinking aloud. That also raises the bar for interruption handling, privacy and reliable real-time understanding.",
+        "what_next": "Developers will need to test latency, multilingual accuracy and how well the models handle overlapping speech and changing visual scenes. Wider adoption will depend on consistent performance outside controlled demonstrations.",
+        "takeaway": "Google is pushing voice AI toward continuous, two-way interaction, with Gemini Live Duplex 1 designed to listen and speak at the same time."
+      },
+      "date": "2026-12-17T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-17T08:42:00+00:00"
+    },
+    {
+      "title": "Anthropic and Arm extend Model Hardware Standard to robots and devices",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "source": "Anthropic / Arm",
+      "category": "Robotics",
+      "slug": "anthropic-and-arm-extend-model-hardware-standard-to-robots-and-devices-6f3b8c20",
+      "rss_summary": "Anthropic, Arm and HHMI Janelia are expanding the Model Hardware Standard so AI agents can discover and operate a wider range of physical devices while each device retains its own safety limits.",
+      "editorial": {
+        "headline": "Anthropic and Arm extend Model Hardware Standard to robots and devices",
+        "dek": "The research-preview standard aims to give AI agents a common way to work with robots, sensors and industrial equipment without bypassing device-level safety controls.",
+        "what_happened": "Anthropic, Arm and HHMI Janelia Research Campus are expanding the Model Hardware Standard, a specification that lets AI agents connect to and operate physical devices through a shared interface. The partners say the work is moving beyond scientific research equipment toward robotics, industrial automation and other physical AI applications. Device owners retain control over which agents may connect and which actions they can request, while each device enforces its own safety limits.",
+        "key_details": [
+          "The Model Hardware Standard is currently in research preview and is intended to work across different AI models and device types.",
+          "Arm contributed Device Connect, which helps describe device capabilities and discover and coordinate equipment across networks.",
+          "Universal Robots has demonstrated agents authoring robot programs while the robot's own safety system remains in control.",
+          "AWS is adding native MHS support to Strands Agents, while Infineon, NXP and Oracle are exploring or building integrations.",
+          "Anthropic, Arm and HHMI Janelia say they are preparing to open-source the standard after further partner testing."
+        ],
+        "why_it_matters": "AI agents are beginning to move from software tasks into physical environments. A common interface could reduce the need for custom integrations for every robot or sensor, while device-level permissions and safety limits are essential when software can affect real equipment.",
+        "what_next": "The partners plan to refine the standard during the research preview and expand support across hardware and cloud platforms. The key milestone will be an open-source release and evidence that integrations remain safe across different manufacturers.",
+        "takeaway": "The Model Hardware Standard could become a shared bridge between AI agents and physical devices, with safety controls remaining at the device level."
+      },
+      "date": "2026-12-17T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-17T08:42:00+00:00"
+    },
+    {
+      "title": "AWS outlines four-layer Trust in Depth framework for AI agents",
+      "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+      "source": "Amazon Web Services",
+      "category": "AI Safety",
+      "slug": "aws-outlines-four-layer-trust-in-depth-framework-for-ai-agents-9a5e2d73",
+      "rss_summary": "AWS has outlined a four-part approach to governing enterprise AI agents, covering their scope, identity, enforced boundaries and activity monitoring as they take on more consequential tasks.",
+      "editorial": {
+        "headline": "AWS outlines four-layer Trust in Depth framework for AI agents",
+        "dek": "The framework focuses on what agents can access, how their actions are identified, where rules are enforced and how activity is observed.",
+        "what_happened": "Amazon Web Services has expanded on its Trust in Depth approach for organisations deploying AI agents. The framework is designed for systems that take many steps, call tools and interact with other agents, where a small error can compound across a long workflow. AWS describes four layers: Scope, Know, Bound and Observe. Together, they define what an agent can access, identify which agent performed an action, enforce rules outside the model and record what happened.",
+        "key_details": [
+          "Scope defines the systems, data and actions an agent is allowed to reach.",
+          "Know ties each action to a specific agent and the person or organisation that authorised it.",
+          "Bound enforces policies outside the agent, so a model cannot simply ignore or rewrite its own restrictions.",
+          "Observe records agent activity so teams can investigate outcomes and improve controls.",
+          "AWS uses a 1,000-step example to illustrate compounding reliability: even a 99.9% success rate per step can produce a much lower chance of a completely error-free task if mistakes are not caught."
+        ],
+        "why_it_matters": "Businesses increasingly want agents to handle tasks such as customer support, booking changes and financial workflows. Prompt instructions alone cannot reliably enforce business rules, and approving every action can slow work. Layered controls aim to make autonomy more practical without giving agents unchecked authority.",
+        "what_next": "The framework will be judged by how well organisations implement it across many agents, changing models and shared services. Teams will need to test policy enforcement, identity records and monitoring against real workflows rather than relying on prompts alone.",
+        "takeaway": "AWS argues that enterprise agent trust requires multiple independent controls across access, identity, enforcement and observability—not just a well-written prompt."
+      },
+      "date": "2026-12-17T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-17T08:42:00+00:00"
+    },
     {
       "title": "Google releases Gemini Decision 2 for faster multimodal AI decisions",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
