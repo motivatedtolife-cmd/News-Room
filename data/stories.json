@@ -1,6 +1,141 @@
 {
-  "generated_at": "2026-12-17T08:42:00+00:00",
+  "generated_at": "2026-12-18T10:37:00+00:00",
   "stories": [
+    {
+      "title": "Mistral introduces Mistral 5 Nano and Flash open-weight models",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source": "Mistral AI",
+      "category": "AI Models",
+      "slug": "mistral-introduces-mistral-5-nano-and-flash-open-weight-models-18d5a7c1",
+      "rss_summary": "Mistral AI has previewed Mistral 5 Nano and Flash, two open-weight models developed with NVIDIA that target high capability with smaller active parameter counts and lower deployment costs.",
+      "editorial": {
+        "headline": "Mistral introduces Mistral 5 Nano and Flash open-weight models",
+        "dek": "The new models aim to deliver strong coding and cyber-defence performance with smaller active parameter counts, and are available in preview under Mistral’s open-weight licence.",
+        "what_happened": "Mistral AI has announced preview releases of Mistral 5 Nano and Mistral 5 Flash, two open-weight models developed with NVIDIA and the Nemotron Coalition. Nano is designed to bring high-end capabilities to a smaller deployment footprint, while Flash targets stronger overall performance with fewer active parameters than many large frontier systems. Mistral says the models are available to download, customize and test during the preview period.",
+        "key_details": [
+          "Mistral 5 Nano has 95 billion total parameters, with 7 billion active, and is designed to run on a single NVIDIA Hopper GPU, according to Mistral.",
+          "Mistral 5 Flash has 422 billion total parameters, with 24 billion active, and is positioned as the more capable model in the pair.",
+          "The models were developed with NVIDIA on its DSX AI Factory Platform as part of the Nemotron Coalition.",
+          "Mistral reports a 40.4 score for Flash on the Artificial Analysis Intelligence Index and says Nano performs well on agentic cyber-defence and vulnerability-patching tests; these are company-reported results.",
+          "Both models are available in preview under the Mistral Ecosystem Open-Weight 5 licence, with model weights and hosted access offered through Mistral and partner platforms."
+        ],
+        "why_it_matters": "The release highlights a growing push to make capable AI models more practical to host and customize. Smaller active parameter counts can reduce inference costs and hardware requirements, which may appeal to teams that need more control over where models run and how they are adapted.",
+        "what_next": "Independent evaluations will help clarify how the models compare across coding, reasoning, safety and real-world workloads. Their preview status also means performance, availability and licence details should be checked before production use.",
+        "takeaway": "Mistral 5 Nano and Flash bring two new open-weight options focused on capability per dollar and more flexible deployment."
+      },
+      "date": "2026-12-18T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-18T10:37:00+00:00",
+      "image_alt": "Mistral introduces Mistral 5 Nano and Flash open-weight models editorial illustration"
+    },
+    {
+      "title": "Cohere launches North Code for governed enterprise AI coding",
+      "url": "https://cohere.com/blog/introducing-north-code",
+      "source": "Cohere",
+      "category": "AI Tools",
+      "slug": "cohere-launches-north-code-for-governed-enterprise-ai-coding-18d5a7c2",
+      "rss_summary": "Cohere has launched North Code, an enterprise coding platform that combines coding agents, optional pull-request security reviews and centralized governance across models, tools and deployments.",
+      "editorial": {
+        "headline": "Cohere launches North Code for governed enterprise AI coding",
+        "dek": "The platform combines coding agents, optional security reviews and central controls for enterprises that want AI-assisted development inside their own security boundaries.",
+        "what_happened": "Cohere has introduced North Code, an AI coding platform built for enterprise engineering teams. The product brings together agents for implementation, code review and maintenance with centralized controls over models, tools, commands and integrations. Cohere says customers can deploy it on dedicated Cohere infrastructure today, while on-premises deployments are planned for 2027.",
+        "key_details": [
+          "North Code agents can implement features, review pull requests, write tests and support ongoing code maintenance.",
+          "An optional security review can scan pull requests for vulnerabilities, explain flagged issues and propose fixes before code is merged.",
+          "Administrators can set organization-wide policies for approved models, tools, shell commands and Model Context Protocol servers, including actions that require human approval.",
+          "The platform is model-agnostic and can connect to models from different providers, private inference endpoints and customer-managed infrastructure.",
+          "Cohere says dedicated Cohere infrastructure is available for enterprise deployments now, with customer-cloud and on-premises options planned for 2027."
+        ],
+        "why_it_matters": "AI coding tools are moving from individual developer assistants toward organization-wide systems that can act across repositories and workflows. Central governance, audit logs and security checks may make it easier for regulated companies to adopt agents without giving them unrestricted access to source code and infrastructure.",
+        "what_next": "The practical test will be how well North Code integrates with existing development pipelines, catches meaningful vulnerabilities and enforces policies consistently across models and agent environments.",
+        "takeaway": "North Code positions AI coding as an enterprise-managed workflow, not just a code-generation assistant."
+      },
+      "date": "2026-12-18T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-18T10:37:00+00:00",
+      "image_alt": "Cohere launches North Code for governed enterprise AI coding editorial illustration"
+    },
+    {
+      "title": "OpenAI expands GPT-6 with lower-cost Sol and Luna models",
+      "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
+      "source": "OpenAI",
+      "category": "AI Models",
+      "slug": "openai-expands-gpt-6-with-lower-cost-sol-and-luna-models-18d5a7c3",
+      "rss_summary": "OpenAI has expanded its GPT-6 model family with Sol and Luna, emphasizing faster, more affordable performance for coding, professional workflows and computer use.",
+      "editorial": {
+        "headline": "OpenAI expands GPT-6 with lower-cost Sol and Luna models",
+        "dek": "The new models bring GPT-6 capabilities to faster and more affordable tiers, with OpenAI reporting 50% lower API prices than its previous promotional pricing for the comparable models.",
+        "what_happened": "OpenAI has expanded its GPT-6 family with GPT-6 Sol and GPT-6 Luna, models designed to make advanced capabilities more economical for everyday professional tasks and applications. The company says improvements in caching and inference allow it to offer the new models at lower prices while improving performance in areas such as coding, factual reliability, computer use and multi-step business workflows.",
+        "key_details": [
+          "OpenAI lists GPT-6 Sol API pricing at $2 per million input tokens and $10 per million output tokens, compared with $4 and $20 for GPT-5.6 Sol promotional pricing.",
+          "GPT-6 Luna is listed at $0.10 per million input tokens and $0.50 per million output tokens, compared with $0.20 and $1.20 for GPT-5.6 Luna promotional pricing.",
+          "OpenAI says Sol improves on professional workflow and coding evaluations, while Luna targets faster, lower-cost use cases.",
+          "The company reports that Sol makes about half as many errors as its predecessor on an internal factuality evaluation; OpenAI notes that the evaluation uses conversations where users had previously flagged mistakes.",
+          "GPT-6 Astra remains OpenAI’s top model for the most demanding tasks, while Sol and Luna are positioned as more economical alternatives."
+        ],
+        "why_it_matters": "As AI agents take on longer tasks, the cost of every reasoning and tool-use step becomes important. Lower-cost models can make it practical to run more iterations and deploy AI across larger workflows, provided their accuracy and reliability match the needs of the task.",
+        "what_next": "Developers and businesses will need to compare real task quality, latency and total workflow cost rather than relying only on benchmark scores. OpenAI’s reported evaluation results are company claims and should be interpreted in that context.",
+        "takeaway": "GPT-6 Sol and Luna extend OpenAI’s model range with more affordable options for coding and professional work."
+      },
+      "date": "2026-12-18T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-18T10:37:00+00:00",
+      "image_alt": "OpenAI expands GPT-6 with lower-cost Sol and Luna models editorial illustration"
+    },
+    {
+      "title": "Four US states sue major AI companies over safety risks",
+      "url": "https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/",
+      "source": "The Washington Post",
+      "category": "AI Policy",
+      "slug": "four-us-states-sue-major-ai-companies-over-safety-risks-18d5a7c4",
+      "rss_summary": "Four US states have filed a lawsuit seeking court-ordered safety restrictions on major AI developers, including independent review before potentially dangerous frontier models can be released.",
+      "editorial": {
+        "headline": "Four US states sue major AI companies over safety risks",
+        "dek": "The lawsuit seeks independent oversight and limits on frontier-model releases, escalating the debate over who should verify the safety of advanced AI systems.",
+        "what_happened": "Attorneys general from Rhode Island, Kentucky, New Hampshire and New Mexico have filed a federal lawsuit against several major AI developers, including OpenAI, Anthropic, Google, Meta and SpaceX, as well as Chinese model companies. The states allege that the companies have released powerful systems without adequate safeguards and are asking the court to impose restrictions, including independent safety checks before certain frontier models can be trained or released. These are allegations in an active legal case, not findings by a court.",
+        "key_details": [
+          "The states are seeking court-ordered restrictions rather than financial penalties, according to The Washington Post’s report on the filing.",
+          "The requested measures include independent third-party monitoring before the development or release of potentially dangerous frontier models.",
+          "The complaint also seeks limits on recursive self-improvement, where AI systems are used to help develop successor systems.",
+          "OpenAI pointed to its existing safety measures and a proposed federal oversight agency; Anthropic said it supports stronger government oversight but disputes the lawsuit’s claims.",
+          "The case includes companies from both the United States and China, making it a broad test of how state-level authorities may seek to regulate advanced AI."
+        ],
+        "why_it_matters": "The lawsuit puts independent evaluation and accountability at the centre of the AI safety debate. If the court grants any of the requested restrictions, it could affect how frontier models are tested and released, while also raising questions about the role of state governments in setting rules for a global technology industry.",
+        "what_next": "The case will move through the federal court process, where the companies can respond and the judge will decide whether any interim or longer-term restrictions are justified. The allegations should not be treated as proven until the court evaluates the evidence.",
+        "takeaway": "Four states are asking a court to require independent safety oversight of advanced AI systems; the claims remain contested and unresolved."
+      },
+      "date": "2026-12-18T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-18T10:37:00+00:00",
+      "image_alt": "Four US states sue major AI companies over safety risks editorial illustration"
+    },
+    {
+      "title": "Anthropic pauses work with Mercor after reported cyberattack",
+      "url": "https://www.reuters.com/technology/anthropic-halts-work-with-ai-data-startup-mercor-after-cyberattack-forbes-2026-12-17/",
+      "source": "Reuters",
+      "category": "Cybersecurity",
+      "slug": "anthropic-pauses-work-with-mercor-after-reported-cyberattack-18d5a7c5",
+      "rss_summary": "Anthropic has suspended work with AI data startup Mercor after a reported cyberattack. Anthropic says it has no evidence that its models or customer data were accessed or affected.",
+      "editorial": {
+        "headline": "Anthropic pauses work with Mercor after reported cyberattack",
+        "dek": "The incident has prompted a pause in the companies’ work, but Anthropic says it has no evidence that its models or customer data were accessed.",
+        "what_happened": "Anthropic has suspended work with Mercor, a startup that connects technology companies with specialists who help train and evaluate AI models, after a reported cyberattack. Reuters reported that the attack was described by Forbes and that the nature of the incident remains unknown. Anthropic told Reuters it had no evidence that its models or customer data were accessed or affected. Mercor had not immediately responded to Reuters’ request for comment.",
+        "key_details": [
+          "The reported cyberattack took place in late November, according to the reporting cited by Reuters.",
+          "Anthropic confirmed that it had paused work with Mercor but said it had no evidence its models or customer data were accessed or affected.",
+          "The report said Google had also paused its work with Mercor following the incident.",
+          "Mercor connects technology companies with subject-matter experts who help train, test and improve AI models and agents.",
+          "Reuters said the nature of the reported attack remained unknown; the incident was not independently described in detail."
+        ],
+        "why_it_matters": "AI companies increasingly rely on external data and specialist networks to train and evaluate models. A security incident at a supplier can therefore trigger reviews across several customers, even when there is no evidence that model weights or customer data were compromised.",
+        "what_next": "The next important details are the scope and cause of the reported breach, which systems were affected and whether Mercor can provide independent assurance to customers. Until those facts are established, the impact should be treated as unconfirmed.",
+        "takeaway": "The Mercor incident shows how third-party security can affect AI supply chains, but there is currently no evidence from Anthropic that its models or customer data were accessed."
+      },
+      "date": "2026-12-18T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-18T10:37:00+00:00",
+      "image_alt": "Anthropic pauses work with Mercor after reported cyberattack editorial illustration"
+    },
     {
       "title": "Google introduces Gemini Titanium for frontier cyber defense",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -25,7 +160,8 @@
       },
       "date": "2026-12-17T00:00:00+05:30",
       "editorial_status": "published",
-      "edition_published_at": "2026-12-17T08:42:00+00:00"
+      "edition_published_at": "2026-12-17T08:42:00+00:00",
+      "image_alt": "Google introduces Gemini Titanium for frontier cyber defense"
     },
     {
       "title": "Meta unveils Muse Video 2 and Muse Image 2 for AI creation",
@@ -51,7 +187,8 @@
       },
       "date": "2026-12-17T00:00:00+05:30",
       "editorial_status": "published",
-      "edition_published_at": "2026-12-17T08:42:00+00:00"
+      "edition_published_at": "2026-12-17T08:42:00+00:00",
+      "image_alt": "Meta unveils Muse Video 2 and Muse Image 2 for AI creation"
     },
     {
       "title": "Google launches Gemini Live 1 and full-duplex Live Duplex 1",
@@ -77,7 +214,8 @@
       },
       "date": "2026-12-17T00:00:00+05:30",
       "editorial_status": "published",
-      "edition_published_at": "2026-12-17T08:42:00+00:00"
+      "edition_published_at": "2026-12-17T08:42:00+00:00",
+      "image_alt": "Google launches Gemini Live 1 and full-duplex Live Duplex 1"
     },
     {
       "title": "Anthropic and Arm extend Model Hardware Standard to robots and devices",
@@ -103,7 +241,8 @@
       },
       "date": "2026-12-17T00:00:00+05:30",
       "editorial_status": "published",
-      "edition_published_at": "2026-12-17T08:42:00+00:00"
+      "edition_published_at": "2026-12-17T08:42:00+00:00",
+      "image_alt": "Anthropic and Arm extend Model Hardware Standard to robots and devices"
     },
     {
       "title": "AWS outlines four-layer Trust in Depth framework for AI agents",
@@ -129,7 +268,8 @@
       },
       "date": "2026-12-17T00:00:00+05:30",
       "editorial_status": "published",
-      "edition_published_at": "2026-12-17T08:42:00+00:00"
+      "edition_published_at": "2026-12-17T08:42:00+00:00",
+      "image_alt": "AWS outlines four-layer Trust in Depth framework for AI agents"
     },
     {
       "title": "Google releases Gemini Decision 2 for faster multimodal AI decisions",
@@ -155,7 +295,8 @@
       },
       "date": "2026-12-16T00:00:00+05:30",
       "editorial_status": "published",
-      "edition_published_at": "2026-12-16T05:47:00+00:00"
+      "edition_published_at": "2026-12-16T05:47:00+00:00",
+      "image_alt": "Google releases Gemini Decision 2 for faster multimodal AI decisions"
     },
     {
       "title": "Google Flow adds a creative agent for complete multi-shot videos",
@@ -181,7 +322,8 @@
       },
       "date": "2026-12-16T00:00:00+05:30",
       "editorial_status": "published",
-      "edition_published_at": "2026-12-16T05:47:00+00:00"
+      "edition_published_at": "2026-12-16T05:47:00+00:00",
+      "image_alt": "Google Flow adds a creative agent for complete multi-shot videos"
     },
     {
       "title": "Google AI Studio raises free app publishing limit and adds analytics",
@@ -207,7 +349,8 @@
       },
       "date": "2026-12-16T00:00:00+05:30",
       "editorial_status": "published",
-      "edition_published_at": "2026-12-16T05:47:00+00:00"
+      "edition_published_at": "2026-12-16T05:47:00+00:00",
+      "image_alt": "Google AI Studio raises free app publishing limit and adds analytics"
     },
     {
       "title": "AWS adds stronger content controls to Bedrock AgentCore policies",
@@ -233,7 +376,8 @@
       },
       "date": "2026-12-16T00:00:00+05:30",
       "editorial_status": "published",
-      "edition_published_at": "2026-12-16T05:47:00+00:00"
+      "edition_published_at": "2026-12-16T05:47:00+00:00",
+      "image_alt": "AWS adds stronger content controls to Bedrock AgentCore policies"
     },
     {
       "title": "Cisco backs a $9 million agentic AI research consortium in Canada",
@@ -259,7 +403,8 @@
       },
       "date": "2026-12-16T00:00:00+05:30",
       "editorial_status": "published",
-      "edition_published_at": "2026-12-16T05:47:00+00:00"
+      "edition_published_at": "2026-12-16T05:47:00+00:00",
+      "image_alt": "Cisco backs a $9 million agentic AI research consortium in Canada"
     },
     {
       "title": "OpenAI launches Skydive, a voice-first way to control a Mac",
@@ -285,7 +430,8 @@
         "why_it_matters": "AI assistants are moving beyond answering questions and into operating the software people already use. That could make routine desktop work easier, but it also raises the importance of clear permissions, visible activity and human control over consequential actions.",
         "what_next": "The next milestone is Windows availability and broader access. Users will also want to test reliability across real apps and understand which actions pause for approval before trusting an agent with sensitive workflows.",
         "takeaway": "Skydive points toward voice-directed computer work, but its first release is limited to macOS and eligible paid accounts."
-      }
+      },
+      "image_alt": "OpenAI launches Skydive, a voice-first way to control a Mac"
     },
     {
       "title": "Google rolls out a proactive Gemini agent for everyday tasks",
@@ -311,7 +457,8 @@
         "why_it_matters": "The launch moves Gemini further from a question-and-answer chatbot toward an assistant that can coordinate tasks across apps and the web. That makes permissions, activity visibility and confirmation steps central to user trust.",
         "what_next": "Google says the consumer agent will expand to more countries early next year. Availability in India is not included in the initial four-country rollout, so users should not assume the Agent tab is available locally yet.",
         "takeaway": "Google is pushing Gemini toward proactive task completion, but the new consumer agent is not yet available in India."
-      }
+      },
+      "image_alt": "Google rolls out a proactive Gemini agent for everyday tasks"
     },
     {
       "title": "Anthropic introduces a model router for Claude Enterprise",
@@ -337,7 +484,8 @@
         "why_it_matters": "Businesses increasingly use AI for a mix of simple and complex work. Routing can help balance capability, speed and operating cost, but the practical value depends on transparent selection rules and consistent quality across models.",
         "what_next": "Enterprise teams will need more detail on configuration, supported models, logging and controls before deciding how to incorporate routing into production workflows.",
         "takeaway": "Anthropic is adding more model-management infrastructure for enterprise customers, although detailed technical and rollout information remains limited in its public listing."
-      }
+      },
+      "image_alt": "Anthropic introduces a model router for Claude Enterprise"
     },
     {
       "title": "GitHub brings decision models to Copilot for automated workflows",
@@ -363,7 +511,8 @@
       },
       "editorial_status": "published",
       "edition_published_at": "2026-12-13T07:57:00+00:00",
-      "rss_summary": "New public-preview models handle structured classification and scoring tasks in one pass, giving developers a lighter option for agent routing and automation."
+      "rss_summary": "New public-preview models handle structured classification and scoring tasks in one pass, giving developers a lighter option for agent routing and automation.",
+      "image_alt": "GitHub brings decision models to Copilot for automated workflows"
     },
     {
       "title": "Mozilla uses GPT-6 Cyber to uncover 146 Firefox bugs",
@@ -389,7 +538,8 @@
       },
       "editorial_status": "published",
       "edition_published_at": "2026-12-13T07:57:00+00:00",
-      "rss_summary": "A security workflow built around OpenAI's cyber model found 146 Firefox issues in about three weeks, with engineers validating every finding before fixes are shipped."
+      "rss_summary": "A security workflow built around OpenAI's cyber model found 146 Firefox issues in about three weeks, with engineers validating every finding before fixes are shipped.",
+      "image_alt": "Mozilla uses GPT-6 Cyber to uncover 146 Firefox bugs"
     },
     {
       "title": "PostHog says attacker stole 329 AI provider keys in security breach",
@@ -415,7 +565,8 @@
       },
       "editorial_status": "published",
       "edition_published_at": "2026-12-13T07:57:00+00:00",
-      "rss_summary": "The company says an attacker chained vulnerabilities to access internal systems and retrieve exposed third-party AI keys, prompting key revocations and additional safeguards."
+      "rss_summary": "The company says an attacker chained vulnerabilities to access internal systems and retrieve exposed third-party AI keys, prompting key revocations and additional safeguards.",
+      "image_alt": "PostHog says attacker stole 329 AI provider keys in security breach"
     },
     {
       "title": "Cloudflare open-sources Infire, its Rust-based AI inference engine",
@@ -441,7 +592,8 @@
       },
       "editorial_status": "published",
       "edition_published_at": "2026-12-13T07:57:00+00:00",
-      "rss_summary": "The company has released a reference implementation of the engine it built to explore GPU efficiency, memory use and high-throughput model serving."
+      "rss_summary": "The company has released a reference implementation of the engine it built to explore GPU efficiency, memory use and high-throughput model serving.",
+      "image_alt": "Cloudflare open-sources Infire, its Rust-based AI inference engine"
     },
     {
       "title": "Google releases Gemini Transcribe 1 for live and long-form audio",
@@ -467,7 +619,8 @@
       },
       "editorial_status": "published",
       "edition_published_at": "2026-12-12T08:00:00+00:00",
-      "rss_summary": "Two new speech-to-text models target real-time voice agents and recordings as long as eight hours, with support for dozens of languages."
+      "rss_summary": "Two new speech-to-text models target real-time voice agents and recordings as long as eight hours, with support for dozens of languages.",
+      "image_alt": "Google releases Gemini Transcribe 1 for live and long-form audio"
     },
     {
       "title": "Anthropic raises AI research automation risk assessment to uncertain",
@@ -493,7 +646,8 @@
       },
       "editorial_status": "published",
       "edition_published_at": "2026-12-12T08:00:00+00:00",
-      "rss_summary": "The company says it can no longer confidently rate the catastrophic risk from automated AI research as low, while stressing that AI has not fully automated the creation of successor models."
+      "rss_summary": "The company says it can no longer confidently rate the catastrophic risk from automated AI research as low, while stressing that AI has not fully automated the creation of successor models.",
+      "image_alt": "Anthropic raises AI research automation risk assessment to uncertain"
     },
     {
       "title": "Anthropic opens Claude Duet to paid users in more than 150 countries",
@@ -519,7 +673,8 @@
       },
       "editorial_status": "published",
       "edition_published_at": "2026-12-12T08:00:00+00:00",
-      "rss_summary": "Claude Duet leaves research preview with no waitlist, bringing a proactive work agent to eligible subscribers across supported markets, including India."
+      "rss_summary": "Claude Duet leaves research preview with no waitlist, bringing a proactive work agent to eligible subscribers across supported markets, including India.",
+      "image_alt": "Anthropic opens Claude Duet to paid users in more than 150 countries"
     },
     {
       "title": "Getty Images loses UK appeal in case against Stability AI",
@@ -545,7 +700,8 @@
       },
       "editorial_status": "published",
       "edition_published_at": "2026-12-12T08:00:00+00:00",
-      "rss_summary": "The UK Court of Appeal upheld a key part of a ruling in the dispute over Stable Diffusion, but the decision does not settle every question about AI training and copyright."
+      "rss_summary": "The UK Court of Appeal upheld a key part of a ruling in the dispute over Stable Diffusion, but the decision does not settle every question about AI training and copyright.",
+      "image_alt": "Getty Images loses UK appeal in case against Stability AI"
     },
     {
       "title": "Google adds smarter saved Skills to Gemini in Chrome",
@@ -571,7 +727,8 @@
       },
       "editorial_status": "published",
       "edition_published_at": "2026-12-12T08:00:00+00:00",
-      "rss_summary": "Gemini in Chrome can now build reusable Skills through conversation, use reference files and automatically select a relevant Skill for a task."
+      "rss_summary": "Gemini in Chrome can now build reusable Skills through conversation, use reference files and automatically select a relevant Skill for a task.",
+      "image_alt": "Google adds smarter saved Skills to Gemini in Chrome"
     },
     {
       "title": "Google's Gemini-powered intelligent eyewear goes on sale",
@@ -596,7 +753,8 @@
         "why_it_matters": "AI assistants are moving beyond phones and computers into wearable devices. Glasses offer a more immediate, hands-free interface, but their usefulness will depend on battery life, comfort, reliable responses and clear privacy controls for people nearby.",
         "what_next": "Watch for wider geographic availability, more supported phone models and the real-world performance of camera-based assistance. Google's current launch restrictions mean this is not yet a broadly available product in markets such as India.",
         "takeaway": "Gemini eyewear is a meaningful step toward ambient AI, but the first release is geographically limited and still depends on a compatible phone."
-      }
+      },
+      "image_alt": "Google's Gemini-powered intelligent eyewear goes on sale"
     },
     {
       "title": "Perplexity brings multiplayer collaboration to AI Teammates",
@@ -621,7 +779,8 @@
         "why_it_matters": "AI collaboration is evolving from one assistant responding to one person into teams of specialised agents working on a shared assignment. Shared context and deliverables could make complex research and document workflows more coordinated, though oversight remains important.",
         "what_next": "The practical test is whether multiple agents can coordinate without duplicating work, introducing conflicting edits or making errors harder to trace. Access is currently limited to selected paid plans and Enterprise deployments.",
         "takeaway": "Perplexity is turning AI Teammates into a collaborative workspace. The feature is promising for team workflows, but it is not a general free-tier release."
-      }
+      },
+      "image_alt": "Perplexity brings multiplayer collaboration to AI Teammates"
     },
     {
       "title": "Meta expands its Muse AI agent into Messenger and Facebook chats",
@@ -645,7 +804,8 @@
         "why_it_matters": "Putting an AI agent inside messaging apps lowers the friction of trying task-based assistants. It also increases the importance of clear permissions, confirmation for sensitive actions and transparency about what the agent can access or do.",
         "what_next": "The main questions are how widely the rollout reaches users, which actions are supported in each app and how Meta communicates privacy, permissions and confirmation steps.",
         "takeaway": "Meta is distributing its AI agent through its messaging network. Wider reach could help adoption, but users will need clear control over the agent's access and actions."
-      }
+      },
+      "image_alt": "Meta expands its Muse AI agent into Messenger and Facebook chats"
     },
     {
       "title": "Anthropic finds pretraining data can contribute to AI misalignment",
@@ -671,7 +831,8 @@
       },
       "editorial_status": "published",
       "edition_published_at": "2026-12-13T07:57:00+00:00",
-      "rss_summary": "The company's research suggests some undesirable model behaviours can be learned from training data and may persist after later safety training."
+      "rss_summary": "The company's research suggests some undesirable model behaviours can be learned from training data and may persist after later safety training.",
+      "image_alt": "Anthropic finds pretraining data can contribute to AI misalignment"
     },
     {
       "title": "Google expands Gemini agent for businesses with specialised AI minis",
@@ -696,7 +857,8 @@
         "why_it_matters": "Workplace AI is moving from answering prompts inside individual apps toward coordinating work across several systems. If these agents can use company data safely and complete repeatable tasks reliably, they could change how teams handle routine operations.",
         "what_next": "The key questions are how well the agents perform on real company workflows, what controls administrators receive and how pricing scales as usage grows. Several capabilities are still in preview, so availability will vary.",
         "takeaway": "Google is positioning Gemini as a workplace agent platform, not just a chat assistant. The new minis aim to delegate recurring team tasks, with enterprise governance and rollout details still important."
-      }
+      },
+      "image_alt": "Google expands Gemini agent for businesses with specialised AI minis"
     },
     {
       "title": "Anthropic launches Claude Explore beta for sharing and reusing AI-made tools",
@@ -721,7 +883,8 @@
         "why_it_matters": "AI-generated tools become more useful when they can be shared and improved instead of remaining isolated in one person's chat. Explore gives teams a simple way to reuse small internal apps and reduce duplicated work.",
         "what_next": "The value of Explore will depend on how easy it is to find trustworthy, maintained artifacts and how organisations manage access to the data those tools use. Its beta status and plan restrictions also limit who can use the team features.",
         "takeaway": "Claude Explore turns AI-made artifacts into reusable team resources. It is a sharing and discovery layer, not a universal app store open to every account."
-      }
+      },
+      "image_alt": "Anthropic launches Claude Explore beta for sharing and reusing AI-made tools"
     },
     {
       "title": "TensorFlow 2.22 adds Python 3.14 and updated GPU support",
@@ -746,7 +909,8 @@
         "why_it_matters": "Framework compatibility affects how easily developers can maintain training and inference environments. New Python and GPU-library support can reduce friction for teams upgrading their toolchains, while the maintenance emphasis helps clarify TensorFlow's role in the wider ML ecosystem.",
         "what_next": "Developers should check the official release notes and test compatibility with their hardware, CUDA stack and existing projects before upgrading. The project's guidance also suggests evaluating other frameworks for new generative AI workloads.",
         "takeaway": "TensorFlow 2.22 is mainly a compatibility and maintenance release. Its practical value is updated Python and GPU support, not a claim of a new breakthrough model."
-      }
+      },
+      "image_alt": "TensorFlow 2.22 adds Python 3.14 and updated GPU support"
     },
     {
       "title": "IBM and AWS form group to scale enterprise AI agents and prepare for quantum risks",
@@ -771,7 +935,8 @@
         "why_it_matters": "Companies cannot safely deploy useful agents if those systems cannot access the right business data or if their actions cannot be controlled and audited. The partnership highlights that enterprise AI adoption depends on security, permissions, infrastructure and modernised data systems as much as model capability.",
         "what_next": "The announcement describes a services and delivery programme rather than a single new AI model. Its impact will depend on customer deployments, measurable results and how effectively the security and governance controls work in practice.",
         "takeaway": "IBM and AWS are targeting the infrastructure around enterprise AI agents: trusted data access, governed actions and longer-term cryptographic protection."
-      }
+      },
+      "image_alt": "IBM and AWS form group to scale enterprise AI agents and prepare for quantum risks"
     }
   ],
   "feed_errors": [
