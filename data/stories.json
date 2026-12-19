@@ -1,6 +1,114 @@
 {
-  "generated_at": "2026-12-18T10:37:00+00:00",
+  "generated_at": "2026-12-19T19:02:00+00:00",
   "stories": [
+    {
+      "title": "Google introduces Gemini Helium for faster, lower-cost AI workflows",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "Google DeepMind",
+      "category": "AI Models",
+      "slug": "google-introduces-gemini-helium-for-fast-high-volume-ai-workflows-20dec26a",
+      "rss_summary": "Google has introduced Gemini Helium, a model designed for high-volume coding and agent workflows, with a one-million-token context window and lower latency and cost.",
+      "editorial": {
+        "headline": "Google introduces Gemini Helium for faster, lower-cost AI workflows",
+        "dek": "The new model targets coding, parallel agents and everyday tasks, with Google reporting faster execution and lower token use than Gemini Hydrogen.",
+        "what_happened": "Google has introduced Gemini Helium, a model built for high-volume workloads that need fast responses across coding, multi-step tasks and agent workflows. The company says Helium delivers stronger performance at lower latency and cost than Gemini Hydrogen. It is rolling out through the Gemini API, Google AI Studio, Google Antigravity, the Gemini app and selected Google Search experiences.",
+        "key_details": [
+          "Google says Helium matches Gemini Hydrogen’s top intelligence score at its default thinking setting while using more than 40% fewer output tokens.",
+          "In Google's internal live-coding tests, Helium reduced estimated costs by 20% to 30% at medium thinking and completed coding turns up to twice as fast at the xhigh setting.",
+          "The model has a one-million-token context window and is priced at $1.50 per million input tokens and $7.50 per million output tokens.",
+          "Google says Helium is available through the Gemini API and Google AI Studio, with consumer and enterprise rollouts across supported products.",
+          "The benchmark and performance figures are reported by Google; independent testing will be needed to establish how they translate to different workloads."
+        ],
+        "why_it_matters": "Fast, lower-cost models can make it more practical to run agents repeatedly, split work among subagents and automate routine coding or business tasks. The trade-off is whether speed and cost gains hold up without sacrificing accuracy, security or the ability to follow instructions.",
+        "what_next": "Developers will compare Helium with other fast models on their own codebases and workflows. Availability may vary by product, subscription and region, so users should check the relevant Google product before planning around it.",
+        "takeaway": "Gemini Helium is Google's new efficiency-focused model for frequent AI tasks, with a one-million-token context window and company-reported improvements in speed and cost."
+      },
+      "date": "2026-12-20T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-19T19:02:00+00:00",
+      "image_alt": "Abstract visual of a luminous AI processing core with fast orbital data paths, representing Gemini Helium"
+    },
+    {
+      "title": "Anthropic expands Claude safeguards for AI pretraining research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "Anthropic",
+      "category": "AI Safety",
+      "slug": "anthropic-expands-claude-safeguards-for-ai-pretraining-research-20dec26b",
+      "rss_summary": "Anthropic says its next Opus model will block pretraining research requests and that training changes will slow public models' progress in large-language-model research.",
+      "editorial": {
+        "headline": "Anthropic expands Claude safeguards for AI pretraining research",
+        "dek": "The company plans to restrict pretraining assistance in its next Opus model and slow how quickly public models improve at LLM research and development.",
+        "what_happened": "Anthropic says it is expanding safeguards on Claude’s ability to assist with research into building large language models. Starting with its next Opus model, the company plans to block requests about pretraining, the first stage of creating an LLM. It also says it has changed how publicly released models are trained so they improve more slowly in LLM research and development. Anthropic says the measures are intended to keep public models from advancing substantially beyond Claude Opus 5.5 in this area.",
+        "key_details": [
+          "The new pretraining-related blocks are planned for Anthropic’s next Opus model, rather than all current Claude models.",
+          "Anthropic says the restrictions do not target machine-learning work on non-LLM systems such as recommendation, financial or fraud-prevention models.",
+          "The company says some legitimate LLM-training requests may be incorrectly blocked, and users will be told when a safeguard is applied.",
+          "Anthropic identifies algorithmic improvements that reduce the computing needed to train models, known as compute multipliers, as a key concern because ideas can spread more easily than specialised chips.",
+          "The company says its internal research models will not have the same limits."
+        ],
+        "why_it_matters": "The announcement makes AI research assistance itself a focus of safety policy. If models help researchers discover more efficient training methods, they could accelerate the development of future systems. Restricting that help may reduce some risks, but it can also frustrate legitimate researchers and customers.",
+        "what_next": "The main questions are how narrowly the blocks work, how often they affect legitimate research and whether the restrictions meaningfully slow risky capability gains. Anthropic says the measures will be visible to users and may evolve as it learns from deployment.",
+        "takeaway": "Anthropic is adding targeted limits on Claude’s help with LLM pretraining research, while saying ordinary machine-learning work outside LLM training is not the focus."
+      },
+      "date": "2026-12-20T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-19T19:02:00+00:00",
+      "image_alt": "Abstract layered shield and neural circuit illustration representing safeguards around AI research"
+    },
+    {
+      "title": "Microsoft brings quantum-safe encryption target forward to 2027",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+      "source": "Microsoft Security",
+      "category": "Cybersecurity",
+      "slug": "microsoft-brings-quantum-safe-encryption-target-forward-to-2027-20dec26c",
+      "rss_summary": "Microsoft has moved its target for transitioning critical products and services to hybrid post-quantum cryptography from 2029 to the end of 2027, citing new AI-related concerns.",
+      "editorial": {
+        "headline": "Microsoft brings quantum-safe encryption target forward to 2027",
+        "dek": "Microsoft says AI advances have increased the urgency of modernising cryptography, moving its target for critical products and services two years earlier.",
+        "what_happened": "Microsoft has moved its target for transitioning critical products and services to hybrid cryptography, which combines traditional methods with post-quantum algorithms, from 2029 to the end of 2027. The company says recent AI research has increased concern that new techniques could expose weaknesses in the mathematics behind widely used encryption. Microsoft is also joining the Linux Foundation’s Post-Quantum Cryptography Alliance to support industry-wide standards.",
+        "key_details": [
+          "Microsoft says its new target for critical products and services is the end of 2027, two years earlier than its previous 2029 target.",
+          "Hybrid cryptography combines established algorithms with post-quantum cryptographic methods designed to withstand attacks from future quantum computers.",
+          "Microsoft says it will publish a more detailed transition roadmap in late January 2027.",
+          "The company plans new tools in early 2027 to help organisations find cryptographic assets, assess risks and prioritise upgrades.",
+          "The announcement does not mean current encryption has been broken; it reflects a precautionary response to emerging risks and the long lead time needed for infrastructure upgrades."
+        ],
+        "why_it_matters": "Encryption protects data, identities, software updates and network connections across the internet. Large organisations may need years to identify every system that depends on older cryptography, so bringing the deadline forward signals that preparation should begin before a practical threat is demonstrated.",
+        "what_next": "Organisations will need to inventory their cryptographic dependencies, follow standards from NIST and industry groups, and plan staged upgrades. Microsoft says it will provide more details in January 2027.",
+        "takeaway": "Microsoft is accelerating its quantum-safe migration plan, but the announcement is a readiness push—not evidence that today's encryption has already been cracked."
+      },
+      "date": "2026-12-20T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-19T19:02:00+00:00",
+      "image_alt": "Abstract quantum-safe encryption shield with geometric lattice and connected data nodes"
+    },
+    {
+      "title": "Anthropic releases Rattle, a language designed to verify AI-written code",
+      "url": "https://github.com/anthropics/rattle",
+      "source": "Anthropic / GitHub",
+      "category": "Developer Tools",
+      "slug": "anthropic-releases-rattle-language-to-verify-ai-written-code-20dec26d",
+      "rss_summary": "Anthropic has published Rattle, a Rust-like research-preview language designed to verify programs down to executable bytes, while warning that it is not security audited or ready for production.",
+      "editorial": {
+        "headline": "Anthropic releases Rattle, a language designed to verify AI-written code",
+        "dek": "The research preview pairs Rust-like syntax with formal proofs, aiming to make software correctness easier to establish as AI writes more code.",
+        "what_happened": "Anthropic has published Rattle, a Rust-like, dependently typed programming language designed to support end-to-end verification of software. The project aims to prove properties of programs down to the bytes executed by a target processor, rather than relying only on tests or code review. Anthropic presents formal verification as an important tool for a future in which large language models write much more software.",
+        "key_details": [
+          "Rattle is designed to support memory safety by default and proofs of functional correctness for larger systems.",
+          "The project includes a compiler, program logic, standard library and examples, alongside AnTT, a dependent type theory and proof assistant.",
+          "Anthropic says the compiler aims for debug builds up to 10 times faster than Rust and fast incremental builds; these are project goals, not independently established production results.",
+          "The source repository is published under the Apache 2.0 licence, subject to any folder-specific terms.",
+          "Anthropic labels Rattle a research preview, says it is not maintained or accepting contributions, and warns that it has not been security audited and should not be used for deployment or verification of untrusted or malicious code."
+        ],
+        "why_it_matters": "As AI coding tools generate larger changes, tests alone may not be enough for software where mistakes carry serious consequences. Formal verification attempts to prove that code satisfies stated properties, although it requires careful specifications and does not automatically make every program secure.",
+        "what_next": "The project is an early research artifact. Developers can inspect the code and documentation, but should follow Anthropic’s warning and avoid using it in production or for security-critical verification.",
+        "takeaway": "Rattle explores formal verification for AI-era software, but its research-preview status and explicit security warning make it unsuitable for production use today."
+      },
+      "date": "2026-12-20T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-19T19:02:00+00:00",
+      "image_alt": "Abstract code blocks connected to a mathematical proof seal, representing the Rattle verification language"
+    },
     {
       "title": "Mistral introduces Mistral 5 Nano and Flash open-weight models",
       "url": "https://mistral.ai/news/mistral-5/",
