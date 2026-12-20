@@ -6,7 +6,7 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "source": "Google DeepMind",
       "category": "AI Models",
-      "slug": "google-introduces-gemini-helium-for-fast-high-volume-ai-workflows-20dec26a",
+      "slug": "google-introduces-gemini-helium-for-faster-lower-cost-ai-workflows-d5f66f50",
       "rss_summary": "Google has introduced Gemini Helium, a model designed for high-volume coding and agent workflows, with a one-million-token context window and lower latency and cost.",
       "editorial": {
         "headline": "Google introduces Gemini Helium for faster, lower-cost AI workflows",
@@ -33,7 +33,7 @@
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "source": "Anthropic",
       "category": "AI Safety",
-      "slug": "anthropic-expands-claude-safeguards-for-ai-pretraining-research-20dec26b",
+      "slug": "anthropic-expands-claude-safeguards-for-ai-pretraining-research-d6aa18c5",
       "rss_summary": "Anthropic says its next Opus model will block pretraining research requests and that training changes will slow public models' progress in large-language-model research.",
       "editorial": {
         "headline": "Anthropic expands Claude safeguards for AI pretraining research",
@@ -60,7 +60,7 @@
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
       "source": "Microsoft Security",
       "category": "Cybersecurity",
-      "slug": "microsoft-brings-quantum-safe-encryption-target-forward-to-2027-20dec26c",
+      "slug": "microsoft-brings-quantum-safe-encryption-target-forward-to-2027-73bebdd0",
       "rss_summary": "Microsoft has moved its target for transitioning critical products and services to hybrid post-quantum cryptography from 2029 to the end of 2027, citing new AI-related concerns.",
       "editorial": {
         "headline": "Microsoft brings quantum-safe encryption target forward to 2027",
@@ -87,7 +87,7 @@
       "url": "https://github.com/anthropics/rattle",
       "source": "Anthropic / GitHub",
       "category": "Developer Tools",
-      "slug": "anthropic-releases-rattle-language-to-verify-ai-written-code-20dec26d",
+      "slug": "anthropic-releases-rattle-a-language-designed-to-verify-ai-written-cod-496e24f3",
       "rss_summary": "Anthropic has published Rattle, a Rust-like research-preview language designed to verify programs down to executable bytes, while warning that it is not security audited or ready for production.",
       "editorial": {
         "headline": "Anthropic releases Rattle, a language designed to verify AI-written code",
@@ -810,110 +810,6 @@
       "edition_published_at": "2026-12-12T08:00:00+00:00",
       "rss_summary": "The UK Court of Appeal upheld a key part of a ruling in the dispute over Stable Diffusion, but the decision does not settle every question about AI training and copyright.",
       "image_alt": "Getty Images loses UK appeal in case against Stability AI"
-    },
-    {
-      "title": "Google adds smarter saved Skills to Gemini in Chrome",
-      "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
-      "source": "Google",
-      "category": "Products",
-      "date": "2026-12-10T00:00:00+05:30",
-      "slug": "google-adds-smarter-saved-skills-to-gemini-in-chrome-4d5c747c",
-      "editorial": {
-        "headline": "Google adds smarter saved Skills to Gemini in Chrome",
-        "dek": "Gemini in Chrome can now build reusable Skills through conversation, use reference files and automatically select a relevant Skill for a task.",
-        "what_happened": "Google has announced three updates to Skills in Gemini in Chrome. Users can attach reference files to saved instructions, ask Gemini to create a Skill through a conversation and allow Chrome to automatically apply a suitable saved Skill when it matches the current task.",
-        "key_details": [
-          "Reference files can provide extra context such as a style guide, checklist or research template.",
-          "Users can describe a repeatable task in a chat and ask Gemini to turn it into a reusable Skill.",
-          "Gemini can automatically apply a saved Skill when it is relevant to the page and the user's request.",
-          "Users can turn automatic use on or off for individual Skills and still invoke them manually.",
-          "Google says the updates are rolling out on Chrome desktop in regions and languages where Gemini in Chrome is supported; confirmation is still required for sensitive actions."
-        ],
-        "why_it_matters": "Reusable instructions can reduce repetitive prompting and help people apply consistent processes while browsing. Automatic selection makes the assistant more convenient, but users should review saved instructions and keep control over when they run.",
-        "what_next": "The rollout is gradual, so availability will vary. Users should check Chrome's Skills settings and review which Skills can activate automatically.",
-        "takeaway": "Gemini in Chrome is moving toward reusable, context-aware workflows. The new controls matter because saved instructions can influence how the assistant handles future tasks."
-      },
-      "editorial_status": "published",
-      "edition_published_at": "2026-12-12T08:00:00+00:00",
-      "rss_summary": "Gemini in Chrome can now build reusable Skills through conversation, use reference files and automatically select a relevant Skill for a task.",
-      "image_alt": "Google adds smarter saved Skills to Gemini in Chrome"
-    },
-    {
-      "title": "Google's Gemini-powered intelligent eyewear goes on sale",
-      "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
-      "source": "Google",
-      "category": "Products",
-      "date": "2026-12-10T00:00:00+05:30",
-      "editorial_status": "published",
-      "edition_published_at": "2026-12-11T04:45:00+00:00",
-      "slug": "google-s-gemini-powered-intelligent-eyewear-goes-on-sale-434949cb",
-      "editorial": {
-        "headline": "Google's Gemini-powered intelligent eyewear goes on sale",
-        "dek": "Google's new smart glasses are now available through selected retail partners, bringing hands-free Gemini assistance into everyday settings.",
-        "what_happened": "Google says its intelligent eyewear, developed with Samsung and fashion partners Gentle Monster and Warby Parker, went on sale on December 10. The glasses pair with a compatible phone and let users interact with Gemini hands-free, including asking questions about what the camera sees and receiving spoken assistance.",
-        "key_details": [
-          "The first retail launch is through Gentle Monster and Warby Parker online and in selected stores.",
-          "Gemini can provide hands-free answers and use the glasses' camera to understand what the wearer is looking at.",
-          "Google describes additional integrations for services such as Audible, Uber and Calm when paired with compatible Pixel or Galaxy phones.",
-          "At launch, Google says use is limited to supported Google accounts in the United States and South Korea, with a compatible adult account and phone required.",
-          "Google highlights privacy controls and says more features are planned for next year."
-        ],
-        "why_it_matters": "AI assistants are moving beyond phones and computers into wearable devices. Glasses offer a more immediate, hands-free interface, but their usefulness will depend on battery life, comfort, reliable responses and clear privacy controls for people nearby.",
-        "what_next": "Watch for wider geographic availability, more supported phone models and the real-world performance of camera-based assistance. Google's current launch restrictions mean this is not yet a broadly available product in markets such as India.",
-        "takeaway": "Gemini eyewear is a meaningful step toward ambient AI, but the first release is geographically limited and still depends on a compatible phone."
-      },
-      "image_alt": "Google's Gemini-powered intelligent eyewear goes on sale"
-    },
-    {
-      "title": "Perplexity brings multiplayer collaboration to AI Teammates",
-      "url": "https://www.perplexity.ai/",
-      "source": "Perplexity",
-      "category": "Products",
-      "date": "2026-12-10T00:00:00+05:30",
-      "editorial_status": "published",
-      "edition_published_at": "2026-12-11T04:45:00+00:00",
-      "slug": "perplexity-brings-multiplayer-collaboration-to-ai-teammates-bd687578",
-      "editorial": {
-        "headline": "Perplexity brings multiplayer collaboration to AI Teammates",
-        "dek": "Several AI teammates can now work inside one shared project, splitting tasks and editing the same deliverables alongside human coworkers.",
-        "what_happened": "Perplexity has introduced a multiplayer mode for Teammates. Instead of assigning a task to one AI teammate, users can add several agents to the same Project, give them different instructions and let them coordinate work while sharing context and files.",
-        "key_details": [
-          "Multiple Teammates can work in the same chat and hand tasks to one another.",
-          "Each teammate can have its own instructions and tools, allowing work to be divided by role.",
-          "Human coworkers invited to a Project and the AI teammates can work from and edit shared files and artifacts.",
-          "Perplexity says the feature is available on the web for Max subscribers and Enterprise teams with Teammates enabled.",
-          "Enterprise administrators control whether the Teammates feature is enabled for their organisation."
-        ],
-        "why_it_matters": "AI collaboration is evolving from one assistant responding to one person into teams of specialised agents working on a shared assignment. Shared context and deliverables could make complex research and document workflows more coordinated, though oversight remains important.",
-        "what_next": "The practical test is whether multiple agents can coordinate without duplicating work, introducing conflicting edits or making errors harder to trace. Access is currently limited to selected paid plans and Enterprise deployments.",
-        "takeaway": "Perplexity is turning AI Teammates into a collaborative workspace. The feature is promising for team workflows, but it is not a general free-tier release."
-      },
-      "image_alt": "Perplexity brings multiplayer collaboration to AI Teammates"
-    },
-    {
-      "title": "Meta expands its Muse AI agent into Messenger and Facebook chats",
-      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-      "source": "TechCrunch",
-      "category": "Industry",
-      "date": "2026-12-10T00:00:00+05:30",
-      "editorial_status": "published",
-      "edition_published_at": "2026-12-11T04:45:00+00:00",
-      "slug": "meta-expands-its-muse-ai-agent-into-messenger-and-facebook-chats-e4763cf4",
-      "editorial": {
-        "headline": "Meta expands its Muse AI agent into Messenger and Facebook chats",
-        "dek": "Meta is bringing its personal AI agent into familiar messaging surfaces, making task-oriented assistance available without a separate standalone app.",
-        "what_happened": "Meta has expanded Muse, its personal AI agent, into Messenger chats and Facebook. The move follows its earlier arrival in Instagram direct messages and WhatsApp, extending access through apps people already use to communicate.",
-        "key_details": [
-          "Muse can be reached inside Messenger and Facebook rather than requiring users to open a separate assistant app.",
-          "The expansion follows Muse's earlier availability across Instagram messaging and WhatsApp.",
-          "Meta positions Muse as an agent designed to help with tasks, not only answer questions.",
-          "The feature's availability and supported actions may vary by market and account as the rollout progresses."
-        ],
-        "why_it_matters": "Putting an AI agent inside messaging apps lowers the friction of trying task-based assistants. It also increases the importance of clear permissions, confirmation for sensitive actions and transparency about what the agent can access or do.",
-        "what_next": "The main questions are how widely the rollout reaches users, which actions are supported in each app and how Meta communicates privacy, permissions and confirmation steps.",
-        "takeaway": "Meta is distributing its AI agent through its messaging network. Wider reach could help adoption, but users will need clear control over the agent's access and actions."
-      },
-      "image_alt": "Meta expands its Muse AI agent into Messenger and Facebook chats"
     }
   ],
   "feed_errors": [
