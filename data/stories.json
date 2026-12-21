@@ -1,6 +1,142 @@
 {
-  "generated_at": "2026-12-19T19:02:00+00:00",
+  "generated_at": "2026-12-21T05:55:00+00:00",
   "stories": [
+    {
+      "title": "OpenAI introduces GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "source": "OpenAI",
+      "category": "AI Models",
+      "slug": "openai-introduces-gpt-live-12-with-full-duplex-video-21dec26a",
+      "rss_summary": "OpenAI has introduced GPT-Live-1.2, a real-time voice model that can listen, speak and process live video simultaneously, including camera and screen sharing.",
+      "date": "2026-12-18T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-21T05:55:00+00:00",
+      "image_alt": "Abstract real-time AI interface with a central camera lens, audio wave rings and live visual signal paths",
+      "editorial": {
+        "headline": "OpenAI introduces GPT-Live-1.2 with full-duplex video",
+        "dek": "The new real-time model can listen, speak and see at once, bringing live video understanding to ChatGPT voice conversations and the developer API.",
+        "what_happened": "OpenAI has introduced GPT-Live-1.2, an updated real-time voice model that can process audio and video simultaneously. Unlike a system that waits for a person to finish speaking before responding, the full-duplex design can keep listening and speaking while interpreting live video. OpenAI says the model can use a phone camera feed or shared screen during ChatGPT voice conversations, and developers can access the model through the API.",
+        "key_details": [
+          "GPT-Live-1.2 extends the earlier full-duplex audio architecture to live video, allowing the model to listen, speak and see at the same time.",
+          "In ChatGPT, users can share live video or their phone screen during voice conversations on supported mobile devices.",
+          "OpenAI describes uses such as troubleshooting hardware, reading and translating visible text, and giving real-time visual feedback.",
+          "The API release includes full-duplex video capabilities and 10 new voices across Turkish, Mandarin, Spanish, Korean, Egyptian Arabic and Indian English, bringing the API voice selection to 40.",
+          "OpenAI says the model improves instruction following, interruption handling, speaker tracking and naturalness; these are company-reported improvements."
+        ],
+        "why_it_matters": "Real-time multimodal interaction changes voice AI from a question-and-answer interface into something that can respond to a changing scene. That could help with accessibility, hands-on troubleshooting and live assistance, while making privacy, consent and safe handling of camera or screen data especially important.",
+        "what_next": "The key tests will be reliability in noisy environments, latency during live video, and how well the system handles sensitive information visible on screen. API developers will also assess whether the new interaction style works consistently across languages and devices.",
+        "takeaway": "GPT-Live-1.2 brings simultaneous audio and video understanding to OpenAI's real-time model family, with consumer and developer availability subject to supported platforms."
+      }
+    },
+    {
+      "title": "Anthropic shares Claude-generated biology leads and offers up to $100 million in grants",
+      "url": "https://www.anthropic.com/conjectures",
+      "source": "Anthropic",
+      "category": "AI Research",
+      "slug": "anthropic-shares-claude-biology-conjectures-and-grants-21dec26b",
+      "rss_summary": "Anthropic has published a curated catalog of several hundred biology conjectures surfaced by teams of Claude agents and says it will offer up to $100 million in grants for experimental follow-up.",
+      "date": "2026-12-17T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-21T05:55:00+00:00",
+      "image_alt": "Abstract DNA double helix surrounded by connected molecular nodes and a glowing research cell",
+      "editorial": {
+        "headline": "Anthropic shares Claude-generated biology leads and offers up to $100 million in grants",
+        "dek": "Thousands of AI agents searched public biological data for unusual patterns; Anthropic is publishing selected leads for scientists to test, not presenting them as proven discoveries.",
+        "what_happened": "Anthropic has published Claude Conjectures, an open catalog of several hundred promising research leads selected from tens of thousands of candidate patterns found by teams of Claude agents. Over two months, the agents examined public genomics and protein-structure data with guidance from Anthropic scientists. The company says it will provide up to $100 million in grants so researchers can investigate the most promising ideas experimentally.",
+        "key_details": [
+          "The catalog spans biology, including possible unusual genetic codes, overlooked genes, naturally occurring gene-editing mechanisms and patterns in RNA.",
+          "Anthropic says the agent teams critiqued candidate leads, checked supporting scientific literature and attempted to reproduce analyses before human scientists selected entries for the catalog.",
+          "The company says its own lab has preliminary evidence supporting four conjectures, but stresses that experiments are needed to establish whether the ideas are correct.",
+          "Anthropic is also releasing VIA-align, an open-source algorithm for comparing protein structures, and a public connector to its biological data resource.",
+          "The grant programme offers up to $100 million for scientists with relevant expertise to design and conduct follow-up experiments."
+        ],
+        "why_it_matters": "The project illustrates a possible new role for AI in science: scanning large public datasets for patterns that human researchers may not have prioritised. The value will depend on whether independent laboratories can reproduce the leads and turn them into useful biological knowledge.",
+        "what_next": "Researchers will need to test the catalog's claims experimentally, check whether some patterns are already known and publish reproducible results. Anthropic describes these entries as conjectures supported by evidence, not confirmed discoveries.",
+        "takeaway": "Claude helped generate a large set of biology research leads, but the scientific breakthrough—if there is one—will depend on experiments and independent verification."
+      }
+    },
+    {
+      "title": "OpenAI and Etched show AI models optimizing inference on unfamiliar chips",
+      "url": "https://openai.com/index/faster-inference-with-etched/",
+      "source": "OpenAI",
+      "category": "AI Infrastructure",
+      "slug": "openai-and-etched-show-ai-optimizing-inference-on-new-chips-21dec26c",
+      "rss_summary": "OpenAI says its models developed and optimized inference kernels for Etched's unfamiliar chip architecture, reaching 97% of the estimated hardware performance ceiling on one workload in 28 hours.",
+      "date": "2026-12-18T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-21T05:55:00+00:00",
+      "image_alt": "Abstract silicon accelerator chip with etched circuit paths and glowing inference data channels",
+      "editorial": {
+        "headline": "OpenAI and Etched show AI models optimizing inference on unfamiliar chips",
+        "dek": "In a collaboration with chip startup Etched, OpenAI says its models tuned software for unfamiliar hardware in hours, suggesting AI could speed up specialized chip optimization.",
+        "what_happened": "OpenAI has described a collaboration with chip startup Etched in which its models wrote and optimized inference software for Etched's hardware architecture, which OpenAI says was absent from the models' training data. Given the architecture documentation, the models produced a numerically accurate kernel for a Kimi-K3 workload and tuned it using measured performance feedback. OpenAI says the work demonstrates how AI systems may help engineers adapt software to new hardware more quickly.",
+        "key_details": [
+          "OpenAI says its models optimized a Kimi-K3 Gated MLA kernel to 97% of the estimated hardware performance ceiling, known as roofline, in 28 hours.",
+          "For an already optimized Kimi-K3 implementation, OpenAI reports a 14.2% increase in prefill throughput per chip on Etched hardware.",
+          "The company also reports decode-performance gains for DeepSeek-V3.1 of 27% at concurrency 1, 49% at concurrency 16 and 116% at concurrency 256.",
+          "OpenAI says the optimized kernels maintained very high output similarity to the original implementations in its tests.",
+          "These are early results published by OpenAI; they do not establish that AI can replace hardware engineers or deliver the same gains across all chips and workloads."
+        ],
+        "why_it_matters": "Inference speed and cost are major constraints for large AI services. If models can help optimize kernels for unfamiliar hardware, chip makers and AI labs may be able to use new accelerators more efficiently and reduce some of the specialist engineering time required.",
+        "what_next": "The collaboration will need to be tested across more models, workloads and production conditions. Independent measurements will help determine whether the reported improvements hold beyond the specific benchmarks described by OpenAI.",
+        "takeaway": "The OpenAI-Etched work is an early example of AI-assisted chip optimization, with promising company-reported gains that still need broader validation."
+      }
+    },
+    {
+      "title": "Microsoft CEO warns AI is lowering the barrier to cyberattacks",
+      "url": "https://www.reuters.com/legal/litigation/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-2026-12-21/",
+      "source": "Reuters",
+      "category": "Cybersecurity",
+      "slug": "microsoft-ceo-warns-ai-is-lowering-barrier-to-cyberattacks-21dec26d",
+      "rss_summary": "Microsoft CEO Satya Nadella has warned that AI can help attackers identify vulnerabilities faster and urged technology firms to give defenders earlier, cheaper access to advanced AI security tools.",
+      "date": "2026-12-21T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-21T05:55:00+00:00",
+      "image_alt": "Abstract cybersecurity shield protecting a network of connected systems from incoming digital threat paths",
+      "editorial": {
+        "headline": "Microsoft CEO warns AI is lowering the barrier to cyberattacks",
+        "dek": "Satya Nadella says AI can help attackers find and exploit weaknesses faster, and argues that defenders need affordable access to advanced tools.",
+        "what_happened": "Microsoft CEO Satya Nadella has warned that increasingly capable AI systems are making cyberattacks easier to launch and harder to defend against. In comments reported by Reuters, he said AI can help identify software vulnerabilities and allow attackers to move faster than defenders can patch them. Nadella urged AI developers to give security teams earlier access to advanced tools while restricting malicious use, and called for defence systems that combine models from different providers.",
+        "key_details": [
+          "Nadella argued that AI is lowering the expertise and resources needed to carry out persistent cyberattacks.",
+          "He said businesses could face rising cybersecurity costs simply to maintain their current level of protection.",
+          "Nadella called for defenders to receive early, affordable access to advanced AI tools and for systems that can combine models from multiple providers.",
+          "Reuters reported that the Dutch Data Protection Authority had received reports of more than 500 data leaks in one week, compared with 2,500 during all of 2025.",
+          "The warning is an assessment from Microsoft's CEO; it does not mean every AI-assisted intrusion is autonomous or that every reported incident has been attributed to AI."
+        ],
+        "why_it_matters": "AI is becoming part of both offensive and defensive security workflows. If attackers can automate vulnerability discovery and reconnaissance, organisations may need faster patching, stronger monitoring and affordable tools that work across different model providers.",
+        "what_next": "Security teams will be watching whether AI-assisted attacks become more frequent and whether defensive AI tools can reduce response times without creating new risks. The debate is shifting toward who gets access to advanced capabilities and how those tools are governed.",
+        "takeaway": "Nadella's warning highlights a growing imbalance risk: AI may lower the cost of attacks, so defenders need equally capable and accessible protection."
+      }
+    },
+    {
+      "title": "OpenAI posts formal proof of the rank form of the Birch and Swinnerton-Dyer conjecture",
+      "url": "https://math.mit.edu/~drew/openai-bsd/",
+      "source": "MIT verification of OpenAI research",
+      "category": "AI Research",
+      "slug": "openai-posts-formal-proof-of-birch-swinnerton-dyer-rank-conjecture-21dec26e",
+      "rss_summary": "OpenAI has published a Lean-formalized proof of the rank form of the Birch and Swinnerton-Dyer conjecture; MIT mathematician Andrew Sutherland reports that all eight independent checks for that result passed.",
+      "date": "2026-12-19T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-21T05:55:00+00:00",
+      "image_alt": "Abstract mathematical elliptic curve with a geometric proof lattice and verification nodes",
+      "secondary_url": "https://github.com/openai/math/tree/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026",
+      "editorial": {
+        "headline": "OpenAI posts formal proof of the rank form of the Birch and Swinnerton-Dyer conjecture",
+        "dek": "MIT's independent Lean checks passed for the rank-equality result, but the refined formula remains unresolved and the result should not be mistaken for a completed prize claim.",
+        "what_happened": "OpenAI has published a formal proof addressing the rank-equality form of the Birch and Swinnerton-Dyer conjecture for elliptic curves over the rational numbers. The work was written in Lean, a proof-assistant system that allows mathematical statements and their proofs to be checked by software. MIT mathematician Andrew Sutherland independently checked exported proof results against separately constructed statements and reports that all eight checks for the BSD rank result passed.",
+        "key_details": [
+          "The result concerns the rank part of the conjecture: it relates the number of independent rational points on an elliptic curve to the order of vanishing of its L-function at 1.",
+          "MIT's Andrew Sutherland reports that all eight formal checks for the BSD rank result passed, as part of 48 checks across six related challenges.",
+          "The checks used independently built challenge statements and multiple Lean-based verification tools; this is stronger than relying only on OpenAI's own benchmark claims.",
+          "OpenAI's manuscript explicitly says it does not determine the leading coefficient in the full refined Birch and Swinnerton-Dyer formula in general.",
+          "The result is a major mathematical claim, but the scope of the proved statement and its relationship to the full refined formula must be kept clear; formal verification does not remove the need for expert mathematical scrutiny."
+        ],
+        "why_it_matters": "Formal proof assistants can make complex mathematical arguments independently checkable at a level that ordinary peer review cannot easily reproduce by hand. If AI systems can produce proofs that survive this kind of scrutiny, they could become useful collaborators in advanced mathematics rather than only tools for calculation or explanation.",
+        "what_next": "Mathematicians will examine the exact theorem statement, its assumptions and how it relates to the broader conjecture. The key distinction is between the rank-equality result that was checked and the full refined formula, which OpenAI says remains open in general.",
+        "takeaway": "OpenAI's formalized rank result has passed independent Lean checks, an important milestone for AI-assisted mathematics—but it is not a claim that every part of the full BSD formula has been solved."
+      }
+    },
     {
       "title": "Google introduces Gemini Helium for faster, lower-cost AI workflows",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
