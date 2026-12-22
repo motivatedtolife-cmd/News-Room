@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T09:50:00+00:00",
+  "generated_at": "2026-12-22T09:54:57+00:00",
   "stories": [
     {
       "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with stronger coding and visual skills",
@@ -10,7 +10,7 @@
       "rss_summary": "Anthropic has released Claude Opus 5.6 and Sonnet 5.6, highlighting stronger coding, analysis and visual skills alongside additional safeguards for high-risk work.",
       "date": "2026-12-21T00:00:00+05:30",
       "editorial_status": "published",
-      "edition_published_at": "2026-12-22T09:50:00+00:00",
+      "edition_published_at": "2026-12-22T09:54:57+00:00",
       "image_alt": "Two distinct AI model cores linked by a visual reasoning and coding circuit bridge",
       "editorial": {
         "headline": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with stronger coding and visual skills",
@@ -37,7 +37,7 @@
       "rss_summary": "OpenAI has introduced Voyager, a limited programme that gives selected companies and research organisations access to emerging AI capabilities, starting with GPT-Ada.",
       "date": "2026-12-21T00:00:00+05:30",
       "editorial_status": "published",
-      "edition_published_at": "2026-12-22T09:50:00+00:00",
+      "edition_published_at": "2026-12-22T09:54:57+00:00",
       "image_alt": "A luminous AI gateway connecting a central model core with research, engineering and industry nodes",
       "editorial": {
         "headline": "OpenAI opens Voyager programme to give select partners access to GPT-Ada",
@@ -64,7 +64,7 @@
       "rss_summary": "Two new physics preprints describe how researchers used GPT-Ada to develop a simpler model of accelerated expansion in M-theory and improve simulations of fundamental particles.",
       "date": "2026-12-21T00:00:00+05:30",
       "editorial_status": "published",
-      "edition_published_at": "2026-12-22T09:50:00+00:00",
+      "edition_published_at": "2026-12-22T09:54:57+00:00",
       "image_alt": "Curved spacetime grid with particle trajectories and mathematical nodes representing AI-assisted physics research",
       "editorial": {
         "headline": "GPT-Ada helps physicists advance two long-running research problems",
