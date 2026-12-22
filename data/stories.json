@@ -1,6 +1,87 @@
 {
-  "generated_at": "2026-12-21T05:55:00+00:00",
+  "generated_at": "2026-12-22T09:50:00+00:00",
   "stories": [
+    {
+      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with stronger coding and visual skills",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source": "Anthropic",
+      "category": "AI Models",
+      "slug": "anthropic-launches-claude-opus-56-and-sonnet-56-22dec26a",
+      "rss_summary": "Anthropic has released Claude Opus 5.6 and Sonnet 5.6, highlighting stronger coding, analysis and visual skills alongside additional safeguards for high-risk work.",
+      "date": "2026-12-21T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-22T09:50:00+00:00",
+      "image_alt": "Two distinct AI model cores linked by a visual reasoning and coding circuit bridge",
+      "editorial": {
+        "headline": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with stronger coding and visual skills",
+        "dek": "The new models focus on coding, analysis and spatial reasoning, while Anthropic adds tighter safeguards in several high-risk research areas.",
+        "what_happened": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, describing both as more capable models for coding, analysis and design. The company highlights improvements in visual and spatial reasoning, including work with charts, documents, interactive artifacts and 3D models. Sonnet 5.6 is now the default model for free users on claude.ai, while Opus 5.6 is positioned for more demanding coding and knowledge-work tasks.",
+        "key_details": [
+          "Anthropic says Opus 5.6 is available at the same API price as Opus 5.5: $4 per million input tokens and $20 per million output tokens.",
+          "Sonnet 5.6 is priced at $2 per million input tokens and $10 per million output tokens, unchanged from Sonnet 5.5.",
+          "Anthropic reports stronger spatial and visual skills, including front-end work, dense charts, document reading, simulations and 3D model creation.",
+          "New safeguards cover biology, cybersecurity, a narrow area of LLM pretraining research and cryptography; some requests may be redirected to an earlier model.",
+          "Anthropic says it delayed the general release of Opus 5.6 while strengthening safeguards in response to the model's capabilities. Performance figures and comparisons are company-reported."
+        ],
+        "why_it_matters": "The release shows that frontier-model competition is increasingly about dependable work across code, documents and visual interfaces, not only text generation. The additional restrictions also show how model capability and safety policy are being developed together.",
+        "what_next": "Developers and businesses will test whether the visual and coding improvements hold up in their own workflows. Users should also watch how often the new safeguards affect legitimate technical work and how Anthropic adjusts them over time.",
+        "takeaway": "Opus 5.6 and Sonnet 5.6 bring Anthropic's latest coding and visual improvements to paid and free users respectively, with stronger safeguards around selected high-risk topics."
+      }
+    },
+    {
+      "title": "OpenAI opens Voyager programme to give select partners access to GPT-Ada",
+      "url": "https://openai.com/index/voyager/",
+      "source": "OpenAI",
+      "category": "AI Industry",
+      "slug": "openai-opens-voyager-programme-to-select-partners-gpt-ada-22dec26b",
+      "rss_summary": "OpenAI has introduced Voyager, a limited programme that gives selected companies and research organisations access to emerging AI capabilities, starting with GPT-Ada.",
+      "date": "2026-12-21T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-22T09:50:00+00:00",
+      "image_alt": "A luminous AI gateway connecting a central model core with research, engineering and industry nodes",
+      "editorial": {
+        "headline": "OpenAI opens Voyager programme to give select partners access to GPT-Ada",
+        "dek": "The invite-only programme gives a small group of companies and research organisations access to emerging AI capabilities for difficult technical projects.",
+        "what_happened": "OpenAI has introduced Voyager, a programme that brings selected companies and research organisations closer to capabilities still emerging inside the company. The first model offered through the programme is GPT-Ada. OpenAI says it will work directly with partners on important projects and may develop capabilities tailored to individual partnerships. Access is limited and depends on the problem an organisation wants to solve.",
+        "key_details": [
+          "GPT-Ada is the first model available through Voyager.",
+          "OpenAI identifies chip design, kernel optimisation, software engineering, robotics, physical engineering, animation and scientific research among the areas being explored.",
+          "The programme is designed for a small group of companies and research organisations rather than a general public model launch.",
+          "OpenAI says it may work alongside partners to create capabilities unique to a particular collaboration.",
+          "The announcement does not provide a broad public sign-up, general API availability or a standard price for GPT-Ada."
+        ],
+        "why_it_matters": "Voyager suggests that some of the most capable AI systems may reach industry first through tightly managed partnerships rather than immediate public releases. That could accelerate specialised work, while making access and independent evaluation important questions.",
+        "what_next": "The key things to watch are which partners participate, what results they publish and whether capabilities tested through Voyager later become broadly available. OpenAI says lessons from the programme will inform future deployment.",
+        "takeaway": "Voyager is a restricted partner programme for emerging AI capabilities, with GPT-Ada as its first model—not a public GPT release."
+      }
+    },
+    {
+      "title": "GPT-Ada helps physicists advance two long-running research problems",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "source": "OpenAI",
+      "category": "AI Research",
+      "slug": "gpt-ada-helps-physicists-advance-two-long-running-research-problems-22dec26c",
+      "rss_summary": "Two new physics preprints describe how researchers used GPT-Ada to develop a simpler model of accelerated expansion in M-theory and improve simulations of fundamental particles.",
+      "date": "2026-12-21T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-22T09:50:00+00:00",
+      "image_alt": "Curved spacetime grid with particle trajectories and mathematical nodes representing AI-assisted physics research",
+      "editorial": {
+        "headline": "GPT-Ada helps physicists advance two long-running research problems",
+        "dek": "Researchers say the model helped with calculations and model-building for two physics preprints, including work on cosmology and particle simulations.",
+        "what_happened": "OpenAI has described two new physics preprints in which researchers used GPT-Ada, the first model available through its Voyager programme. One study develops a simpler model of accelerated cosmic expansion within M-theory. The other outlines a way to simulate fundamental particles over time while controlling unwanted contributions that can distort the calculations. The work was carried out by physicists, with GPT-Ada used as a research assistant for developing checks and carrying out parts of the analysis.",
+        "key_details": [
+          "The cosmology work builds on earlier research and combines ideas developed by multiple physicists over several decades.",
+          "The researchers used GPT-Ada to help formulate stability checks and carry out numerical calculations for the proposed model.",
+          "The second preprint describes a method for simulating fundamental particles while preventing unwanted particles from distorting the results.",
+          "Both works are preprints, so their claims remain subject to further expert scrutiny and review.",
+          "The announcement is evidence of AI-assisted research collaboration; it does not establish that GPT-Ada independently solved either field's open problems."
+        ],
+        "why_it_matters": "Scientific research involves more than producing answers: researchers must build models, test assumptions and check calculations. AI systems that help with these steps could make difficult investigations more efficient, provided experts can independently validate the results.",
+        "what_next": "The next stage is scrutiny of the preprints, reproduction of the calculations and testing of the methods by other researchers. More examples will be needed to establish how reliably GPT-Ada can contribute across scientific fields.",
+        "takeaway": "GPT-Ada has contributed to two active physics research efforts, but the results are preprints produced with human researchers—not independently verified discoveries by an AI alone."
+      }
+    },
     {
       "title": "Microsoft CEO warns AI is lowering the barrier to cyberattacks",
       "url": "https://www.reuters.com/legal/litigation/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-2026-12-21/",
