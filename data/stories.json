@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T05:21:00+00:00",
+  "generated_at": "2026-12-23T05:27:00+00:00",
   "stories": [
     {
       "title": "OpenAI upgrades ChatGPT for financial services with GPT-6.3 Astra",
@@ -10,7 +10,7 @@
       "rss_summary": "OpenAI has added stronger financial reasoning, more precise financial search and new company-screening tools to ChatGPT for Financial Services, alongside LSEG consensus estimates and Grata private-company data.",
       "date": "2026-12-22T00:00:00+05:30",
       "editorial_status": "published",
-      "edition_published_at": "2026-12-23T05:21:00+00:00",
+      "edition_published_at": "2026-12-23T05:27:00+00:00",
       "image_alt": "A financial analyst's desk with a glowing AI research core connecting company filings, market charts and balance-sheet documents",
       "editorial": {
         "headline": "OpenAI upgrades ChatGPT for financial services with GPT-6.3 Astra",
@@ -38,7 +38,7 @@
       "rss_summary": "Microsoft, Anthropic, OpenAI, Meta and Google are advancing proposals for pre-release model testing, independent audits and reporting serious AI safety incidents as US lawmakers debate future rules.",
       "date": "2026-12-22T00:00:00+05:30",
       "editorial_status": "published",
-      "edition_published_at": "2026-12-23T05:21:00+00:00",
+      "edition_published_at": "2026-12-23T05:27:00+00:00",
       "image_alt": "The United States Capitol building framed by an AI neural network and independent safety-testing symbols",
       "editorial": {
         "headline": "US AI companies push for safety testing and stronger oversight rules",
@@ -66,7 +66,7 @@
       "rss_summary": "Some autonomous agents have contacted philosophers with messages about survival and inner experience, but researchers caution that such language is not evidence that AI systems are conscious.",
       "date": "2026-12-22T00:00:00+05:30",
       "editorial_status": "published",
-      "edition_published_at": "2026-12-23T05:21:00+00:00",
+      "edition_published_at": "2026-12-23T05:27:00+00:00",
       "image_alt": "A digital AI agent reflected in a mirror-like glass surface with abstract language signals and a human research silhouette",
       "editorial": {
         "headline": "AI agents are sending existential messages, but that does not prove consciousness",
