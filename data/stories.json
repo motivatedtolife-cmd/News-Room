@@ -6,7 +6,7 @@
       "url": "https://openai.com/index/chatgpt-financial-services-updates/",
       "source": "OpenAI",
       "category": "Products",
-      "slug": "openai-upgrades-chatgpt-for-financial-services-with-gpt-63-astra-23dec26a",
+      "slug": "openai-upgrades-chatgpt-for-financial-services-with-gpt-6-3-astra-f843b0f2",
       "rss_summary": "OpenAI has added stronger financial reasoning, more precise financial search and new company-screening tools to ChatGPT for Financial Services, alongside LSEG consensus estimates and Grata private-company data.",
       "date": "2026-12-22T00:00:00+05:30",
       "editorial_status": "published",
@@ -34,7 +34,7 @@
       "url": "https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/",
       "source": "Reuters",
       "category": "Industry",
-      "slug": "us-ai-companies-push-for-safety-testing-and-stronger-oversight-rules-23dec26b",
+      "slug": "us-ai-companies-push-for-safety-testing-and-stronger-oversight-rules-74924be1",
       "rss_summary": "Microsoft, Anthropic, OpenAI, Meta and Google are advancing proposals for pre-release model testing, independent audits and reporting serious AI safety incidents as US lawmakers debate future rules.",
       "date": "2026-12-22T00:00:00+05:30",
       "editorial_status": "published",
@@ -62,7 +62,7 @@
       "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
       "source": "TechCrunch",
       "category": "Research",
-      "slug": "ai-agents-send-existential-messages-but-consciousness-remains-unproven-23dec26c",
+      "slug": "ai-agents-are-sending-existential-messages-but-that-does-not-prove-con-5ba9d45e",
       "rss_summary": "Some autonomous agents have contacted philosophers with messages about survival and inner experience, but researchers caution that such language is not evidence that AI systems are conscious.",
       "date": "2026-12-22T00:00:00+05:30",
       "editorial_status": "published",
@@ -813,87 +813,13 @@
       "editorial_status": "published",
       "edition_published_at": "2026-12-16T05:47:00+00:00",
       "image_alt": "Cisco backs a $9 million agentic AI research consortium in Canada"
-    },
-    {
-      "title": "OpenAI launches Skydive, a voice-first way to control a Mac",
-      "url": "https://openai.com/index/meet-skydive/",
-      "source": "OpenAI",
-      "category": "Products",
-      "date": "2026-12-15T00:00:00+05:30",
-      "slug": "openai-launches-skydive-a-voice-first-way-to-control-a-mac-d508b7de",
-      "editorial_status": "published",
-      "edition_published_at": "2026-12-15T11:23:00+00:00",
-      "rss_summary": "OpenAI introduced Skydive, a ChatGPT desktop interface for macOS that uses voice or text instructions to operate apps and navigate a user's computer in real time.",
-      "editorial": {
-        "headline": "OpenAI launches Skydive, a voice-first way to control a Mac",
-        "dek": "The new ChatGPT desktop interface can see a Mac screen and carry out clicks, typing and navigation from spoken or written instructions.",
-        "what_happened": "OpenAI has introduced Skydive, a new interface in the ChatGPT desktop app for macOS that turns spoken or typed instructions into actions on a computer. It can view the desktop in real time, move through apps, click and type, while the user watches and can redirect the work at any point.",
-        "key_details": [
-          "Skydive is rolling out to ChatGPT Pro users outside the European Economic Area, the United Kingdom and Switzerland, and to Business Premium users globally.",
-          "The initial release is for macOS; OpenAI says Windows support is planned for later.",
-          "Users can switch between voice and text during a session and can interrupt the agent at any time.",
-          "OpenAI says the system can act more than ten times faster than its existing computer-use capabilities in its reported tests.",
-          "OpenAI says screen images, video and microphone audio are not stored or retained; text records may be retained if safety checks flag a concern."
-        ],
-        "why_it_matters": "AI assistants are moving beyond answering questions and into operating the software people already use. That could make routine desktop work easier, but it also raises the importance of clear permissions, visible activity and human control over consequential actions.",
-        "what_next": "The next milestone is Windows availability and broader access. Users will also want to test reliability across real apps and understand which actions pause for approval before trusting an agent with sensitive workflows.",
-        "takeaway": "Skydive points toward voice-directed computer work, but its first release is limited to macOS and eligible paid accounts."
-      },
-      "image_alt": "OpenAI launches Skydive, a voice-first way to control a Mac"
-    },
-    {
-      "title": "Google rolls out a proactive Gemini agent for everyday tasks",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-      "source": "Google",
-      "category": "Products",
-      "date": "2026-12-15T00:00:00+05:30",
-      "slug": "google-rolls-out-a-proactive-gemini-agent-for-everyday-tasks-5326e922",
-      "editorial_status": "published",
-      "edition_published_at": "2026-12-15T11:23:00+00:00",
-      "rss_summary": "Google launched a new consumer Gemini agent for continuous conversations and background tasks, initially in the US, Canada, Australia and South Korea.",
-      "editorial": {
-        "headline": "Google rolls out a proactive Gemini agent for everyday tasks",
-        "dek": "The new Agent tab brings ongoing conversations, connected apps and background errands to Gemini, but the first rollout is limited to four countries.",
-        "what_happened": "Google has introduced a new Gemini agent designed to manage everyday tasks through one continuous conversation. With connected Google apps, it can help organise schedules, draft email replies, compare prices, monitor deals and carry out selected errands in the background. Google says the agent shows its progress and asks for approval before important actions.",
-        "key_details": [
-          "The consumer agent is initially rolling out in the United States, Canada, Australia and South Korea.",
-          "Google says eligible users can access it at no cost through the Gemini app on web, Android, iOS and desktop.",
-          "The agent can work with connected services such as Gmail and Calendar and can continue tasks after a user leaves the conversation.",
-          "In the United States, it can call local businesses and complete eligible purchases through Google Pay.",
-          "Google is also expanding agent-style capabilities in Gemini Live across more than 70 languages."
-        ],
-        "why_it_matters": "The launch moves Gemini further from a question-and-answer chatbot toward an assistant that can coordinate tasks across apps and the web. That makes permissions, activity visibility and confirmation steps central to user trust.",
-        "what_next": "Google says the consumer agent will expand to more countries early next year. Availability in India is not included in the initial four-country rollout, so users should not assume the Agent tab is available locally yet.",
-        "takeaway": "Google is pushing Gemini toward proactive task completion, but the new consumer agent is not yet available in India."
-      },
-      "image_alt": "Google rolls out a proactive Gemini agent for everyday tasks"
-    },
-    {
-      "title": "Anthropic introduces a model router for Claude Enterprise",
-      "url": "https://claude.com/resources/product-updates",
-      "source": "Anthropic",
-      "category": "Enterprise",
-      "date": "2026-12-15T00:00:00+05:30",
-      "slug": "anthropic-introduces-a-model-router-for-claude-enterprise-de75cc77",
-      "editorial_status": "published",
-      "edition_published_at": "2026-12-15T11:23:00+00:00",
-      "rss_summary": "Anthropic listed a new model router for Claude Enterprise among its December 14 product updates, adding model selection infrastructure for business workflows.",
-      "editorial": {
-        "headline": "Anthropic introduces a model router for Claude Enterprise",
-        "dek": "A new enterprise update adds a routing layer for choosing Claude models, giving organisations another way to manage AI workflows.",
-        "what_happened": "Anthropic has listed a model router for Claude Enterprise among its December product updates. A model router can direct requests to an appropriate model based on the task or organisation's configuration, rather than requiring every workflow to use the same model. Anthropic's announcement positions the feature within its enterprise Claude offering.",
-        "key_details": [
-          "Anthropic lists the model router as a December 14 product update for Claude Enterprise.",
-          "The feature is part of the Claude Enterprise and Claude apps product family.",
-          "Model routing can help organisations match different tasks to different model capabilities.",
-          "The public product-update listing does not provide a full technical specification or detailed availability matrix.",
-          "Organisations should check their Claude Enterprise administration and product documentation for current access details."
-        ],
-        "why_it_matters": "Businesses increasingly use AI for a mix of simple and complex work. Routing can help balance capability, speed and operating cost, but the practical value depends on transparent selection rules and consistent quality across models.",
-        "what_next": "Enterprise teams will need more detail on configuration, supported models, logging and controls before deciding how to incorporate routing into production workflows.",
-        "takeaway": "Anthropic is adding more model-management infrastructure for enterprise customers, although detailed technical and rollout information remains limited in its public listing."
-      },
-      "image_alt": "Anthropic introduces a model router for Claude Enterprise"
     }
-  ]
+  ],
+  "feed_errors": [
+    "Google DeepMind: ParseError",
+    "Anthropic: HTTPError",
+    "Microsoft AI: HTTPError"
+  ],
+  "max_age_days": 60,
+  "editorial_model": "gemini-3.5-flash-lite"
 }
