@@ -1,36 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://neuralbrief.onrender.com/</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/privacy.html</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/disclaimer.html</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/articles/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-stronger-coding-5685e97e/</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/articles/openai-opens-voyager-programme-to-give-select-partners-access-to-gpt-a-b285b7b2/</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/articles/gpt-ada-helps-physicists-advance-two-long-running-research-problems-268ed2e6/</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/articles/microsoft-ceo-warns-ai-is-lowering-the-barrier-to-cyberattacks-e8155250/</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/articles/google-introduces-gemini-helium-for-faster-lower-cost-ai-workflows-d5f66f50/</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/articles/anthropic-expands-claude-safeguards-for-ai-pretraining-research-d6aa18c5/</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/articles/microsoft-brings-quantum-safe-encryption-target-forward-to-2027-73bebdd0/</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/articles/anthropic-releases-rattle-a-language-designed-to-verify-ai-written-cod-496e24f3/</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/articles/openai-posts-formal-proof-of-the-rank-form-of-the-birch-and-swinnerton-89022174/</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/articles/openai-introduces-gpt-live-1-2-with-full-duplex-video-54074e25/</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/articles/openai-and-etched-show-ai-models-optimizing-inference-on-unfamiliar-ch-029764d2/</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/articles/mistral-introduces-mistral-5-nano-and-flash-open-weight-models-d2c5683a/</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/articles/cohere-launches-north-code-for-governed-enterprise-ai-coding-28b49799/</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/articles/openai-expands-gpt-6-with-lower-cost-sol-and-luna-models-608eb672/</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/articles/four-us-states-sue-major-ai-companies-over-safety-risks-93b037ff/</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/articles/anthropic-pauses-work-with-mercor-after-reported-cyberattack-ef40a0ef/</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/articles/anthropic-shares-claude-generated-biology-leads-and-offers-up-to-100-m-699859a8/</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/articles/google-introduces-gemini-titanium-for-frontier-cyber-defense-ebba7d7b/</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/articles/meta-unveils-muse-video-2-and-muse-image-2-for-ai-creation-604b7ae9/</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/articles/google-launches-gemini-live-1-and-full-duplex-live-duplex-1-82c96050/</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/articles/anthropic-and-arm-extend-model-hardware-standard-to-robots-and-devices-cf141fdc/</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/articles/aws-outlines-four-layer-trust-in-depth-framework-for-ai-agents-11fa08c9/</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/articles/google-releases-gemini-decision-2-for-faster-multimodal-ai-decisions-9c626afa/</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/articles/google-flow-adds-a-creative-agent-for-complete-multi-shot-videos-472a13cd/</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/articles/google-ai-studio-raises-free-app-publishing-limit-and-adds-analytics-c36486aa/</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/articles/aws-adds-stronger-content-controls-to-bedrock-agentcore-policies-dba6ba59/</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/articles/cisco-backs-a-9-million-agentic-ai-research-consortium-in-canada-9b71523d/</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/articles/openai-launches-skydive-a-voice-first-way-to-control-a-mac-d508b7de/</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/articles/google-rolls-out-a-proactive-gemini-agent-for-everyday-tasks-5326e922/</loc></url>
-  <url><loc>https://neuralbrief.onrender.com/articles/anthropic-introduces-a-model-router-for-claude-enterprise-de75cc77/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/privacy.html</loc></url>
+<url><loc>https://neuralbrief.onrender.com/disclaimer.html</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/openai-upgrades-chatgpt-for-financial-services-with-gpt-63-astra-23dec26a/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/us-ai-companies-push-for-safety-testing-and-stronger-oversight-rules-23dec26b/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/ai-agents-send-existential-messages-but-consciousness-remains-unproven-23dec26c/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-stronger-coding-5685e97e/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/openai-opens-voyager-programme-to-give-select-partners-access-to-gpt-a-b285b7b2/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/gpt-ada-helps-physicists-advance-two-long-running-research-problems-268ed2e6/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/microsoft-ceo-warns-ai-is-lowering-the-barrier-to-cyberattacks-e8155250/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/google-introduces-gemini-helium-for-faster-lower-cost-ai-workflows-d5f66f50/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/anthropic-expands-claude-safeguards-for-ai-pretraining-research-d6aa18c5/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/microsoft-brings-quantum-safe-encryption-target-forward-to-2027-73bebdd0/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/anthropic-releases-rattle-a-language-designed-to-verify-ai-written-cod-496e24f3/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/openai-posts-formal-proof-of-the-rank-form-of-the-birch-and-swinnerton-89022174/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/openai-introduces-gpt-live-1-2-with-full-duplex-video-54074e25/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/openai-and-etched-show-ai-models-optimizing-inference-on-unfamiliar-ch-029764d2/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/mistral-introduces-mistral-5-nano-and-flash-open-weight-models-d2c5683a/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/cohere-launches-north-code-for-governed-enterprise-ai-coding-28b49799/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/openai-expands-gpt-6-with-lower-cost-sol-and-luna-models-608eb672/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/four-us-states-sue-major-ai-companies-over-safety-risks-93b037ff/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/anthropic-pauses-work-with-mercor-after-reported-cyberattack-ef40a0ef/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/anthropic-shares-claude-generated-biology-leads-and-offers-up-to-100-m-699859a8/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/google-introduces-gemini-titanium-for-frontier-cyber-defense-ebba7d7b/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/meta-unveils-muse-video-2-and-muse-image-2-for-ai-creation-604b7ae9/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/google-launches-gemini-live-1-and-full-duplex-live-duplex-1-82c96050/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/anthropic-and-arm-extend-model-hardware-standard-to-robots-and-devices-cf141fdc/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/aws-outlines-four-layer-trust-in-depth-framework-for-ai-agents-11fa08c9/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/google-releases-gemini-decision-2-for-faster-multimodal-ai-decisions-9c626afa/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/google-flow-adds-a-creative-agent-for-complete-multi-shot-videos-472a13cd/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/google-ai-studio-raises-free-app-publishing-limit-and-adds-analytics-c36486aa/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/aws-adds-stronger-content-controls-to-bedrock-agentcore-policies-dba6ba59/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/cisco-backs-a-9-million-agentic-ai-research-consortium-in-canada-9b71523d/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/openai-launches-skydive-a-voice-first-way-to-control-a-mac-d508b7de/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/google-rolls-out-a-proactive-gemini-agent-for-everyday-tasks-5326e922/</loc></url>
+<url><loc>https://neuralbrief.onrender.com/articles/anthropic-introduces-a-model-router-for-claude-enterprise-de75cc77/</loc></url>
 </urlset>

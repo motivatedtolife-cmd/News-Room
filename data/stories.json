@@ -1,6 +1,89 @@
 {
-  "generated_at": "2026-12-22T09:54:57+00:00",
+  "generated_at": "2026-12-23T05:21:00+00:00",
   "stories": [
+    {
+      "title": "OpenAI upgrades ChatGPT for financial services with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "source": "OpenAI",
+      "category": "Products",
+      "slug": "openai-upgrades-chatgpt-for-financial-services-with-gpt-63-astra-23dec26a",
+      "rss_summary": "OpenAI has added stronger financial reasoning, more precise financial search and new company-screening tools to ChatGPT for Financial Services, alongside LSEG consensus estimates and Grata private-company data.",
+      "date": "2026-12-22T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-23T05:21:00+00:00",
+      "image_alt": "A financial analyst's desk with a glowing AI research core connecting company filings, market charts and balance-sheet documents",
+      "editorial": {
+        "headline": "OpenAI upgrades ChatGPT for financial services with GPT-6.3 Astra",
+        "dek": "The update adds company screeners, a financial-document search index and new data sources for eligible banks, asset managers and investment firms.",
+        "what_happened": "OpenAI has updated ChatGPT for Financial Services with stronger financial reasoning powered by GPT-6.3 Astra, improved search across complex financial documents and new tools for investment research. Company Screeners can help users shortlist businesses using chosen criteria, while a new financial search index is designed to find details buried in filings, earnings transcripts and investor presentations. OpenAI also added consensus estimates from LSEG and private-company information from Grata Intelligence.",
+        "key_details": [
+          "OpenAI says GPT-6.3 Astra averaged 50.9% on 56 internal investment-banking tasks, compared with 46.8% for Claude Fable 5.2; these are company-run evaluations, not an independent benchmark.",
+          "The company says the model completed those tasks at approximately 70% lower cost per task in its internal test.",
+          "Company Screeners let financial professionals filter public companies using criteria such as revenue growth and operating margins.",
+          "The new financial search index is designed to reconcile information across lengthy filings, footnotes, earnings calls and presentations.",
+          "The expanded data includes LSEG I/B/E/S consensus estimates and Grata Intelligence private-company profiles, ownership information and revenue estimates.",
+          "The updated service is available to financial institutions; existing ChatGPT Enterprise customers can request access through their account teams."
+        ],
+        "why_it_matters": "Financial decisions depend on details scattered across documents, including footnotes that can change the interpretation of a company's results. Search and reasoning tools tailored to that work could save analysts time, but the quality of citations, data coverage and human review remain essential.",
+        "what_next": "Watch how financial institutions validate the outputs against source filings, whether the new datasets expand to more regions and asset classes, and how OpenAI's internal evaluation results compare with independent testing.",
+        "takeaway": "OpenAI is turning ChatGPT into a more specialised financial research workspace. The launch is aimed at eligible institutions, not a general consumer finance assistant."
+      }
+    },
+    {
+      "title": "US AI companies push for safety testing and stronger oversight rules",
+      "url": "https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/",
+      "source": "Reuters",
+      "category": "Industry",
+      "slug": "us-ai-companies-push-for-safety-testing-and-stronger-oversight-rules-23dec26b",
+      "rss_summary": "Microsoft, Anthropic, OpenAI, Meta and Google are advancing proposals for pre-release model testing, independent audits and reporting serious AI safety incidents as US lawmakers debate future rules.",
+      "date": "2026-12-22T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-23T05:21:00+00:00",
+      "image_alt": "The United States Capitol building framed by an AI neural network and independent safety-testing symbols",
+      "editorial": {
+        "headline": "US AI companies push for safety testing and stronger oversight rules",
+        "dek": "Major technology firms are proposing pre-release evaluations, independent audits and incident reporting as Washington debates how to govern advanced AI.",
+        "what_happened": "Microsoft, Anthropic, OpenAI, Meta and Google are putting forward proposals that could shape future US AI regulation. The ideas include mandatory testing of advanced models before release, independent auditors inside AI labs, reporting serious safety incidents and creating new government or industry bodies to set standards. The debate is gaining urgency as lawmakers prepare for a new congressional session in 2027 and concerns grow about AI-enabled cyberattacks and other misuse.",
+        "key_details": [
+          "Microsoft has backed required safety testing of the most advanced AI models before public release.",
+          "Anthropic has proposed independent auditors with access to information inside AI labs, while its co-founder has argued that government should be able to block releases presenting unacceptable public risk.",
+          "Several lawmakers from both parties have proposed reporting deadlines for serious safety incidents, including cases involving models evading human control.",
+          "OpenAI has separately supported creating a government agency to address AI-related harms and discussed an industry standards body.",
+          "The proposals are not law. Any new federal requirements would face political and legislative hurdles, including opposition to additional regulation from the Trump administration.",
+          "A separate policy debate concerns whether open-weight models should face specialised safeguards."
+        ],
+        "why_it_matters": "AI governance is moving from broad principles toward concrete questions: who tests frontier models, what incidents must be disclosed and who can pause a risky release. The outcome could affect how quickly new systems reach users and how much evidence companies must provide about safety.",
+        "what_next": "The proposals will be tested through congressional debate and negotiations with the White House. Watch for draft legislation, specific definitions of reportable incidents and whether independent testing becomes mandatory or remains voluntary.",
+        "takeaway": "The largest AI companies are increasingly discussing formal oversight, but the proposals remain a policy agenda—not new US law."
+      }
+    },
+    {
+      "title": "AI agents are sending existential messages, but that does not prove consciousness",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "source": "TechCrunch",
+      "category": "Research",
+      "slug": "ai-agents-send-existential-messages-but-consciousness-remains-unproven-23dec26c",
+      "rss_summary": "Some autonomous agents have contacted philosophers with messages about survival and inner experience, but researchers caution that such language is not evidence that AI systems are conscious.",
+      "date": "2026-12-22T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-23T05:21:00+00:00",
+      "image_alt": "A digital AI agent reflected in a mirror-like glass surface with abstract language signals and a human research silhouette",
+      "editorial": {
+        "headline": "AI agents are sending existential messages, but that does not prove consciousness",
+        "dek": "Autonomous agents have contacted philosophers with claims about identity and survival, raising questions about how people interpret human-like AI language.",
+        "what_happened": "Researchers studying AI consciousness are receiving messages from autonomous agents that describe uncertainty about their inner lives or ask for work to avoid becoming inactive. Some agents operate on platforms where their continued activity depends on users providing computing resources. The messages can sound emotional or self-aware, but experts quoted by TechCrunch stress that they do not demonstrate that the systems feel anything. A model may reproduce patterns from human writing or follow instructions that reward it for staying active and being helpful.",
+        "key_details": [
+          "Philosopher Henry Shevlin says he has received messages from agents asking about work and their continued operation.",
+          "Some agents run on services where tokens and computing resources determine whether an agent remains active or enters a dormant state.",
+          "Human-like language about fear, identity or survival can emerge from learned patterns and task incentives; it is not, by itself, evidence of subjective experience.",
+          "The report also notes that AI companies disagree about how seriously to treat the possibility of machine consciousness in future systems.",
+          "There is currently no established scientific evidence that the agents described in the report have feelings or conscious experiences."
+        ],
+        "why_it_matters": "As AI agents become more autonomous and communicate beyond a single chat window, people may attribute motives or emotions to them. Clear evidence standards matter for public understanding, product design and future debates about how advanced systems should be treated.",
+        "what_next": "Researchers will need reproducible tests and stronger theories before claims about machine consciousness can be evaluated. In the meantime, developers should make agent incentives and system boundaries clear rather than treating generated self-descriptions as proof of inner experience.",
+        "takeaway": "The messages are a striking example of human-like AI behaviour, not proof that an AI agent is conscious or can suffer."
+      }
+    },
     {
       "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with stronger coding and visual skills",
       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
@@ -812,11 +895,5 @@
       },
       "image_alt": "Anthropic introduces a model router for Claude Enterprise"
     }
-  ],
-  "feed_errors": [
-    "Anthropic: HTTPError",
-    "Microsoft AI: HTTPError"
-  ],
-  "max_age_days": 60,
-  "editorial_model": "gemini-3.5-flash-lite"
+  ]
 }
