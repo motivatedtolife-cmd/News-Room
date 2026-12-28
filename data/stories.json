@@ -6,7 +6,7 @@
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
       "source": "Google DeepMind",
       "category": "AI Safety",
-      "slug": "google-adds-cryptography-safeguards-to-gemini-2c91e7b4",
+      "slug": "google-adds-cryptography-safeguards-to-gemini-carbon-and-neon-a696edd2",
       "rss_summary": "Google DeepMind has started adding safeguards to Gemini Carbon and Neon to prevent use of the models to weaken widely used cryptographic systems, while preserving defensive security and academic research.",
       "date": "2026-12-27T00:00:00+05:30",
       "editorial_status": "published",
@@ -33,7 +33,7 @@
       "url": "https://telecom.economictimes.indiatimes.com/news/vodafone-says-it-was-hit-by-cyberattack-before-christmas/137094515",
       "source": "Reuters",
       "category": "Cybersecurity",
-      "slug": "vodafone-reports-cyberattack-affecting-customer-information-71a4d9c2",
+      "slug": "vodafone-reports-cyberattack-affecting-limited-customer-information-a5640a09",
       "rss_summary": "Vodafone says an unauthorised party accessed limited information about some customers after entering part of its digital environment. The company says communications services were not affected.",
       "date": "2026-12-27T00:00:00+05:30",
       "editorial_status": "published",
@@ -813,60 +813,6 @@
       "editorial_status": "published",
       "edition_published_at": "2026-12-17T08:42:00+00:00",
       "image_alt": "AWS outlines four-layer Trust in Depth framework for AI agents"
-    },
-    {
-      "title": "Google releases Gemini Decision 2 for faster multimodal AI decisions",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "source": "Google DeepMind",
-      "category": "AI Models",
-      "slug": "google-releases-gemini-decision-2-for-faster-multimodal-ai-decisions-9c626afa",
-      "rss_summary": "Google DeepMind has released Gemini Decision 2, a faster decision model that scores text, images, audio, video and PDFs for structured tasks, with public access through Google AI Studio and Gemini for business.",
-      "editorial": {
-        "headline": "Google releases Gemini Decision 2 for faster multimodal AI decisions",
-        "dek": "The new model scores text, images, audio, video and PDFs in milliseconds, helping developers route tasks and evaluate information without generating long answers.",
-        "what_happened": "Google DeepMind has introduced Gemini Decision 2, an updated model built to answer structured questions about supplied information. Instead of writing a full response, it returns probability scores for options such as yes or no, a multiple-choice answer or a rubric score. It can work across text, images, audio, video and PDF documents.",
-        "key_details": [
-          "Google says Gemini Decision 2 ties for the top position on the Artificial Analysis Decision Index with a score of 79, 13 points above its predecessor.",
-          "The company reports end-to-end API latency of about 120–170 milliseconds in its evaluations.",
-          "It supports multimodal inputs and long-context tasks, including up to 256K tokens.",
-          "Google lists API pricing at $0.10 per million input tokens and no output-token charge; a no-cost tier is available in AI Studio for prototyping.",
-          "The model is available through Google AI Studio and in public preview for Gemini for business."
-        ],
-        "why_it_matters": "Many AI workflows need to classify, check or route information rather than produce an essay. A specialised decision model could make those steps faster and more economical, especially when an agent must evaluate many documents, calls or video frames. The published performance figures are Google's claims and should be compared with independent testing.",
-        "what_next": "Developers will be watching how the model performs on their own data, particularly on accuracy, calibration and edge cases. Broader adoption will depend on whether its speed and pricing translate into reliable production results.",
-        "takeaway": "Gemini Decision 2 is designed to make structured AI decisions quickly across multiple media types, rather than simply generate more text."
-      },
-      "date": "2026-12-16T00:00:00+05:30",
-      "editorial_status": "published",
-      "edition_published_at": "2026-12-16T05:47:00+00:00",
-      "image_alt": "Google releases Gemini Decision 2 for faster multimodal AI decisions"
-    },
-    {
-      "title": "Google Flow adds a creative agent for complete multi-shot videos",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "source": "Google Labs",
-      "category": "AI Tools",
-      "slug": "google-flow-adds-a-creative-agent-for-complete-multi-shot-videos-472a13cd",
-      "rss_summary": "Google has redesigned the Flow agent to plan, generate, score and edit multi-shot videos up to 60 seconds in a single chat thread, with early access for eligible Google AI Ultra subscribers.",
-      "editorial": {
-        "headline": "Google Flow adds a creative agent for complete multi-shot videos",
-        "dek": "The redesigned Flow agent can plan scenes, generate visuals and voiceovers, and sync music for videos up to 60 seconds, but early access is limited to Ultra subscribers.",
-        "what_happened": "Google has introduced a more capable creative agent inside Google Flow. Users can describe a video project in a chat, then work with the agent to plan shots, generate visuals, add narration and synchronise music. The system can also score and edit a multi-shot video of up to 60 seconds within the same conversation, allowing targeted changes without rebuilding the entire project.",
-        "key_details": [
-          "The redesigned agent can plan, generate, score and edit multi-shot videos up to 60 seconds long.",
-          "It can create shot lists, visuals, voiceovers, motion graphics and background soundtracks.",
-          "Users can request changes to individual clips or narration timing instead of starting the whole project again.",
-          "Google says early access is available on desktop web for eligible Google AI Ultra subscribers.",
-          "The feature is an early-access release, so availability and capabilities may change."
-        ],
-        "why_it_matters": "AI video tools are moving from generating isolated clips toward managing a more complete production workflow. Planning, narration, music and revisions in one place could reduce editing work, although creative control and the quality of each generated scene remain important.",
-        "what_next": "The key test will be how consistently Flow handles longer sequences, keeps visual continuity between shots and follows detailed edit instructions. Wider access beyond Ultra subscribers has not been announced in the launch post.",
-        "takeaway": "Flow is becoming a more complete AI video-production workspace, but this early-access update is not a free feature for everyone."
-      },
-      "date": "2026-12-16T00:00:00+05:30",
-      "editorial_status": "published",
-      "edition_published_at": "2026-12-16T05:47:00+00:00",
-      "image_alt": "Google Flow adds a creative agent for complete multi-shot videos"
     }
   ],
   "feed_errors": [
