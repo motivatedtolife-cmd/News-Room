@@ -1,6 +1,60 @@
 {
-  "generated_at": "2026-12-24T06:46:08Z",
+  "generated_at": "2026-12-28T06:17:30Z",
   "stories": [
+    {
+      "title": "Google adds cryptography safeguards to Gemini Carbon and Neon",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Google DeepMind",
+      "category": "AI Safety",
+      "slug": "google-adds-cryptography-safeguards-to-gemini-2c91e7b4",
+      "rss_summary": "Google DeepMind has started adding safeguards to Gemini Carbon and Neon to prevent use of the models to weaken widely used cryptographic systems, while preserving defensive security and academic research.",
+      "date": "2026-12-27T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-28T06:17:30Z",
+      "image_alt": "Editorial illustration of a secure shield protecting cryptographic systems and connected digital networks",
+      "editorial": {
+        "headline": "Google adds cryptography safeguards to Gemini Carbon and Neon",
+        "dek": "The new protections target requests that could weaken widely used encryption, while Google says defensive cybersecurity and academic study will remain supported.",
+        "what_happened": "Google DeepMind says it has begun rolling out new safeguards on its latest Gemini models, Carbon and Neon. The controls are designed to stop the models from helping users break widely used cryptographic systems or weaken the assumptions that protect them. Google is also updating its Generative AI Prohibited Use Policy to make this restriction clearer. The announcement comes as governments and technology companies urge organisations to prepare for post-quantum encryption.",
+        "key_details": [
+          "The safeguards are currently being rolled out on Gemini Carbon and Neon.",
+          "Google says the controls target requests to break widely used cryptographic schemes or reduce the security of encryption software.",
+          "Defenders can still use Gemini to move code to post-quantum cryptography, review software security and protect systems with cryptographic libraries.",
+          "Educational study of cryptography and academic research, including mathematical proofs, remain supported.",
+          "Google expects the new guardrails to affect a limited number of specific requests and says it is working to reduce unnecessary refusals."
+        ],
+        "why_it_matters": "Encryption protects private messages, financial systems, software updates and cloud services. As AI tools become more capable at technical research, the same abilities can support security teams or create new risks. The update shows how AI companies are trying to restrict harmful uses without blocking legitimate defensive work.",
+        "what_next": "Watch how Google applies the revised policy, whether the safeguards produce false refusals for legitimate researchers, and how quickly organisations move to post-quantum cryptography.",
+        "takeaway": "Google is adding targeted safeguards to reduce the risk of Gemini being used against encryption. The company says defensive security work and academic research will continue to be allowed."
+      }
+    },
+    {
+      "title": "Vodafone reports cyberattack affecting limited customer information",
+      "url": "https://telecom.economictimes.indiatimes.com/news/vodafone-says-it-was-hit-by-cyberattack-before-christmas/137094515",
+      "source": "Reuters",
+      "category": "Cybersecurity",
+      "slug": "vodafone-reports-cyberattack-affecting-customer-information-71a4d9c2",
+      "rss_summary": "Vodafone says an unauthorised party accessed limited information about some customers after entering part of its digital environment. The company says communications services were not affected.",
+      "date": "2026-12-27T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-28T06:17:30Z",
+      "image_alt": "Editorial illustration of a telecom server protected by a security shield after a customer data incident",
+      "editorial": {
+        "headline": "Vodafone reports cyberattack affecting limited customer information",
+        "dek": "The telecom company says an unauthorised party accessed limited customer information, but its mobile and communications services were not affected.",
+        "what_happened": "Vodafone said it identified unauthorised access to limited parts of its digital environment on 22 December. The company took the affected systems offline and later confirmed that some customer information had been accessed. Vodafone said it contacted affected customers and informed the relevant authorities and regulators. It also said its communications services were not affected and that it had detected no further suspicious activity.",
+        "key_details": [
+          "The company identified the unauthorised access on 22 December.",
+          "Vodafone described the information accessed as limited and said it notified affected customers directly.",
+          "The affected parts of its digital environment were taken offline to restrict access.",
+          "Vodafone said its communications services were not affected and that it had detected no further suspicious activity.",
+          "The company has notified authorities and regulators; the public statement does not establish that AI was used in this incident."
+        ],
+        "why_it_matters": "Telecom companies hold customer records and operate digital systems that support essential services. Even when core connectivity remains online, unauthorised access to customer information can create privacy and fraud risks. The incident is another reminder that organisations need strong access controls, monitoring and clear customer notifications.",
+        "what_next": "Affected customers should rely on direct notices from Vodafone and use the company's official channels to check any recommended protective steps. Further details about the scope and cause of the incident may emerge as investigations continue.",
+        "takeaway": "Vodafone says a cyberattack exposed limited customer information, while communications services remained operational. The company has taken affected systems offline and notified impacted customers."
+      }
+    },
     {
       "title": "OpenAI to resume experimental AI model after agent safety incident",
       "url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/",
