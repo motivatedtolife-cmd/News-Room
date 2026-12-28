@@ -2,13 +2,13 @@
   "generated_at": "2026-12-28T06:17:30Z",
   "stories": [
     {
-      "title": "Google adds cryptography safeguards to Gemini Carbon and Neon",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
       "source": "Google DeepMind",
-      "category": "AI Safety",
+      "category": "Research",
       "slug": "google-adds-cryptography-safeguards-to-gemini-carbon-and-neon-a696edd2",
-      "rss_summary": "Google DeepMind has started adding safeguards to Gemini Carbon and Neon to prevent use of the models to weaken widely used cryptographic systems, while preserving defensive security and academic research.",
-      "date": "2026-12-27T00:00:00+05:30",
+      "rss_summary": "",
+      "date": "2026-12-27T14:50:31+00:00",
       "editorial_status": "published",
       "edition_published_at": "2026-12-28T06:17:30Z",
       "image_alt": "Editorial illustration of a secure shield protecting cryptographic systems and connected digital networks",
@@ -816,7 +816,6 @@
     }
   ],
   "feed_errors": [
-    "Google DeepMind: ParseError",
     "Anthropic: HTTPError",
     "Microsoft AI: HTTPError"
   ],
