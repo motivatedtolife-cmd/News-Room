@@ -1,6 +1,60 @@
 {
-  "generated_at": "2026-12-28T06:17:30Z",
+  "generated_at": "2026-12-29T05:14:00Z",
   "stories": [
+    {
+      "title": "UK watchdog warns consumers against sharing bank details with AI agents",
+      "url": "https://www.reuters.com/legal/litigation/uk-watchdog-tells-consumers-not-share-bank-details-with-ai-agents-2026-12-29/",
+      "source": "Reuters",
+      "category": "AI Safety",
+      "slug": "fca-warns-consumers-not-to-share-bank-details-with-ai-agents-29dec26",
+      "rss_summary": "The UK Financial Conduct Authority warned consumers not to share banking passwords or login details with AI agents and urged people to understand an agent's permissions before allowing it to act.",
+      "date": "2026-12-29T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-29T05:14:00Z",
+      "image_alt": "Illustration of a bank card protected by a shield, representing safeguards around AI agents and financial account access",
+      "editorial": {
+        "headline": "UK watchdog warns consumers against sharing bank details with AI agents",
+        "dek": "The Financial Conduct Authority says people should never give AI agents their banking passwords and should set clear limits before allowing them to act.",
+        "what_happened": "The UK's Financial Conduct Authority has warned consumers not to share banking passwords or login details with personal AI agents. The regulator says people should understand which accounts and information an agent can access, and what it is allowed to do without asking again. The warning comes as more people try AI assistants that can carry out tasks rather than simply answer questions.",
+        "key_details": [
+          "FCA research found that one in eight adults surveyed would allow an AI agent to invest £100 on their behalf without approving every trade.",
+          "Nearly one-third of people aged 18 to 24 said they had used a personal AI agent, compared with 16% of adults overall.",
+          "The FCA advises consumers to protect login details, limit account access and check important payments or transactions before they happen.",
+          "Some UK banks, including HSBC, have banned customers from using AI agents to access accounts or make online transactions.",
+          "The regulator has also warned technology and social media companies that agents providing regulated financial services, such as financial advice, may face regulatory action."
+        ],
+        "why_it_matters": "AI agents are moving from giving suggestions to taking actions on a person's behalf. If an agent can access financial accounts, a mistaken instruction or unsafe permission could lead to unwanted payments, purchases or exposure of private information. The FCA's warning highlights that convenience should not come at the cost of control over money and personal data.",
+        "what_next": "Watch how banks define safe ways for agents to access accounts, whether providers introduce clearer permission controls, and how regulators respond as agent-based financial services become more common.",
+        "takeaway": "The FCA says consumers should not share banking passwords with AI agents. Anyone using an agent should limit its access and understand what it can do without further approval."
+      }
+    },
+    {
+      "title": "New US chip export controls set to reshape AI hardware trade",
+      "url": "https://apnews.com/article/46ae492ad0c609810f270a41f8b913cd",
+      "source": "Associated Press",
+      "category": "AI Industry",
+      "slug": "us-chip-export-controls-set-to-reshape-ai-hardware-trade-29dec26",
+      "rss_summary": "New US export controls due to take effect on January 1 add tracking and tougher restrictions for advanced chips, chipmaking equipment and related services connected to China.",
+      "date": "2026-12-28T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-29T05:14:00Z",
+      "image_alt": "Illustration of an advanced semiconductor chip connected to a global technology supply network",
+      "editorial": {
+        "headline": "New US chip export controls set to reshape AI hardware trade",
+        "dek": "The rules add stronger checks on advanced chips and chipmaking equipment linked to China, raising questions for AI developers and global suppliers.",
+        "what_happened": "A new package of US export controls on computer chips is set to take effect on January 1, 2027. The measures add tracking requirements for advanced chips and tighten restrictions on some chipmaking equipment and related services connected to China. President Donald Trump said he would not sign the legislation but would allow it to become law. The rules could affect US chip companies as well as suppliers in Europe and Asia.",
+        "key_details": [
+          "The legislation passed both chambers of the US Congress before the president said he would allow it to become law without his signature.",
+          "The measures introduce additional tracking and location-verification requirements for certain advanced chips.",
+          "Restrictions also cover some chipmaking equipment and services, potentially affecting suppliers beyond the United States.",
+          "The rules include limits on sales of Nvidia's advanced Blackwell chips to China.",
+          "China has criticised the measures, while analysts warn that further restrictions or retaliation could add pressure to semiconductor supply chains."
+        ],
+        "why_it_matters": "Advanced chips are essential for training and running large AI models. Tighter export rules can change where companies buy hardware, how quickly AI infrastructure is built and how much access developers have to high-performance computing. Because chip production depends on suppliers in several countries, the effects may reach well beyond US and Chinese companies.",
+        "what_next": "The next developments to watch are the detailed implementation of the rules, how US allies respond, and whether China introduces countermeasures that affect semiconductor materials or equipment supply.",
+        "takeaway": "The new US rules are due to begin on January 1, 2027. They add controls around advanced AI chips and chipmaking technology, with possible effects across the global semiconductor industry."
+      }
+    },
     {
       "title": "Dedicated cryptanalysis safeguards for Gemini",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
