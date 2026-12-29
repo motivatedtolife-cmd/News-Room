@@ -6,7 +6,7 @@
       "url": "https://www.reuters.com/legal/litigation/uk-watchdog-tells-consumers-not-share-bank-details-with-ai-agents-2026-12-29/",
       "source": "Reuters",
       "category": "AI Safety",
-      "slug": "fca-warns-consumers-not-to-share-bank-details-with-ai-agents-29dec26",
+      "slug": "uk-watchdog-warns-consumers-against-sharing-bank-details-with-ai-agent-6075b545",
       "rss_summary": "The UK Financial Conduct Authority warned consumers not to share banking passwords or login details with AI agents and urged people to understand an agent's permissions before allowing it to act.",
       "date": "2026-12-29T00:00:00+05:30",
       "editorial_status": "published",
@@ -33,7 +33,7 @@
       "url": "https://apnews.com/article/46ae492ad0c609810f270a41f8b913cd",
       "source": "Associated Press",
       "category": "AI Industry",
-      "slug": "us-chip-export-controls-set-to-reshape-ai-hardware-trade-29dec26",
+      "slug": "new-us-chip-export-controls-set-to-reshape-ai-hardware-trade-011067de",
       "rss_summary": "New US export controls due to take effect on January 1 add tracking and tougher restrictions for advanced chips, chipmaking equipment and related services connected to China.",
       "date": "2026-12-28T00:00:00+05:30",
       "editorial_status": "published",
@@ -813,63 +813,10 @@
       "editorial_status": "published",
       "edition_published_at": "2026-12-17T08:42:00+00:00",
       "image_alt": "Google launches Gemini Live 1 and full-duplex Live Duplex 1"
-    },
-    {
-      "title": "Anthropic and Arm extend Model Hardware Standard to robots and devices",
-      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-      "source": "Anthropic / Arm",
-      "category": "Robotics",
-      "slug": "anthropic-and-arm-extend-model-hardware-standard-to-robots-and-devices-cf141fdc",
-      "rss_summary": "Anthropic, Arm and HHMI Janelia are expanding the Model Hardware Standard so AI agents can discover and operate a wider range of physical devices while each device retains its own safety limits.",
-      "editorial": {
-        "headline": "Anthropic and Arm extend Model Hardware Standard to robots and devices",
-        "dek": "The research-preview standard aims to give AI agents a common way to work with robots, sensors and industrial equipment without bypassing device-level safety controls.",
-        "what_happened": "Anthropic, Arm and HHMI Janelia Research Campus are expanding the Model Hardware Standard, a specification that lets AI agents connect to and operate physical devices through a shared interface. The partners say the work is moving beyond scientific research equipment toward robotics, industrial automation and other physical AI applications. Device owners retain control over which agents may connect and which actions they can request, while each device enforces its own safety limits.",
-        "key_details": [
-          "The Model Hardware Standard is currently in research preview and is intended to work across different AI models and device types.",
-          "Arm contributed Device Connect, which helps describe device capabilities and discover and coordinate equipment across networks.",
-          "Universal Robots has demonstrated agents authoring robot programs while the robot's own safety system remains in control.",
-          "AWS is adding native MHS support to Strands Agents, while Infineon, NXP and Oracle are exploring or building integrations.",
-          "Anthropic, Arm and HHMI Janelia say they are preparing to open-source the standard after further partner testing."
-        ],
-        "why_it_matters": "AI agents are beginning to move from software tasks into physical environments. A common interface could reduce the need for custom integrations for every robot or sensor, while device-level permissions and safety limits are essential when software can affect real equipment.",
-        "what_next": "The partners plan to refine the standard during the research preview and expand support across hardware and cloud platforms. The key milestone will be an open-source release and evidence that integrations remain safe across different manufacturers.",
-        "takeaway": "The Model Hardware Standard could become a shared bridge between AI agents and physical devices, with safety controls remaining at the device level."
-      },
-      "date": "2026-12-17T00:00:00+05:30",
-      "editorial_status": "published",
-      "edition_published_at": "2026-12-17T08:42:00+00:00",
-      "image_alt": "Anthropic and Arm extend Model Hardware Standard to robots and devices"
-    },
-    {
-      "title": "AWS outlines four-layer Trust in Depth framework for AI agents",
-      "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
-      "source": "Amazon Web Services",
-      "category": "AI Safety",
-      "slug": "aws-outlines-four-layer-trust-in-depth-framework-for-ai-agents-11fa08c9",
-      "rss_summary": "AWS has outlined a four-part approach to governing enterprise AI agents, covering their scope, identity, enforced boundaries and activity monitoring as they take on more consequential tasks.",
-      "editorial": {
-        "headline": "AWS outlines four-layer Trust in Depth framework for AI agents",
-        "dek": "The framework focuses on what agents can access, how their actions are identified, where rules are enforced and how activity is observed.",
-        "what_happened": "Amazon Web Services has expanded on its Trust in Depth approach for organisations deploying AI agents. The framework is designed for systems that take many steps, call tools and interact with other agents, where a small error can compound across a long workflow. AWS describes four layers: Scope, Know, Bound and Observe. Together, they define what an agent can access, identify which agent performed an action, enforce rules outside the model and record what happened.",
-        "key_details": [
-          "Scope defines the systems, data and actions an agent is allowed to reach.",
-          "Know ties each action to a specific agent and the person or organisation that authorised it.",
-          "Bound enforces policies outside the agent, so a model cannot simply ignore or rewrite its own restrictions.",
-          "Observe records agent activity so teams can investigate outcomes and improve controls.",
-          "AWS uses a 1,000-step example to illustrate compounding reliability: even a 99.9% success rate per step can produce a much lower chance of a completely error-free task if mistakes are not caught."
-        ],
-        "why_it_matters": "Businesses increasingly want agents to handle tasks such as customer support, booking changes and financial workflows. Prompt instructions alone cannot reliably enforce business rules, and approving every action can slow work. Layered controls aim to make autonomy more practical without giving agents unchecked authority.",
-        "what_next": "The framework will be judged by how well organisations implement it across many agents, changing models and shared services. Teams will need to test policy enforcement, identity records and monitoring against real workflows rather than relying on prompts alone.",
-        "takeaway": "AWS argues that enterprise agent trust requires multiple independent controls across access, identity, enforcement and observability—not just a well-written prompt."
-      },
-      "date": "2026-12-17T00:00:00+05:30",
-      "editorial_status": "published",
-      "edition_published_at": "2026-12-17T08:42:00+00:00",
-      "image_alt": "AWS outlines four-layer Trust in Depth framework for AI agents"
     }
   ],
   "feed_errors": [
+    "Google DeepMind: ParseError",
     "Anthropic: HTTPError",
     "Microsoft AI: HTTPError"
   ],
