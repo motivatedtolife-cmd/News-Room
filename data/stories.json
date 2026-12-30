@@ -6,7 +6,7 @@
       "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
       "source": "Reuters",
       "category": "Cybersecurity",
-      "slug": "google-confirms-theft-of-code-from-two-gemini-ai-models-29dec26",
+      "slug": "google-confirms-theft-of-code-from-two-gemini-ai-models-c436d6d4",
       "rss_summary": "Google says an attacker exploited a vulnerability involving an employee credential to access a cloud testing environment and steal code associated with its Gemini 4 Hydrogen and Gemini 4 Carbon models. The company says there is no evidence of model tampering or access to customer, user or training data.",
       "date": "2026-12-29T00:00:00+05:30",
       "editorial_status": "published",
@@ -813,33 +813,6 @@
       "editorial_status": "published",
       "edition_published_at": "2026-12-17T08:42:00+00:00",
       "image_alt": "Meta unveils Muse Video 2 and Muse Image 2 for AI creation"
-    },
-    {
-      "title": "Google launches Gemini Live 1 and full-duplex Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "source": "Google DeepMind",
-      "category": "AI Models",
-      "slug": "google-launches-gemini-live-1-and-full-duplex-live-duplex-1-82c96050",
-      "rss_summary": "Google DeepMind has announced Gemini Live 1 for large-scale voice agents and Gemini Live Duplex 1, a model that can see, listen and speak simultaneously in real-time conversations.",
-      "editorial": {
-        "headline": "Google launches Gemini Live 1 and full-duplex Live Duplex 1",
-        "dek": "The new audio models aim to make voice AI more natural, with one model able to watch, listen and respond while a conversation is still underway.",
-        "what_happened": "Google DeepMind has introduced two real-time audio models: Gemini Live 1, designed to power production voice agents at scale, and Gemini Live Duplex 1, Google's first full-duplex model. Duplex can process live audio and video while speaking, allowing it to listen, react and respond without relying on strict turn-taking. Google says the models are available through AI Studio and its Live Interactions API, while Gemini Live 1 is also rolling out in the Gemini mobile app.",
-        "key_details": [
-          "Gemini Live 1 is designed for voice agents across more than 70 languages and over 2,000 voices, according to Google.",
-          "Gemini Live Duplex 1 can see, listen and talk at the same time, including responding to interruptions and visual changes during a conversation.",
-          "Google says Duplex is primarily optimised for English, while Live 1 is designed for multilingual production use.",
-          "Developers can try both models in Google AI Studio and build with them through the Live Interactions API.",
-          "Google reports that Duplex 1 ranks first on the Artificial Analysis Speech-to-Speech Index; the benchmark result is a company-reported launch claim."
-        ],
-        "why_it_matters": "Voice assistants have traditionally waited for a person to finish speaking before responding. Full-duplex interaction could make them feel more like collaborators, especially when users are showing a screen or camera and thinking aloud. That also raises the bar for interruption handling, privacy and reliable real-time understanding.",
-        "what_next": "Developers will need to test latency, multilingual accuracy and how well the models handle overlapping speech and changing visual scenes. Wider adoption will depend on consistent performance outside controlled demonstrations.",
-        "takeaway": "Google is pushing voice AI toward continuous, two-way interaction, with Gemini Live Duplex 1 designed to listen and speak at the same time."
-      },
-      "date": "2026-12-17T00:00:00+05:30",
-      "editorial_status": "published",
-      "edition_published_at": "2026-12-17T08:42:00+00:00",
-      "image_alt": "Google launches Gemini Live 1 and full-duplex Live Duplex 1"
     }
   ],
   "feed_errors": [
