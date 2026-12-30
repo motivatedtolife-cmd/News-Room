@@ -1,6 +1,33 @@
 {
-  "generated_at": "2026-12-29T05:14:00Z",
+  "generated_at": "2026-12-30T05:24:00Z",
   "stories": [
+    {
+      "title": "Google confirms theft of code from two Gemini AI models",
+      "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+      "source": "Reuters",
+      "category": "Cybersecurity",
+      "slug": "google-confirms-theft-of-code-from-two-gemini-ai-models-29dec26",
+      "rss_summary": "Google says an attacker exploited a vulnerability involving an employee credential to access a cloud testing environment and steal code associated with its Gemini 4 Hydrogen and Gemini 4 Carbon models. The company says there is no evidence of model tampering or access to customer, user or training data.",
+      "date": "2026-12-29T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2026-12-30T05:24:00Z",
+      "image_alt": "Editorial illustration of an advanced AI processor chip on a dark circuit-board background, representing the theft of Gemini model code",
+      "editorial": {
+        "headline": "Google confirms theft of code from two Gemini AI models",
+        "dek": "A hacker accessed a cloud testing environment using an employee credential and copied code linked to Gemini 4 Hydrogen and Carbon. Google says customer and training data were not accessed.",
+        "what_happened": "Google disclosed that an attacker exploited a vulnerability involving an employee credential to enter a cloud testing environment that hosted code for two of its AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. The attacker copied code from that environment. Google has not publicly detailed exactly how much material was taken and says it is working with law enforcement to investigate.",
+        "key_details": [
+          "Google said the intrusion affected code associated with Gemini 4 Hydrogen and Gemini 4 Carbon.",
+          "The attacker used a vulnerability involving an employee credential to access a cloud testing environment.",
+          "Google said it found no signs of model tampering, insider involvement or unauthorised access to customer, user or training data.",
+          "The company has not specified the full scope of the stolen material.",
+          "Cybersecurity experts told Reuters that the impact depends partly on whether the stolen material was software used to run the models or more sensitive model weights."
+        ],
+        "why_it_matters": "AI developers are becoming high-value targets because their software, research and trained models represent years of work. The incident shows that protecting AI systems requires strong employee-account security and careful isolation of testing environments, not only safeguards around the models themselves. The exact commercial and security impact remains unclear until Google explains what was taken.",
+        "what_next": "Google says it is investigating with law enforcement. Important details to watch include the scope of the copied code, whether model weights were involved and whether the company changes access controls for its testing environments.",
+        "takeaway": "Google says code from two Gemini models was stolen after an attacker exploited an employee-credential vulnerability. The company reports no evidence that customer, user or training data were accessed, but the full scope of the theft is still unknown."
+      }
+    },
     {
       "title": "UK watchdog warns consumers against sharing bank details with AI agents",
       "url": "https://www.reuters.com/legal/litigation/uk-watchdog-tells-consumers-not-share-bank-details-with-ai-agents-2026-12-29/",
