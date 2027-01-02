@@ -1,6 +1,33 @@
 {
-  "generated_at": "2026-12-30T05:24:00Z",
+  "generated_at": "2027-01-02T04:40:00Z",
   "stories": [
+    {
+      "title": "New York’s AI safety law takes effect with 72-hour incident reporting",
+      "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
+      "source": "Reuters",
+      "category": "AI Policy",
+      "slug": "new-york-ai-safety-law-takes-effect-with-72-hour-incident-reporting-20270102",
+      "rss_summary": "New York’s Responsible AI Safety and Education Act took effect on January 1, requiring frontier AI developers to report narrowly defined critical safety incidents within 72 hours and publish transparency reports when releasing new or substantially changed models.",
+      "date": "2027-01-01T00:00:00+05:30",
+      "editorial_status": "published",
+      "edition_published_at": "2027-01-02T04:40:00Z",
+      "image_alt": "Editorial illustration of a glowing safety shield and connected systems, representing oversight of advanced AI models",
+      "editorial": {
+        "headline": "New York’s AI safety law takes effect with 72-hour incident reporting",
+        "dek": "New York’s new law requires frontier AI developers to report certain serious safety incidents within 72 hours and publish transparency reports for new or substantially changed models.",
+        "what_happened": "New York’s Responsible AI Safety and Education Act took effect on January 1, 2027. The law requires frontier AI developers operating in the state to notify a state agency within 72 hours of a qualifying critical safety incident. It also requires transparency reports when developers release new or substantially changed models. The law is designed to create a formal reporting and oversight process as increasingly capable AI systems are deployed.",
+        "key_details": [
+          "The law defines a critical safety incident narrowly, including certain cases of model theft or tampering, loss of control, or deceptive behaviour that materially increases a catastrophic risk.",
+          "A catastrophic risk is defined as a single incident that could cause more than 50 deaths or serious injuries, or more than $1 billion in damage.",
+          "Developers with more than $500 million in annual gross revenue, including affiliates, face additional requirements such as publishing safety frameworks and filing quarterly catastrophic-risk assessments.",
+          "Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX had registered with the state, according to Governor Kathy Hochul’s office.",
+          "New York’s attorney general can bring civil actions over missed reporting or false statements; penalties can reach $1 million for a first violation and $3 million for later violations."
+        ],
+        "why_it_matters": "The law gives New York a way to receive timely information about a limited set of serious AI safety events instead of relying only on voluntary company disclosures. It could also encourage developers to formalise their safety processes and keep clearer records. The rules apply to defined incidents and companies, so they should not be mistaken for a general reporting requirement for every AI error or outage.",
+        "what_next": "The first test will be how the state defines and handles reports in practice, how companies publish their transparency reports, and whether the requirements lead to meaningful changes in safety planning. New York’s agency is expected to begin publishing annual summaries in 2028.",
+        "takeaway": "New York’s AI safety law is now in force. It introduces a 72-hour reporting rule for narrowly defined critical incidents and additional transparency and risk-assessment duties for the largest frontier AI developers."
+      }
+    },
     {
       "title": "Google confirms theft of code from two Gemini AI models",
       "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
