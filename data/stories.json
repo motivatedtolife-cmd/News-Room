@@ -6,7 +6,7 @@
       "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
       "source": "Reuters",
       "category": "AI Policy",
-      "slug": "new-york-ai-safety-law-takes-effect-with-72-hour-incident-reporting-20270102",
+      "slug": "new-york-s-ai-safety-law-takes-effect-with-72-hour-incident-reporting-ab662dab",
       "rss_summary": "New York’s Responsible AI Safety and Education Act took effect on January 1, requiring frontier AI developers to report narrowly defined critical safety incidents within 72 hours and publish transparency reports when releasing new or substantially changed models.",
       "date": "2027-01-01T00:00:00+05:30",
       "editorial_status": "published",
@@ -813,37 +813,9 @@
       "editorial_status": "published",
       "edition_published_at": "2026-12-17T08:42:00+00:00",
       "image_alt": "Google introduces Gemini Titanium for frontier cyber defense"
-    },
-    {
-      "title": "Meta unveils Muse Video 2 and Muse Image 2 for AI creation",
-      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
-      "source": "Meta",
-      "category": "AI Tools",
-      "slug": "meta-unveils-muse-video-2-and-muse-image-2-for-ai-creation-604b7ae9",
-      "rss_summary": "Meta has introduced Muse Video 2 and Muse Image 2, adding longer multi-scene video generation, synchronized audio and more capable image creation and editing across its apps.",
-      "editorial": {
-        "headline": "Meta unveils Muse Video 2 and Muse Image 2 for AI creation",
-        "dek": "The new models can create clips with synchronized audio, assemble multi-scene stories and make more detailed image edits across Meta's apps.",
-        "what_happened": "Meta has announced Muse Video 2 and Muse Image 2, new models for generating and editing video and images. Muse Video 2 can create individual clips of up to 30 seconds with audio synchronized to the scene. For longer stories, Muse can generate several scenes from one request and assemble them. Muse Image 2 is designed to improve image realism and editing, including changes requested at a specific point in a video.",
-        "key_details": [
-          "Muse Video 2 can generate individual video clips up to 30 seconds long with synchronized audio.",
-          "A single prompt can be expanded into a longer multi-scene story, with clips assembled into one video.",
-          "Muse Image 2 supports more realistic image generation and editing, including targeted changes to selected video keyframes.",
-          "Meta says the models are being integrated into Muse, Meta AI, Instagram, Edits and WhatsApp; developers can also access them through the Meta Model API.",
-          "Media generated in Muse or Meta AI carries Meta's invisible Content Seal watermark to help identify AI-generated content."
-        ],
-        "why_it_matters": "The update moves Meta's creative tools beyond short standalone generations toward connected production workflows. Multi-scene assembly, synchronized sound and targeted edits could make AI video creation more practical for creators and small businesses, while provenance signals matter as synthetic media becomes easier to produce.",
-        "what_next": "Availability and quality will vary across Meta's apps and regions. Creators will be watching how well the models preserve character and scene continuity, follow detailed edits and handle audio across longer sequences.",
-        "takeaway": "Muse Video 2 and Image 2 make Meta's creative AI more capable, with multi-scene video and synchronized audio among the headline additions."
-      },
-      "date": "2026-12-17T00:00:00+05:30",
-      "editorial_status": "published",
-      "edition_published_at": "2026-12-17T08:42:00+00:00",
-      "image_alt": "Meta unveils Muse Video 2 and Muse Image 2 for AI creation"
     }
   ],
   "feed_errors": [
-    "Google DeepMind: ParseError",
     "Anthropic: HTTPError",
     "Microsoft AI: HTTPError"
   ],
